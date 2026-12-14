@@ -39,6 +39,14 @@
         }
 
         .top-bar { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; flex-shrink: 0; }
+        /* Надёжные зоны нажатия для мобильных браузеров */
+        .top-bar, .card-top-row { position: relative; z-index: 20; }
+        .top-bar button, .card-top-row button, .sidebar button {
+            position: relative; z-index: 21; pointer-events: auto;
+            touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+        }
+        .icon-btn { min-width: 44px; min-height: 44px; }
+
 
         .icon-btn {
             background: none; border: none; color: var(--text-primary);
@@ -151,6 +159,41 @@
         .deck-progress-bar .seg.incorrect { background: var(--accent-red); }
         .deck-progress-bar .seg.remaining { background: transparent; }
 
+        .daily-progress { height: 6px; border-radius: 99px; overflow: hidden; background: #38383e; margin-top: 7px; width: 100%; }
+        .daily-progress-fill { height: 100%; background: var(--accent-green); border-radius: 99px; transition: width .25s ease; }
+        .daily-progress-label { color: var(--text-secondary); font-size: 11px; margin-top: 4px; }
+        .chunk-toggle { margin-top: 10px; padding: 9px 12px; border: 1px solid rgba(77,157,255,.35); border-radius: 12px; background: rgba(77,157,255,.10); color: #b9d8ff; font-size: 13px; font-weight: 600; }
+        .light-card-wrap { width:100%; min-height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px; padding:24px 18px; text-align:center; }
+        .light-term { font-size:clamp(30px,7vw,46px); font-weight:750; line-height:1.25; }
+        .light-pinyin { color:var(--text-secondary); font-size:18px; margin-top:-12px; }
+        .light-actions { display:flex; flex-direction:column; gap:10px; width:min(100%,360px); }
+        .light-action-btn { min-height:50px; border-radius:15px; border:1px solid rgba(255,255,255,.12); background:#25252c; color:var(--text-primary); font-size:15px; font-weight:650; }
+        .light-action-btn.primary { background:var(--accent-blue); color:#fff; border:0; }
+        .light-translation { font-size:25px; font-weight:650; padding:16px; border-radius:16px; background:rgba(255,255,255,.06); width:100%; }
+        .contrast-options { display:grid; grid-template-columns:1fr 1fr; gap:12px; width:100%; }
+        .contrast-option { min-height:86px; border:1px solid rgba(100,160,255,.4); background:rgba(77,157,255,.09); border-radius:16px; color:var(--text-primary); font-size:22px; font-weight:700; padding:12px 8px; }
+        .contrast-option small { display:block; font-size:13px; font-weight:500; color:var(--text-secondary); margin-top:6px; }
+        .contrast-explanation { width:100%; padding:14px; border-radius:14px; background:rgba(255,255,255,.06); line-height:1.55; text-align:left; }
+        .streak-pill { display:inline-flex; align-items:center; gap:5px; padding:5px 9px; border-radius:99px; background:rgba(255,174,66,.14); color:#ffc36a; font-size:12px; font-weight:750; }
+        .reward-pop { animation:rewardPop .42s cubic-bezier(.2,1.4,.4,1); }
+        @keyframes rewardPop { 0%{transform:scale(.92);opacity:.5} 65%{transform:scale(1.06)} 100%{transform:scale(1);opacity:1} }
+        .fx-settings { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; }
+        .fx-settings button { border:1px solid rgba(255,255,255,.12); background:#202026; color:var(--text-secondary); border-radius:10px; padding:8px 10px; font-size:12px; }
+        .chunk-panel { margin-top: 10px; padding: 10px; border-radius: 14px; background: rgba(255,255,255,.045); text-align: left; }
+        .chunk-item { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+        .chunk-item:last-child { border-bottom: 0; }
+        .chunk-foreign { font-weight: 700; }
+        .chunk-pinyin { color: var(--text-secondary); font-size: 11px; margin-top: 2px; }
+        .chunk-meaning { color: var(--text-secondary); font-size: 13px; }
+        .recall-stats { margin: 12px 0; padding: 14px; border: 1px solid rgba(255,255,255,.10); border-radius: 16px; background: rgba(255,255,255,.035); }
+        .recall-stats-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:10px; }
+        .recall-stat { background:rgba(255,255,255,.045); border-radius:12px; padding:10px; }
+        .recall-stat strong { display:block; font-size:20px; margin-bottom:2px; }
+        .recall-stat span { color:var(--text-secondary); font-size:11px; }
+        .recall-stats details { margin-top:10px; color:var(--text-secondary); font-size:12px; }
+        .recall-stats summary { cursor:pointer; color:var(--accent-blue); }
+
+
         /* ── Карточка ──
            ПЕРВЫЙ прогон новой колоды: сверху сразу текст на изучаемом языке.
              нижняя зона — по шагам: 1-й тап картинка, 2-й тап перевод;
@@ -180,6 +223,9 @@
             display: flex; align-items: center; justify-content: center;
         }
         .mini-btn:active { background: rgba(154,154,162,0.3); }
+        .card-top-row .mini-btn { min-width: 40px; min-height: 40px; }
+        .card-top-row .top-right { position: relative; z-index: 22; }
+
         .mini-btn.disabled { opacity: 0.3; pointer-events: none; }
 
         .zone { display: flex; flex-direction: column; min-height: 0; cursor: pointer; }
@@ -454,12 +500,62 @@
         .deck-mode-close { width:100%; margin-top:12px; padding:12px; border:0; border-radius:13px; background:#363945; color:#fff; }
         body.reels-active { overflow:hidden; }
 
+    
+        /* Исправление нижней панели повторения на узких экранах */
+        #rateRow {
+            display: block;
+            width: 100%;
+            min-width: 0;
+            visibility: visible;
+            flex: 0 0 auto;
+            margin-top: 10px;
+        }
+        #rateRow > .rate-row {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            align-items: stretch;
+            width: 100%;
+            min-width: 0;
+            gap: 8px;
+            margin: 0;
+            visibility: visible;
+        }
+        #rateRow .rate-btn {
+            width: 100%;
+            min-width: 0;
+            height: 54px;
+            box-sizing: border-box;
+            padding: 4px 2px;
+            white-space: nowrap;
+            font-size: clamp(11px, 3.2vw, 14px);
+        }
+        #rateRow .rate-btn small {
+            font-size: clamp(9px, 2.7vw, 11px);
+            white-space: nowrap;
+        }
+        #navRow {
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+            margin-top: 12px;
+        }
+        #navRow .speak-wrap {
+            margin-left: auto;
+            margin-right: auto;
+            flex: 0 0 auto;
+        }
+        @media (max-width: 380px) {
+            #rateRow > .rate-row { gap: 5px; }
+            #rateRow .rate-btn { height: 50px; border-radius: 10px; }
+        }
+
     </style>
 </head>
 <body>
     <script src="data/Английский.js"></script>
         <script src="data/Арабский.js"></script>
         <script src="data/Китайский.js"></script>
+        <script src="data/contrast_sets.js"></script>
     <script src="data/img_block.js"></script>
     <script src="data/img_block_auto.js"></script>
 
@@ -850,11 +946,32 @@
         let expandedGroups = new Set();
         let mode = 'home';     // 'home' | 'card' | 'results'
 
+        // Небольшие звуковые сигналы (не музыка) и виброотклик.
+        const FX_PREF_KEY='fc_fx_enabled_v1', HAPTIC_PREF_KEY='fc_haptic_enabled_v1';
+        let fxEnabled=lsGet(FX_PREF_KEY)!=='false', hapticEnabled=lsGet(HAPTIC_PREF_KEY)!=='false';
+        let fxAudioContext=null, independentStreak=0, bestIndependentStreak=Number(lsGet('fc_best_independent_streak')||0);
+        function playFx(type='tap') {
+            if(!fxEnabled) return;
+            try { const AC=window.AudioContext||window.webkitAudioContext; if(!AC) return; fxAudioContext=fxAudioContext||new AC(); if(fxAudioContext.state==='suspended') fxAudioContext.resume();
+                const ctx=fxAudioContext, now=ctx.currentTime;
+                const seq=type==='win'?[[660,0,.10],[880,.10,.12],[1100,.22,.18]]:type==='success'?[[740,0,.10],[980,.09,.13]]:type==='error'?[[280,0,.12]]:[[520,0,.045]];
+                seq.forEach(([hz,delay,dur])=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(hz,now+delay);g.gain.setValueAtTime(.0001,now+delay);g.gain.exponentialRampToValueAtTime(type==='win'?.10:.05,now+delay+.012);g.gain.exponentialRampToValueAtTime(.0001,now+delay+dur);o.connect(g);g.connect(ctx.destination);o.start(now+delay);o.stop(now+delay+dur+.02);});
+            } catch(e) {}}
+        function haptic(pattern){if(!hapticEnabled)return;try{if(navigator.vibrate)navigator.vibrate(pattern);}catch(e){}}
+        function toggleFx(){fxEnabled=!fxEnabled;lsSet(FX_PREF_KEY,String(fxEnabled));playFx('success');renderHome();}
+        function toggleHaptics(){hapticEnabled=!hapticEnabled;lsSet(HAPTIC_PREF_KEY,String(hapticEnabled));if(hapticEnabled){if(navigator.vibrate)haptic(18);else showToast('Этот браузер не поддерживает настоящую вибрацию; звуковые эффекты останутся доступны.');}renderHome();}
+        function updateIndependentStreak(stage,grade){
+            if(stage==='independent'&&grade>=2){independentStreak++;bestIndependentStreak=Math.max(bestIndependentStreak,independentStreak);lsSet('fc_best_independent_streak',String(bestIndependentStreak));
+                if(independentStreak%5===0){playFx('win');haptic([25,35,25,35,55]);showToast('🔥 '+independentStreak+' самостоятельных воспоминаний подряд! Рекорд: '+bestIndependentStreak);const toast=document.getElementById('toast');if(toast){toast.classList.remove('reward-pop');void toast.offsetWidth;toast.classList.add('reward-pop');}}
+                else{playFx('success');haptic(18);}
+            }else{independentStreak=0;playFx(stage==='text'?'tap':'error');haptic(10);}}
+
         function startSession(kind, title, cards) {
             clearAutoTimer();
             clearRecallAudioTimer();
             if (!cards.length) { showToast('Пока нет карточек для этого режима'); return; }
-            session = { kind, title, queue: cards.slice(), pos: 0, again: new Set(), redo: new Set(), counts: { again: 0, hard: 0, good: 0, easy: 0 }, history: [], autoStage: 0 };
+            if(kind==='repeat') independentStreak=0;
+            session = { kind, title, queue: cards.slice(), pos: 0, again: new Set(), redo: new Set(), counts: { again: 0, hard: 0, good: 0, easy: 0 }, history: [], autoStage: 0, lightAnswerShown:false, contrastAnswered:false, contrastChoice:null };
             lastActionMs = nowMs();
             closeSidebar();
             showCard();
@@ -911,6 +1028,9 @@
                 <button class="deck-mode-option" ${complete ? '' : 'disabled'} onclick="document.getElementById('deckModeOverlay').remove(); startDeckAuto('${esc(group)}','${esc(deck)}')">
                     <span class="mode-emoji">▶️</span><span><strong>Автоматический просмотр</strong><small>${complete ? 'Вся колода: картинка → текст и звук → перевод' : 'Откроется после полного изучения колоды'}</small></span>
                 </button>
+                <button class="deck-mode-option" onclick="document.getElementById('deckModeOverlay').remove(); startLightDeck('${esc(group)}','${esc(deck)}')">
+                    <span class="mode-emoji">⚡</span><span><strong>Лёгкий режим</strong><small>До 10 коротких слов · текст → аудио → перевод · без картинок</small></span>
+                </button>
                 <button class="deck-mode-close" onclick="document.getElementById('deckModeOverlay').remove()">Закрыть</button>
             </div>`;
         }
@@ -934,12 +1054,28 @@
             if (session) { session.deckRef = { g: group, d: deck }; session.autoSound = autoSpeak; }
         }
 
+        const LIGHT_SESSION_SIZE=10;
+        function startLightDeck(group,deck){const source=DECK_CARDS[deckKey(group,deck)]||[];const light=source.filter(c=>c.light&&c.light.question&&c.light.answer).map(c=>({question:c.light.question,answer:c.light.answer,pinyin:c.light.pinyin||'',sourceQuestion:c.question,group,deck,id:'light_'+hash36(group+'::'+deck+'::'+c.question)}));if(!light.length){showToast('Для этой колоды пока нет коротких слов. Перезапусти подготовку в ноутбуке.');return;}startSession('light',getDisplayName(deckKey(group,deck))+' · лёгкий режим',shuffleArr(light).slice(0,LIGHT_SESSION_SIZE));if(session)session.deckRef={g:group,d:deck};}
+        function startContrast(language){const list=(window.CONTRAST_SETS||[]).filter(x=>x.language===language);if(!list.length){showToast('Для этого языка пока нет подготовленных пар.');return;}startSession('contrast',language==='Chinese'?'Китайский · похожие слова':'Английский · IELTS paraphrases',shuffleArr(list.slice()).slice(0,20));}
+        function chooseContrast(i){if(!session||session.kind!=='contrast'||session.contrastAnswered)return;session.contrastAnswered=true;session.contrastChoice=i;const ok=i===Number(curCard().correct_index);playFx(ok?'success':'error');haptic(ok?18:10);renderCard(false);}
+        function nextLightCard(){if(!session||session.kind!=='light')return;if(!session.lightAnswerShown){session.lightAnswerShown=true;renderCard(false);return;}session.pos++;if(session.pos>=session.queue.length)finishSession();else showCard();}
+        function nextContrastCard(){if(!session||session.kind!=='contrast'||!session.contrastAnswered)return;session.pos++;if(session.pos>=session.queue.length)finishSession();else{session.contrastAnswered=false;session.contrastChoice=null;showCard();}}
+
         function rateRecall(grade) {
             if (!session || session.kind !== 'repeat' || mode !== 'card' || ratingInProgress) return;
             if (!answerShown) { showToast('Сначала открой иностранный текст и перевод'); return; }
             const card = curCard(), before = P.cards[card.id] ? JSON.parse(JSON.stringify(P.cards[card.id])) : null;
             const now = nowMs(), st = before || {}, scheduled = fsrsSchedule(st, grade, now);
+            const attempt = session.recallAttempt || { startedAt: now, audioUsed: false, textRevealed: false };
+            const recallStage = attempt.textRevealed ? 'text' : attempt.audioUsed ? 'audio' : 'independent';
+            updateIndependentStreak(recallStage, grade);
+            const previousReviewAt = Number(st.t || st.learnedAt || now);
+            const intervalDays = st.dueAt ? Math.max(0, (Number(st.dueAt) - previousReviewAt) / 86400000) : 0;
+            const recallLog = (st.recallLog || []).concat([{
+                at: now, group: card.group || '', stage: recallStage, grade, responseMs: Math.max(0, now - Number(attempt.startedAt || now)), intervalDays
+            }]).slice(-40);
             P.cards[card.id] = Object.assign({}, st, {
+                recallLog,
                 learnedAt: st.learnedAt || now, dueAt: scheduled.dueAt, d: dateStr(new Date(scheduled.dueAt)), fsrs: scheduled.fsrs,
                 reviewCount: (Number(st.reviewCount) || 0) + (grade === 1 ? 0 : 1),
                 misses: (st.misses || 0) + (grade === 1 ? 1 : 0), t: now, i: st.i || today(),
@@ -952,7 +1088,6 @@
             session.history.push({ id: card.id, r: ratingName, before, wasAgain: session.again.has(card.id), day: beforeDay });
             if (grade === 1) session.again.add(card.id);
             session.counts[ratingName]++;
-            if (navigator.vibrate) navigator.vibrate(12);
             saveProgress(); session.pos++;
             if (session.pos >= session.queue.length) finishSession(); else showCard();
         }
@@ -1102,6 +1237,12 @@
             } else if (kind === 'auto') {
                 headline = 'Автопросмотр завершён ✨';
                 detail = 'Просмотр не меняет интервалы повторения и не засчитывает карточки как выученные.';
+            } else if (kind === 'light') {
+                headline = 'Лёгкая колода завершена ⚡';
+                detail = `Коротких слов просмотрено: ${total}. Режим не меняет FSRS.`;
+            } else if (kind === 'contrast') {
+                headline = 'Различение слов завершено 🧩';
+                detail = `Пар разобрано: ${total}. Режим не меняет FSRS.`;
             }
             cardEl.innerHTML = `<div class="results-wrap">
                 <div class="results-title">${headline}</div>
@@ -1163,7 +1304,13 @@
             if (btn) { u.onstart = () => btn.classList.add('speaking'); u.onend = u.onerror = () => btn.classList.remove('speaking'); }
             window.speechSynthesis.speak(u);
         }
-        function speakCurrentCard() { if (!session || mode !== 'card') return; if (session.kind === 'repeat' && !recallAudioReady) { showToast('Сначала попробуй вспомнить слово самостоятельно — подожди 3 секунды.'); return; } speakText(curCard().question); }
+        function speakCurrentCard() {
+            if (!session || mode !== 'card') return;
+            if (session.kind === 'repeat' && !recallAudioReady) { showToast('Сначала попробуй вспомнить слово самостоятельно — подожди 3 секунды.'); return; }
+            if (session.kind === 'repeat' && session.recallAttempt) session.recallAttempt.audioUsed = true;
+            speakText(curCard().question);
+        }
+        function toggleChunks() { if (!session || mode !== 'card') return; session.showChunks = !session.showChunks; renderCard(false); }
 
         // ══════════════ Переименование колод и разделов ══════════════
         const DECK_NAMES_STORAGE_KEY = 'flashcard_deck_display_names_v2';
@@ -1290,6 +1437,40 @@
             return out;
         }
 
+        function recallStatsHtml() {
+            const cutoff = nowMs() - 30 * 86400000;
+            const logs = [];
+            Object.values(P.cards || {}).forEach(st => (st.recallLog || []).forEach(x => { if (x.at >= cutoff) logs.push(x); }));
+            const n = logs.length;
+            const count = key => logs.filter(x => x.stage === key).length;
+            const pct = v => n ? Math.round(v / n * 100) + '%' : '—';
+            const avg = logs.length ? Math.round(logs.reduce((a,x)=>a+(x.responseMs||0),0)/logs.length/1000*10)/10 : null;
+            const independent = count('independent'), audio = count('audio'), text = count('text');
+            const success = logs.filter(x => x.grade >= 2).length;
+            const buckets = [1,3,7,14,30].map(day => {
+                const xs = logs.filter(x => x.intervalDays > 0 && Math.abs(x.intervalDays-day) <= Math.max(0.75,day*0.45));
+                const ok = xs.filter(x => x.grade >= 2).length;
+                return `${day} дн.: ${xs.length ? Math.round(ok/xs.length*100)+'% ('+xs.length+')' : 'пока нет данных'}`;
+            });
+            const byLanguage = Array.from(new Set(logs.map(x => x.group).filter(Boolean))).map(g => {
+                const xs = logs.filter(x => x.group === g), solo = xs.filter(x => x.stage === 'independent').length;
+                const ok = xs.filter(x => x.grade >= 2).length;
+                return `<div>${esc(g)}: самостоятельное вспоминание ${Math.round(solo/xs.length*100)}%, успешные оценки ${Math.round(ok/xs.length*100)}% (${xs.length} повторений)</div>`;
+            }).join('');
+            return `<div class="recall-stats"><strong>📊 Умная статистика · последние 30 дней</strong>
+                <div class="recall-stats-grid">
+                    <div class="recall-stat"><strong>${pct(independent)}</strong><span>Вспомнил сам · ${independent}</span></div>
+                    <div class="recall-stat"><strong>${pct(audio)}</strong><span>После аудио · ${audio}</span></div>
+                    <div class="recall-stat"><strong>${pct(text)}</strong><span>После текста · ${text}</span></div>
+                    <div class="recall-stat"><strong>${n ? Math.round(success/n*100)+'%' : '—'}</strong><span>Успешные оценки · ${success}/${n}</span></div>
+                </div>
+                <div class="daily-progress-label">Среднее время до оценки: ${avg === null ? 'пока нет данных' : avg+' сек.'}</div>
+                <details><summary>Удержание по интервалам повторения</summary><div style="padding-top:8px;line-height:1.9">${buckets.map(x=>`<div>${x}</div>`).join('')}</div><div style="margin-top:6px">Учитываются оценки «Трудно», «Хорошо» и «Легко» как успешное воспроизведение. «Снова» считается ошибкой.</div></details>
+                ${byLanguage ? `<details><summary>Статистика по языкам</summary><div style="padding-top:8px;line-height:1.9">${byLanguage}</div></details>` : ''}
+                <div class="daily-progress-label">Всего записей за 30 дней: ${n}. Данные собираются с момента обновления; старые повторы задним числом не оцениваются.</div>
+            </div>`;
+        }
+
         function renderHome() {
             const td = today(), day = ensureDay(), wd = weekdayOf(td), sunday = wd === 0;
             document.getElementById('deckTitleBar').textContent = 'Сегодня';
@@ -1312,7 +1493,9 @@
                     let btn, sub;
                     if (left > 0) {
                         btn = `<button class="go-btn" ${at} onclick="startNewDeck(this.dataset.g, this.dataset.d)">${left === total ? 'Начать изучение' : 'Продолжить изучение'}</button>`;
-                        sub = `${left} из ${total} карточек осталось изучить`;
+                        const learned = Math.max(0, total - left);
+                        const pct = total ? Math.round(learned / total * 100) : 0;
+                        sub = `${learned} из ${total} карточек изучено<div class="daily-progress"><div class="daily-progress-fill" style="width:${pct}%"></div></div><div class="daily-progress-label">Осталось: ${left}</div>`;
                     } else {
                         btn = `<button class="go-btn secondary" ${at} onclick="openDeckModes(this.dataset.g, this.dataset.d)">Открыть режимы</button>`;
                         sub = '✓ колода изучена · повторение по расписанию';
@@ -1356,6 +1539,13 @@
 
             const ms = day.ms || 0;
             parts.push(`<div class="home-foot"><span>Сегодня: ${day.n || 0} оценок, ${Math.round(ms / 60000)} мин</span><span class="${syncClass()}" id="syncLabel">${syncText()}</span></div>`);
+            parts.push(recallStatsHtml());
+            const enPairs=(window.CONTRAST_SETS||[]).filter(x=>x.language==='English').length;
+            const zhPairs=(window.CONTRAST_SETS||[]).filter(x=>x.language==='Chinese').length;
+            parts.push(`<div class="sec"><h3>Похожие слова</h3>
+                <div class="row"><div class="row-main"><div class="row-title">Английский · IELTS</div><div class="row-sub">Проверенные парафразы и близкие слова: ${enPairs}</div></div><button class="go-btn" onclick="startContrast('English')" ${enPairs?'':'disabled'}>Тренировать</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Китайский</div><div class="row-sub">Близкие и часто путаемые слова: ${zhPairs}</div></div><button class="go-btn" onclick="startContrast('Chinese')" ${zhPairs?'':'disabled'}>Тренировать</button></div></div>`);
+            parts.push(`<div class="fx-settings"><button onclick="toggleFx()">🔊 Звуки: ${fxEnabled?'вкл':'выкл'}</button><button onclick="toggleHaptics()">📳 Вибрация: ${hapticEnabled?'вкл':'выкл'}</button><span class="daily-progress-label">Серия: ${independentStreak} · рекорд: ${bestIndependentStreak}</span></div>`);
             parts.push(`<div class="home-foot"><button onclick="openSidebar()">📚 Все колоды</button><button onclick="openSettings()">⚙︎ Синхронизация</button></div>`);
             document.getElementById('home').innerHTML = parts.join('');
         }
@@ -1371,6 +1561,9 @@
             clearRecallAudioTimer();
             recallAudioReady = false;
             answerShown = false; textShown = false;
+            if (session.kind === 'light') session.lightAnswerShown = false;
+            session.recallAttempt = { startedAt: nowMs(), audioUsed: false, textRevealed: false };
+            session.showChunks = false;
             imageShown = isRecallMode(curCard()) || (session && session.kind === 'auto');
             if (session && session.kind === 'auto') {
                 session.autoStage = 0; autoPaused = false;
@@ -1419,6 +1612,7 @@
                 cardEl.innerHTML = `<div class="card-top-row">
                     <button class="mini-btn" onclick="goHome()" title="Выйти">✕</button>
                     <span class="card-counter">${session.pos + 1} из ${session.queue.length}</span>
+                    ${session.kind === 'repeat' && independentStreak ? `<span class="streak-pill">🔥 ${independentStreak}</span>` : ''}
                     <span class="top-right"><button class="mini-btn" onclick="toggleAutoSpeak()" title="Звук">${autoSpeak ? '🔊' : '🔇'}</button></span>
                 </div>
                 <div class="zone zone-top" style="flex:1;justify-content:center">${stageContent}</div>
@@ -1434,6 +1628,19 @@
                 return;
             }
 
+            if(session.kind==='light'){
+                const shown=!!session.lightAnswerShown;
+                cardEl.innerHTML=`<div class="card-top-row"><button class="mini-btn" onclick="goHome()">✕</button><span class="card-counter">${session.pos+1} из ${session.queue.length}</span><span class="streak-pill">⚡ Лёгкий режим</span></div>
+                    <div class="light-card-wrap"><div class="light-term" dir="${dir}">${esc(card.question)}</div>${card.pinyin?`<div class="light-pinyin">${esc(card.pinyin)}</div>`:''}
+                    <div class="light-actions"><button class="light-action-btn" onclick="speakText('${esc(card.question).replace(/'/g,'&#39;')}')">🔊 Прослушать</button>${shown?`<div class="light-translation reward-pop">${esc(card.answer)}</div><button class="light-action-btn primary" onclick="nextLightCard()">Следующее слово →</button>`:`<button class="light-action-btn primary" onclick="nextLightCard()">Показать перевод</button>`}</div></div>`;
+                document.getElementById('progress').style.width=((session.pos/session.queue.length)*100)+'%';document.getElementById('rateRow').innerHTML='';document.getElementById('rateRow').classList.remove('show');document.getElementById('navRow').innerHTML='';if(animate){cardEl.classList.remove('enter');void cardEl.offsetWidth;cardEl.classList.add('enter');}return;
+            }
+            if(session.kind==='contrast'){
+                const item=card,opts=item.options||[],answered=!!session.contrastAnswered;
+                const options=opts.map((op,i)=>{const term=typeof op==='string'?op:op.term,py=typeof op==='string'?'':op.pinyin;const style=answered?(i===Number(item.correct_index)?'border-color:#35c77a;background:rgba(53,199,122,.16)':(i===session.contrastChoice?'border-color:#e66;background:rgba(230,90,90,.12)':'')):'';return `<button class="contrast-option" ${answered?'disabled':''} style="${style}" onclick="chooseContrast(${i})">${esc(term||'')}<small>${esc(py||'')}</small></button>`;}).join('');
+                cardEl.innerHTML=`<div class="card-top-row"><button class="mini-btn" onclick="goHome()">✕</button><span class="card-counter">${session.pos+1} из ${session.queue.length}</span><span class="streak-pill">Сравнение слов</span></div><div class="light-card-wrap"><div class="row-sub">Какое слово подходит к ситуации?</div><div class="light-term" style="font-size:24px">${esc(item.question_ru||'Выбери точное слово')}</div><div class="contrast-options">${options}</div>${answered?`<div class="contrast-explanation"><strong>${session.contrastChoice===Number(item.correct_index)?'✓ Верно':'Запомни различие'}</strong><p>${esc(item.difference_ru||'')}</p><p style="margin-top:10px;font-weight:650">${esc(item.example_foreign||'')}</p>${item.example_pinyin?`<p style="color:var(--text-secondary)">${esc(item.example_pinyin)}</p>`:''}<p>${esc(item.example_ru||'')}</p></div><button class="light-action-btn primary" onclick="nextContrastCard()">Следующая пара →</button>`:''}</div>`;
+                document.getElementById('progress').style.width=((session.pos/session.queue.length)*100)+'%';document.getElementById('rateRow').innerHTML='';document.getElementById('rateRow').classList.remove('show');document.getElementById('navRow').innerHTML='';if(animate){cardEl.classList.remove('enter');void cardEl.offsetWidth;cardEl.classList.add('enter');}return;
+            }
             const recall = isRecallMode(card);
             const qClass = `question-text ${cjk}`;
             const questionHtml = (!recall || textShown)
@@ -1449,7 +1656,9 @@
             let bottomHint = session.kind === 'new'
                 ? (card.image ? (imageShown ? 'Нажми ещё раз, чтобы открыть перевод' : 'Нажми, чтобы увидеть картинку') : 'Нажми, чтобы открыть перевод')
                 : (textShown ? 'Нажми, чтобы открыть перевод' : 'Нажми на карточку, чтобы открыть иностранный текст');
-            const bottomContent = answerShown ? `<div class="answer-text">${esc(card.answer)}</div>` : `<div class="zone-hint">${bottomHint}</div>`;
+            const chunks = Array.isArray(card.chunks) ? card.chunks : [];
+            const chunkPanel = (answerShown && chunks.length) ? `<button class="chunk-toggle" onclick="toggleChunks()">${session.showChunks ? 'Скрыть разбор' : 'Разобрать фразу по частям'}</button>${session.showChunks ? `<div class="chunk-panel">${chunks.map(x => `<div class="chunk-item"><div><div class="chunk-foreign">${esc(x.foreign || '')}</div>${x.pinyin ? `<div class="chunk-pinyin">${esc(x.pinyin)}</div>` : ''}</div><div class="chunk-meaning">${esc(x.meaning_ru || '')}</div></div>`).join('')}</div>` : ''}` : '';
+            const bottomContent = answerShown ? `<div class="answer-text">${esc(card.answer)}</div>${chunkPanel}` : `<div class="zone-hint">${bottomHint}</div>`;
 
             cardEl.innerHTML = `
                 <div class="card-top-row">
@@ -1457,7 +1666,7 @@
                     <span class="card-counter">${session.pos + 1} из ${session.queue.length}</span>
                     <span class="top-right">
                         ${canFlag ? `<button class="mini-btn flag" onclick="toggleImageFlag()" title="Пожаловаться на картинку">${card.image ? '🚩' : '🖼'}</button>` : ''}
-                        ${session.kind === 'repeat' ? `<span class="mini-btn" title="Свайп вверх — забыл · вниз — вспомнил">↕</span>` : ''}
+                        ${session.kind === 'repeat' ? `<span class="mini-btn" title="Подсказка: свайп вверх — забыл · вниз — вспомнил" aria-label="Подсказка по свайпу">↕</span>` : ''}
                     </span>
                 </div>
                 <div class="zone zone-top ${card.image ? '' : 'no-img'}" id="zoneTop">
@@ -1527,6 +1736,7 @@
             if (isRecallMode(card)) {                    // повтор: по нажатию открываем только иностранный текст
                 if (!textShown) {
                     textShown = true;
+                    if (session.recallAttempt) session.recallAttempt.textRevealed = true;
                     if (autoSpeak) speakText(card.question);
                 }
                 renderCard(false);
@@ -1543,6 +1753,7 @@
             if (isRecallMode(card)) {                    // повтор: картинка (уже видна) → текст → перевод → сброс
                 if (!textShown) {
                     textShown = true;
+                    if (session.recallAttempt) session.recallAttempt.textRevealed = true;
                     if (autoSpeak) speakText(card.question);
                 } else if (!answerShown) answerShown = true;
                 else { textShown = false; answerShown = false; }
@@ -1605,7 +1816,7 @@
         function setupGestures() {
             const cardEl = document.getElementById('flashcard');
             cardEl.addEventListener('pointerdown', (e) => {
-                if (mode !== 'card' || ratingInProgress || e.target.closest('button')) return;
+                if (mode !== 'card' || ratingInProgress || (session && (session.kind === 'light' || session.kind === 'contrast')) || e.target.closest('button')) return;
                 if (e.pointerType === 'mouse' && e.button !== 0) return;
                 drag = { x: e.clientX, y: e.clientY, dx: 0, dy: 0, moving: false, id: e.pointerId, target: e.target };
             });
