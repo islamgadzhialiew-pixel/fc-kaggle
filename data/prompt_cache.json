@@ -1,0 +1,1122 @@
+{
+ "english-semantic-v2 || Pick up the phone || Возьми телефон": {
+  "scene": "close-up of hands lifting a black smartphone off a wooden office desk, bright room",
+  "ru": "Возьми телефон"
+ },
+ "english-semantic-v2 || Put the cup down on the table || Поставь чашку на стол": {
+  "scene": "close-up of hands placing a ceramic mug onto a polished wooden tabletop, kitchen",
+  "ru": "Поставь чашку на стол"
+ },
+ "english-semantic-v2 || Move the book aside || Отодвинь книгу в сторону": {
+  "scene": "close-up of hands pushing a hardcover book sideways across a white study desk",
+  "ru": "Отодвинь книгу в сторону"
+ },
+ "english-semantic-v2 || Move the box over here || Передвинь коробку сюда": {
+  "scene": "close-up of hands pulling a large cardboard box closer across a concrete floor, warehouse",
+  "ru": "Передвинь коробку сюда"
+ },
+ "english-semantic-v2 || Put the key in your pocket || Положи ключ в карман": {
+  "scene": "close-up of hands sliding a metal key inside a denim jacket pocket, hallway",
+  "ru": "Положи ключ в карман"
+ },
+ "english-semantic-v2 || Take the key out of your pocket || Достань ключ из кармана": {
+  "scene": "close-up of hands pulling a small metal key out from a fabric pocket, hallway",
+  "ru": "Достань ключ из кармана"
+ },
+ "english-semantic-v2 || Give me the pen || Дай мне ручку": {
+  "scene": "close-up of hands extending a blue ballpoint pen forward across a wooden table, office",
+  "ru": "Дай мне ручку"
+ },
+ "english-semantic-v2 || Lift the box up || Подними коробку": {
+  "scene": "close-up of hands holding a heavy cardboard box high above a wooden table, empty space underneath",
+  "ru": "Подними коробку"
+ },
+ "english-semantic-v2 || Lower the box slowly || Медленно опусти коробку": {
+  "scene": "close-up of hands slowly lowering a cardboard box until it touches a wooden table, kitchen",
+  "ru": "Медленно опусти коробку"
+ },
+ "english-semantic-v2 || Tilt the bottle slightly || Слегка наклони бутылку": {
+  "scene": "close-up of hands tilting a glass bottle slightly to the side over a kitchen counter",
+  "ru": "Слегка наклони бутылку"
+ },
+ "english-semantic-v2 || Keep the bottle upright || Держи бутылку вертикально": {
+  "scene": "close-up of hands holding a clear glass bottle perfectly straight and vertical, wooden kitchen counter background",
+  "ru": "Держи бутылку вертикально"
+ },
+ "english-semantic-v2 || Bring it closer || Поднеси это ближе": {
+  "scene": "close-up of hands pulling a large ceramic mug very close to the edge of a wooden table, bright living room",
+  "ru": "Поднеси это ближе"
+ },
+ "english-semantic-v2 || Move it out of the way || Убери это с дороги": {
+  "scene": "close-up of hands lifting a heavy cardboard box completely off the middle of a hallway floor, bright interior",
+  "ru": "Убери это с дороги"
+ },
+ "english-semantic-v2 || Turn the phone around || Поверни телефон": {
+  "scene": "close-up of hands rotating a black smartphone 180 degrees on a clean white desk, modern office",
+  "ru": "Поверни телефон"
+ },
+ "english-semantic-v2 || Give the bottle a good shake || Хорошенько встряхни бутылку": {
+  "scene": "close-up of hands vigorously shaking a sealed glass bottle filled with cloudy liquid, brightly lit kitchen",
+  "ru": "Хорошенько встряхни бутылку"
+ },
+ "english-semantic-v2 || Be careful. Don't drop the glass. || Осторожно. Не урони стакан.": {
+  "scene": "close-up of hands carefully holding a fragile crystal glass over a kitchen counter with a worried expression",
+  "ru": "Осторожно. Не урони стакан."
+ },
+ "english-semantic-v2 || Carry the laptop carefully || Аккуратно неси ноутбук": {
+  "scene": "close-up of hands firmly and steadily carrying an open laptop across a sunny wooden floor, living room",
+  "ru": "Аккуратно неси ноутбук"
+ },
+ "english-semantic-v2 || Set the plate down gently || Аккуратно поставь тарелку": {
+  "scene": "close-up of hands slowly and gently placing a white ceramic plate down onto a wooden table surface, kitchen",
+  "ru": "Аккуратно поставь тарелку"
+ },
+ "english-semantic-v2 || Turn the cup upside down || Переверни чашку вверх дном": {
+  "scene": "close-up of hands turning a ceramic coffee cup completely upside down onto a white saucer, kitchen table",
+  "ru": "Переверни чашку вверх дном"
+ },
+ "english-semantic-v2 || Leave the keys || Оставь ключи": {
+  "scene": "close-up of hands placing a heavy metal ring with keys down onto a wooden hallway console table, interior",
+  "ru": "Оставь ключи"
+ },
+ "english-semantic-v2 || I've had warmer welcomes, I'll say that much. || Скажем так, меня и теплее встречали.": {
+  "scene": "A man stands in a brightly lit office doorway with his arms crossed while two colleagues look away coldly without greeting him, hallway",
+  "ru": "Скажем так, меня и теплее встречали."
+ },
+ "english-semantic-v2 || The launch didn't exactly go swimmingly, did it? || Запуск прошёл, прямо скажем, не как по маслу, да?": {
+  "scene": "An engineer stares with a disappointed expression at a smoking control console inside a modern satellite control room, desk",
+  "ru": "Запуск прошёл, прямо скажем, не как по маслу, да?"
+ },
+ "english-semantic-v2 || He was less than thrilled when he found out. || Когда он об этом узнал, то, мягко говоря, не обрадовался.": {
+  "scene": "A man frowns heavily at a digital tablet showing a low balance while sitting at a wooden kitchen table, morning",
+  "ru": "Когда он об этом узнал, то, мягко говоря, не обрадовался."
+ },
+ "english-semantic-v2 || Awkward? That's the understatement of the year. || Неловко? Это ещё мягко сказано.": {
+  "scene": "A man covers his face with both hands in intense embarrassment while sitting on a living room sofa during a quiet party",
+  "ru": "Неловко? Это ещё мягко сказано."
+ },
+ "english-semantic-v2 || Well, it's an acquired taste, to put it kindly. || Ну, это, если сказать помягче, на любителя.": {
+  "scene": "A man makes a doubtful face while tasting a dark bitter drink from a small ceramic cup in a cozy cafe",
+  "ru": "Ну, это, если сказать помягче, на любителя."
+ },
+ "english-semantic-v2 || Finishing that in a week is no mean feat. || Закончить такое за неделю — это, между прочим, немалое достижение.": {
+  "scene": "A worker proudly wipes sweat from his forehead while admiring a massive completed complex steel bridge, sunny day",
+  "ru": "Закончить такое за неделю — это, между прочим, немалое достижение."
+ },
+ "english-semantic-v2 || Honestly, you could do a lot worse than Sam. || Честно говоря, Сэм — далеко не худший вариант.": {
+  "scene": "A woman smiles warmly while reviewing a reliable mechanic repair car engine inside a busy auto garage",
+  "ru": "Честно говоря, Сэм — далеко не худший вариант."
+ },
+ "english-semantic-v2 || I can't say I'm not a bit tempted. || Не скажу, что меня совсем не тянет.": {
+  "scene": "A woman looks with great interest at a large shiny red sports car parked inside a bright showroom",
+  "ru": "Не скажу, что меня совсем не тянет."
+ },
+ "english-semantic-v2 || Don't quote me on this, but I think she's moving to Leeds. || Я за это не ручаюсь, но, кажется, она переезжает в Лидс.": {
+  "scene": "A woman whispers a secret into her friend ear while shielding her mouth with her hand inside a quiet library",
+  "ru": "Я за это не ручаюсь, но, кажется, она переезжает в Лидс."
+ },
+ "english-semantic-v2 || I dare say he'll come round in the end. || Пожалуй, в конце концов он всё-таки согласится.": {
+  "scene": "A man nods his head slowly with a soft smile while listening to a colleague speak across a meeting room table",
+  "ru": "Пожалуй, в конце концов он всё-таки согласится."
+ },
+ "english-semantic-v2 || For all I know, she's already left the country. || Кто её знает, может, она уже уехала из страны.": {
+  "scene": "A man sitting at a messy wooden desk with a passport and open map, looking thoughtfully out a bright sunny apartment window.",
+  "ru": "Кто её знает, может, она уже уехала из страны."
+ },
+ "english-semantic-v2 || If I had to hazard a guess, I'd say it's the fuse. || Если уж гадать, то, скорее всего, дело в предохранителе.": {
+  "scene": "An electrician standing in a dim utility room, pointing a flashlight at an open circuit breaker box while scratching his head thoughtfully.",
+  "ru": "Если уж гадать, то, скорее всего, дело в предохранителе."
+ },
+ "english-semantic-v2 || The way I heard it, he just walked out on them. || Судя по тому, что до меня дошло, он просто взял и бросил их.": {
+  "scene": "A man sitting alone at a quiet corner table in a dimly lit cafe, looking down at his empty coffee cup with a serious expression.",
+  "ru": "Судя по тому, что до меня дошло, он просто взял и бросил их."
+ },
+ "english-semantic-v2 || She told me to get lost, or words to that effect. || Она послала меня куда подальше — или что-то в этом духе.": {
+  "scene": "A frustrated woman standing by a park bench, waving her hand dismissively at a man walking away in the distance.",
+  "ru": "Она послала меня куда подальше — или что-то в этом духе."
+ },
+ "english-semantic-v2 || There's something to be said for just keeping it simple. || В том, чтобы не усложнять, всё-таки есть свой резон.": {
+  "scene": "A carpenter smiling while assembling a plain wooden stool in a sunlit workshop, holding just a simple hammer and a wooden peg.",
+  "ru": "В том, чтобы не усложнять, всё-таки есть свой резон."
+ },
+ "english-semantic-v2 || If anything, it's got a bit worse since the update. || Скорее уж, после обновления стало даже чуть хуже.": {
+  "scene": "A man staring at a frozen computer screen displaying an error message while sitting at a cluttered wooden home office desk.",
+  "ru": "Скорее уж, после обновления стало даже чуть хуже."
+ },
+ "english-semantic-v2 || If I'm being charitable, he just misread the room. || Если быть к нему снисходительным, он просто не уловил общего настроения.": {
+  "scene": "A man standing awkwardly alone in the corner of a crowded corporate party, watching colleagues chat while holding a glass of juice.",
+  "ru": "Если быть к нему снисходительным, он просто не уловил общего настроения."
+ },
+ "english-semantic-v2 || Call me old-fashioned, but I think people should just talk. || Может, я старомоден, но, по-моему, людям надо просто разговаривать.": {
+  "scene": "An elderly man sitting on a wooden porch bench, holding an old-fashioned telephone receiver and smiling warmly toward the camera.",
+  "ru": "Может, я старомоден, но, по-моему, людям надо просто разговаривать."
+ },
+ "english-semantic-v2 || I wouldn't put it past him to make the whole thing up. || От него станется всё это выдумать.": {
+  "scene": "A mischievous boy standing behind a living room sofa with a guilty grin, hiding a toy behind his back while an adult looks away.",
+  "ru": "От него станется всё это выдумать."
+ },
+ "english-semantic-v2 || Truth be told, I never really warmed to the guy. || По правде говоря, этот тип мне так и не пришёлся по душе.": {
+  "scene": "A man sitting stiffly across a conference table from a cheerful colleague, crossing his arms and looking away with a polite, cold smile.",
+  "ru": "По правде говоря, этот тип мне так и не пришёлся по душе."
+ },
+ "english-semantic-v2 || I'm with you on the first bit, but that's where you lose me. || Первую часть я принимаю, а вот тут вы меня теряете.": {
+  "scene": "A man sitting at a desk nods in agreement while listening to a colleague, then suddenly looks confused and raises his hands with a puzzled expression",
+  "ru": "Первую часть я принимаю, а вот тут вы меня теряете."
+ },
+ "english-semantic-v2 || I'll grant you that, but it still doesn't add up. || Ладно, тут не поспоришь, но всё равно что-то не сходится.": {
+  "scene": "A woman nodding thoughtfully at a table covered in papers, then shaking her head with a skeptical expression while looking at a calculator",
+  "ru": "Ладно, тут не поспоришь, но всё равно что-то не сходится."
+ },
+ "english-semantic-v2 || And who died and made you boss, exactly? || И кто тебя, интересно, назначил главным?": {
+  "scene": "An annoyed office worker standing with hands on hips, staring incredulously at a coworker who is arrogantly giving orders in the room",
+  "ru": "И кто тебя, интересно, назначил главным?"
+ },
+ "english-semantic-v2 || Careful, that argument cuts both ways, you know. || Осторожнее, этот довод работает и против вас, между прочим.": {
+  "scene": "Two business people sitting across a wooden conference table, looking seriously at each other while pointing at a shared document that affects both sides",
+  "ru": "Осторожнее, этот довод работает и против вас, между прочим."
+ },
+ "english-semantic-v2 || Knock yourself out, but you'll be wasting your time. || Ну давай, на здоровье, только время зря потратишь.": {
+  "scene": "A man shrugging and smiling dismissively while watching a colleague enthusiastically start a difficult task at a cluttered desk in an office",
+  "ru": "Ну давай, на здоровье, только время зря потратишь."
+ },
+ "english-semantic-v2 || Thanks, I'll take that under advisement. || Спасибо, приму к сведению.": {
+  "scene": "A businessman listening politely to advice from a colleague in an office, nodding calmly while holding a pen without writing anything down",
+  "ru": "Спасибо, приму к сведению."
+ },
+ "english-semantic-v2 || Tell you what, let's split the difference and be done with it. || Знаешь что, давай поделим разницу пополам и закроем вопрос.": {
+  "scene": "Two negotiators sitting across a wooden table shaking hands firmly to finalize a compromise agreement in a brightly lit modern office",
+  "ru": "Знаешь что, давай поделим разницу пополам и закроем вопрос."
+ },
+ "english-semantic-v2 || I can move on the price, but I won't budge on the deadline. || По цене я могу уступить, а вот по срокам не сдвинусь.": {
+  "scene": "A merchant pointing flexibly at a price tag on a table while firmly placing a heavy calendar down on the desk with a serious expression",
+  "ru": "По цене я могу уступить, а вот по срокам не сдвинусь."
+ },
+ "english-semantic-v2 || How about I throw in free delivery if we shake on it today? || Давайте так: бесплатная доставка в придачу, если ударим по рукам сегодня.": {
+  "scene": "Two business partners shaking hands warmly over a desk while a delivery box sits nearby, sealing a mutually beneficial deal today",
+  "ru": "Давайте так: бесплатная доставка в придачу, если ударим по рукам сегодня."
+ },
+ "english-semantic-v2 || I think you're overplaying your hand a bit here. || По-моему, ты перегибаешь палку, слишком полагаясь на свои козыри.": {
+  "scene": "A confident poker player nervously pushing too many chips forward across a felt casino table while watching opponents with a tense smile",
+  "ru": "По-моему, ты перегибаешь палку, слишком полагаясь на свои козыри."
+ },
+ "english-semantic-v2 || You keep moving the goalposts every time we get close. || Каждый раз, когда мы почти договорились, ты меняешь правила игры.": {
+  "scene": "A frustrated businessman standing in a modern office, pointing at a whiteboard full of changed project requirements while talking to an employee.",
+  "ru": "Каждый раз, когда мы почти договорились, ты меняешь правила игры."
+ },
+ "english-semantic-v2 || We're nearly there. We just need to hammer out the details. || Мы почти у цели, осталось только утрясти детали.": {
+  "scene": "Two colleagues sitting across a wooden conference table in a bright room, intently discussing papers and pointing at a contract draft.",
+  "ru": "Мы почти у цели, осталось только утрясти детали."
+ },
+ "english-semantic-v2 || Let's hash it out now, before it starts to fester. || Давай разберёмся сейчас, пока обида не успела разрастись.": {
+  "scene": "Two business partners sitting closely at a cafe table, earnestly talking things through to resolve a tense misunderstanding before it worsens.",
+  "ru": "Давай разберёмся сейчас, пока обида не успела разрастись."
+ },
+ "english-semantic-v2 || Can we all dial it down a notch, please? || Давайте все немного сбавим обороты, ладно?": {
+  "scene": "A calm manager holding up both hands in a soothing gesture during a heated team meeting in a brightly lit conference room.",
+  "ru": "Давайте все немного сбавим обороты, ладно?"
+ },
+ "english-semantic-v2 || Hang on, I think we've got our wires crossed here. || Погодите, кажется, мы друг друга не так поняли.": {
+  "scene": "Two colleagues looking at each other with sudden realization in an office, laughing slightly after noticing a major misunderstanding in their plans.",
+  "ru": "Погодите, кажется, мы друг друга не так поняли."
+ },
+ "english-semantic-v2 || Nobody's jumping down your throat. I'm just asking. || На тебя никто не набрасывается, я просто спрашиваю.": {
+  "scene": "A man holding his palms up defensively while a colleague gestures calmly during an intense discussion in a living room.",
+  "ru": "На тебя никто не набрасывается, я просто спрашиваю."
+ },
+ "english-semantic-v2 || That's a bit rich coming from someone who's late every day. || Чья бы корова мычала — ты сам каждый день опаздываешь.": {
+  "scene": "A man looking skeptically at a chronically late colleague who is rushing into a brightly lit office holding a coffee cup.",
+  "ru": "Чья бы корова мычала — ты сам каждый день опаздываешь."
+ },
+ "english-semantic-v2 || Oh, come off it, you can't seriously expect me to buy that. || Да брось, не рассчитываешь же ты, что я на это куплюсь.": {
+  "scene": "A woman shaking her head with an incredulous smile while listening to a coworker telling an obviously unbelievable story in an office kitchen.",
+  "ru": "Да брось, не рассчитываешь же ты, что я на это куплюсь."
+ },
+ "english-semantic-v2 || I'm not even going to dignify that with a response. || Я даже отвечать на такое не собираюсь — много чести.": {
+  "scene": "A man turning away with a dismissive expression and crossed arms, refusing to answer an absurd comment made by someone nearby.",
+  "ru": "Я даже отвечать на такое не собираюсь — много чести."
+ },
+ "english-semantic-v2 || Not to put too fine a point on it, this plan is a disaster. || Если уж совсем откровенно, этот план — катастрофа.": {
+  "scene": "A blunt business consultant speaking firmly to a room full of attentive executives while pointing at a failing financial report on a projector screen.",
+  "ru": "Если уж совсем откровенно, этот план — катастрофа."
+ },
+ "english-semantic-v2 || Somebody pinch me, I can't believe they actually said yes. || Ущипните меня, не верится, что они и правда согласились!": {
+  "scene": "A wide-eyed man staring at his smartphone screen in utter disbelief while sitting on a living room sofa, holding his hand up with thumb and index finger pinching his own forearm.",
+  "ru": "Ущипните меня, не верится, что они и правда согласились!"
+ },
+ "english-semantic-v2 || He's been banging on about that promotion all week. || Он всю неделю только и твердит про это повышение.": {
+  "scene": "A man enthusiastically gesturing with his hands while talking to a colleague across an office desk, pointing excitedly at a newly placed promotion plaque on the wall.",
+  "ru": "Он всю неделю только и твердит про это повышение."
+ },
+ "english-semantic-v2 || I put my foot in it big time at dinner last night. || Вчера за ужином я ляпнул такую бестактность, что хуже некуда.": {
+  "scene": "A man sitting at a crowded dinner table with a mortified expression, hand covering his face in embarrassment while other guests stare at him in awkward silence.",
+  "ru": "Вчера за ужином я ляпнул такую бестактность, что хуже некуда."
+ },
+ "english-semantic-v2 || Well, thank God for small mercies. At least nobody got hurt. || Ну, и на том спасибо. Хотя бы никто не пострадал.": {
+  "scene": "A woman standing in a minor car fender-bender scene by the roadside, letting out a massive sigh of relief with her eyes closed and hands resting on her chest.",
+  "ru": "Ну, и на том спасибо. Хотя бы никто не пострадал."
+ },
+ "english-semantic-v2 || I was absolutely gobsmacked when I opened that letter. || Я просто остолбенел, когда открыл это письмо.": {
+  "scene": "A person standing frozen in the middle of a hallway, staring wide-eyed at a single piece of paper held loosely in trembling hands, completely shocked.",
+  "ru": "Я просто остолбенел, когда открыл это письмо."
+ },
+ "english-semantic-v2 || Hindsight's a wonderful thing, but I should've seen it coming. || Задним умом все крепки, но мне следовало это предвидеть.": {
+  "scene": "A man sitting alone at a kitchen table with a regretful expression, palm pressed against his forehead as he looks down at a stack of unpaid bills.",
+  "ru": "Задним умом все крепки, но мне следовало это предвидеть."
+ },
+ "english-semantic-v2 || You look like the cat that got the cream. Come on, spill! || У тебя вид как у кота, объевшегося сметаны. Давай, выкладывай!": {
+  "scene": "A grinning woman sitting at a café table, leaning forward with a triumphant and mischievous smile while her friend gestures eagerly for her to start talking.",
+  "ru": "У тебя вид как у кота, объевшегося сметаны. Давай, выкладывай!"
+ },
+ "english-semantic-v2 || I'm fed up to the back teeth with their excuses. || Эти их отговорки мне уже вот где сидят.": {
+  "scene": "An exhausted man sitting at an office desk, rubbing his temples in deep frustration while staring at a messy pile of paperwork and rejected project reports.",
+  "ru": "Эти их отговорки мне уже вот где сидят."
+ },
+ "english-semantic-v2 || I'll never live this down, you know. It's on video. || Мне это теперь до конца жизни будут припоминать. Всё ведь на видео.": {
+  "scene": "A man hiding his face in his hands in deep embarrassment while sitting on a couch, with a laptop open on the coffee table displaying a freeze-frame of him falling.",
+  "ru": "Мне это теперь до конца жизни будут припоминать. Всё ведь на видео."
+ },
+ "english-semantic-v2 || Phew, that was a close shave. Another second and he'd have hit us. || Уф, пронесло! Ещё секунда, и он бы в нас врезался.": {
+  "scene": "A driver gripping a steering wheel tightly with wide eyes, sweating inside a car while watching a large truck narrowly blur past the windshield on a wet highway.",
+  "ru": "Уф, пронесло! Ещё секунда, и он бы в нас врезался."
+ },
+ "english-semantic-v2 || Her resignation came right out of left field. || Её заявление об уходе свалилось как снег на голову.": {
+  "scene": "A stunned office manager staring wide-eyed at a resignation letter lying on his wooden desk, bright sunny office.",
+  "ru": "Её заявление об уходе свалилось как снег на голову."
+ },
+ "english-semantic-v2 || Looks like I've missed the boat on that flat. || Похоже, с этой квартирой поезд уже ушёл.": {
+  "scene": "A disappointed man looking at a tablet showing a rented apartment advertisement with a large sold stamp on it, hallway.",
+  "ru": "Похоже, с этой квартирой поезд уже ушёл."
+ },
+ "english-semantic-v2 || I'm chuffed to bits with how it all turned out. || Я невероятно доволен тем, как всё вышло.": {
+  "scene": "A smiling man holding a glowing trophy in his hands while jumping with joy in a brightly lit modern living room.",
+  "ru": "Я невероятно доволен тем, как всё вышло."
+ },
+ "english-semantic-v2 || Something about him just rubs me up the wrong way. || Есть в нём что-то такое, что меня жутко раздражает.": {
+  "scene": "A man crossing his arms with an annoyed grimace while glaring at a coworker talking nearby in an open office space.",
+  "ru": "Есть в нём что-то такое, что меня жутко раздражает."
+ },
+ "english-semantic-v2 || I ended up with egg on my face when the demo crashed. || Когда на демонстрации всё рухнуло, я остался в дураках.": {
+  "scene": "A panicked speaker standing on a conference stage with a frozen error screen on a large projector behind him, auditorium.",
+  "ru": "Когда на демонстрации всё рухнуло, я остался в дураках."
+ },
+ "english-semantic-v2 || It was touch and go for a while, but she pulled through. || Какое-то время всё висело на волоске, но она выкарабкалась.": {
+  "scene": "A relieved doctor holding a medical chart and smiling gently beside a patient resting in a bright hospital room bed.",
+  "ru": "Какое-то время всё висело на волоске, но она выкарабкалась."
+ },
+ "english-semantic-v2 || I had to do a double take when I saw the price. || Увидев цену, я глазам своим не поверил и посмотрел ещё раз.": {
+  "scene": "A shocked shopper in a grocery store staring at a price tag on a shelf with eyes wide open in disbelief.",
+  "ru": "Увидев цену, я глазам своим не поверил и посмотрел ещё раз."
+ },
+ "english-semantic-v2 || What I wouldn't give to have that summer back. || Всё бы отдал, лишь бы вернуть то лето.": {
+  "scene": "A nostalgic man looking at an old vintage photograph of a sunny beach while standing by his living room window.",
+  "ru": "Всё бы отдал, лишь бы вернуть то лето."
+ },
+ "english-semantic-v2 || One more word out of him and I won't be responsible for my actions. || Ещё слово от него, и я за себя не ручаюсь.": {
+  "scene": "An angry man clenching his fists tightly while glaring aggressively at someone speaking off camera, dimly lit room.",
+  "ru": "Ещё слово от него, и я за себя не ручаюсь."
+ },
+ "english-semantic-v2 || Oh, colour me surprised. The train's late again. || Ну надо же, какая неожиданность. Поезд опять опаздывает.": {
+  "scene": "A sarcastic commuter rolling his eyes while staring at a station departure board showing delayed train times, platform.",
+  "ru": "Ну надо же, какая неожиданность. Поезд опять опаздывает."
+ },
+ "english-semantic-v2 || I'm minding my own business, right, when the whole ceiling caves in. || Сижу себе, никого не трогаю — и тут весь потолок как рухнет.": {
+  "scene": "A man sitting calmly at a wooden kitchen table drinking tea while large chunks of plaster suddenly fall from the ceiling onto the floor behind him",
+  "ru": "Сижу себе, никого не трогаю — и тут весь потолок как рухнет."
+ },
+ "english-semantic-v2 || Cut to three hours later, and we're still waiting for the plumber. || Перематываем на три часа вперёд: мы всё ещё ждём сантехника.": {
+  "scene": "Close-up of hands holding a wristwatch showing a three-hour time jump while sitting on a worn sofa in a messy living room",
+  "ru": "Перематываем на три часа вперёд: мы всё ещё ждём сантехника."
+ },
+ "english-semantic-v2 || Wouldn't you know it, the sun came out the minute I bought an umbrella. || Ну конечно: стоило купить зонт — и тут же выглянуло солнце.": {
+  "scene": "A man standing on a sunny park pathway holding a brand new umbrella while bright warm sunlight streams down from a clear blue sky",
+  "ru": "Ну конечно: стоило купить зонт — и тут же выглянуло солнце."
+ },
+ "english-semantic-v2 || And who should walk in but my old maths teacher, in a tutu. || И кто, вы думаете, заходит? Мой бывший учитель математики — в балетной пачке.": {
+  "scene": "A man looking surprised as an eccentric school teacher wearing a fluffy pink tutu walks through the doorway of a cozy café",
+  "ru": "И кто, вы думаете, заходит? Мой бывший учитель математики — в балетной пачке."
+ },
+ "english-semantic-v2 || It slowly dawned on me I'd been talking to his twin all along. || Постепенно до меня дошло: весь разговор шёл с его близнецом.": {
+  "scene": "A woman standing in a hallway with a sudden realization expression on her face as she looks at two identical twin brothers standing side by side",
+  "ru": "Постепенно до меня дошло: весь разговор шёл с его близнецом."
+ },
+ "english-semantic-v2 || And that's when it all kicked off outside the pub. || И вот тут-то у паба и началась заваруха.": {
+  "scene": "A group of people shouting and arguing aggressively on the street pavement right outside the brightly lit entrance of a neighborhood pub",
+  "ru": "И вот тут-то у паба и началась заваруха."
+ },
+ "english-semantic-v2 || As luck would have it, the one guy who could help was on holiday. || Как назло, единственный, кто мог помочь, был в отпуске.": {
+  "scene": "A frustrated man staring at a closed office door with an out-of-office vacation sign hanging on the doorknob",
+  "ru": "Как назло, единственный, кто мог помочь, был в отпуске."
+ },
+ "english-semantic-v2 || The upshot was, we missed the flight and ate crisps for dinner. || Итог такой: мы опоздали на рейс и ужинали чипсами.": {
+  "scene": "Two disappointed travelers sitting on airport luggage bags eating potato chips from a crinkled bag while looking at a delayed flight departure board",
+  "ru": "Итог такой: мы опоздали на рейс и ужинали чипсами."
+ },
+ "english-semantic-v2 || So she goes, \"You're joking,\" and I'm like, \"I wish.\" || Она мне: «Ты шутишь?», а я ей: «Да если бы!»": {
+  "scene": "Two friends talking in a coffee shop with one woman leaning forward with a shocked expression and the other gesturing with her palms up in disbelief",
+  "ru": "Она мне: «Ты шутишь?», а я ей: «Да если бы!»"
+ },
+ "english-semantic-v2 || I asked when the baby was due. Cue the awkward silence. || Спрашиваю, когда ей рожать. Дальше — неловкая тишина.": {
+  "scene": "A group of people sitting around a dinner table staring downward in total awkward silence after an uncomfortable question was asked",
+  "ru": "Спрашиваю, когда ей рожать. Дальше — неловкая тишина."
+ },
+ "english-semantic-v2 || Not that I'm bitter or anything, but I never got my deposit back. || Не то чтобы я таил обиду, но залог мне так и не вернули.": {
+  "scene": "A frustrated man sitting at a kitchen table, crossing his arms and looking resentfully toward an empty apartment hallway, brightly lit room.",
+  "ru": "Не то чтобы я таил обиду, но залог мне так и не вернули."
+ },
+ "english-semantic-v2 || To hear him tell it, he practically fought off a bear. || Послушать его, так он чуть ли не от медведя отбился.": {
+  "scene": "A boastful man sitting in a crowded pub, gesturing wildly with his hands while telling an exaggerated story to amused friends.",
+  "ru": "Послушать его, так он чуть ли не от медведя отбился."
+ },
+ "english-semantic-v2 || By all accounts, she walked out halfway through the toast. || Если верить очевидцам, она встала и вышла прямо посреди тоста.": {
+  "scene": "A woman abruptly standing up and walking away from a decorated dining table during a festive family dinner celebration, indoor setting.",
+  "ru": "Если верить очевидцам, она встала и вышла прямо посреди тоста."
+ },
+ "english-semantic-v2 || He swore blind it wasn't him, but we all saw the footage. || Он клялся и божился, что это не он, но мы все видели запись.": {
+  "scene": "A defensive man shaking his head and denying something while his friends point at a security camera monitor displaying his actions, living room.",
+  "ru": "Он клялся и божился, что это не он, но мы все видели запись."
+ },
+ "english-semantic-v2 || He made out he'd been there from the start, which was rubbish. || Он уверял, будто был там с самого начала, а это сплошная чушь.": {
+  "scene": "A smug man speaking confidently to a small group of colleagues in an office meeting room, looking dishonest while gesturing with one hand.",
+  "ru": "Он уверял, будто был там с самого начала, а это сплошная чушь."
+ },
+ "english-semantic-v2 || She let slip that they were thinking of selling the house. || Она проговорилась, что они думают продать дом.": {
+  "scene": "A woman covering her mouth with her hand in sudden realization while sitting at a coffee shop table with a surprised friend across from her.",
+  "ru": "Она проговорилась, что они думают продать дом."
+ },
+ "english-semantic-v2 || Mind you, he's never let the facts get in the way of a good story. || Хотя, надо сказать, он никогда не давал фактам испортить хорошую историю.": {
+  "scene": "An expressive man smiling broadly and exaggerating a story with hand gestures at a dinner party, while guests laugh and listen.",
+  "ru": "Хотя, надо сказать, он никогда не давал фактам испортить хорошую историю."
+ },
+ "english-semantic-v2 || Sorry, I'm getting ahead of myself — let me back up a second. || Простите, я забегаю вперёд — сейчас вернусь на шаг назад.": {
+  "scene": "A speaker raising a hand to pause a presentation in a bright conference room, smiling apologetically at the audience while stepping backward.",
+  "ru": "Простите, я забегаю вперёд — сейчас вернусь на шаг назад."
+ },
+ "english-semantic-v2 || Hang on, I've lost my thread. Where was I going with this? || Погоди, я потерял нить. К чему я вёл?": {
+  "scene": "A man rubbing his forehead in a cozy study, looking confused and trying to remember his thought while holding a pen over a notebook.",
+  "ru": "Погоди, я потерял нить. К чему я вёл?"
+ },
+ "english-semantic-v2 || Apropos of nothing, did I ever tell you about my neighbour's goat? || Ни к селу ни к городу: я тебе когда-нибудь рассказывал про козу моего соседа?": {
+  "scene": "A cheerful man suddenly bringing up a bizarre topic while sitting on a park bench, looking at his puzzled friend with a wide grin.",
+  "ru": "Ни к селу ни к городу: я тебе когда-нибудь рассказывал про козу моего соседа?"
+ },
+ "english-semantic-v2 || Fine, I'll fall on my sword, but you owe me a drink. || Ладно, вину возьму на себя, но с тебя выпивка.": {
+  "scene": "A man in a business suit raising his hand to take total responsibility during a tense corporate meeting around a glass conference table, office.",
+  "ru": "Ладно, вину возьму на себя, но с тебя выпивка."
+ },
+ "english-semantic-v2 || Somebody's going to have to carry the can for this. || Кому-то придётся стать крайним в этой истории.": {
+  "scene": "A man standing alone and looking guilty while holding a large stack of fallen files in front of stern colleagues, office hallway.",
+  "ru": "Кому-то придётся стать крайним в этой истории."
+ },
+ "english-semantic-v2 || I'm up to my eyes in it this week, so it'll have to wait. || У меня на этой неделе дел по горло, так что придётся подождать.": {
+  "scene": "An overwhelmed man sitting at his desk buried under enormous towering stacks of paperwork, working late at night in an office.",
+  "ru": "У меня на этой неделе дел по горло, так что придётся подождать."
+ },
+ "english-semantic-v2 || Guess what landed in my lap at five o'clock on a Friday. || Угадай, что свалилось мне на голову в пять вечера в пятницу.": {
+  "scene": "A man staring in disbelief at a huge new pile of documents suddenly placed on his desk just before leaving, office.",
+  "ru": "Угадай, что свалилось мне на голову в пять вечера в пятницу."
+ },
+ "english-semantic-v2 || We're cutting it a bit fine, aren't we? It's due tomorrow. || Мы что-то слишком впритык, не находишь? Сдавать уже завтра.": {
+  "scene": "A man frantically typing on a laptop with a large wall clock showing nearly midnight, working intensely in a dimly lit room.",
+  "ru": "Мы что-то слишком впритык, не находишь? Сдавать уже завтра."
+ },
+ "english-semantic-v2 || Something's got to give: either the deadline or the scope. || Чем-то придётся поступиться: либо сроками, либо объёмом работ.": {
+  "scene": "A man looking at two conflicting project timelines on his screen while holding his head in his hands, modern office.",
+  "ru": "Чем-то придётся поступиться: либо сроками, либо объёмом работ."
+ },
+ "english-semantic-v2 || Can we not relitigate this every single week? It was signed off in March. || Можем мы не пережёвывать это каждую неделю? Всё согласовали ещё в марте.": {
+  "scene": "A man gesturing dismissively during a meeting while pointing at a previously approved document on the table, conference room.",
+  "ru": "Можем мы не пережёвывать это каждую неделю? Всё согласовали ещё в марте."
+ },
+ "english-semantic-v2 || Give it to Dan, he's a safe pair of hands. || Отдай это Дэну: на него можно положиться.": {
+  "scene": "A confident man calmly accepting a complex folder from a smiling colleague, bright modern office.",
+  "ru": "Отдай это Дэну: на него можно положиться."
+ },
+ "english-semantic-v2 || Can you run point on the client call? I'll back you up. || Можешь вести этот звонок с клиентом? Я подстрахую.": {
+  "scene": "A confident man speaking into a headset microphone while looking at a presentation screen, ready for a conference call, office.",
+  "ru": "Можешь вести этот звонок с клиентом? Я подстрахую."
+ },
+ "english-semantic-v2 || I can't just conjure up two more developers by Monday. || Я не волшебник: двух разработчиков к понедельнику из воздуха не достану.": {
+  "scene": "A manager spreading his hands apologetically while looking at a calendar on his computer screen, modern office.",
+  "ru": "Я не волшебник: двух разработчиков к понедельнику из воздуха не достану."
+ },
+ "english-semantic-v2 || Watch what you say, she's got the boss's ear. || Следи за языком: начальник к ней прислушивается.": {
+  "scene": "A man whispering a warning into the ear of a worried colleague at an office desk, while a stern female manager stands nearby",
+  "ru": "Следи за языком: начальник к ней прислушивается."
+ },
+ "english-semantic-v2 || They didn't fire him, they just kicked him upstairs. || Его не уволили, его просто повысили, чтобы убрать с дороги.": {
+  "scene": "An office worker sitting at a large executive desk in a corner office, looking bored with a pile of empty folders",
+  "ru": "Его не уволили, его просто повысили, чтобы убрать с дороги."
+ },
+ "english-semantic-v2 || There's no love lost between Sales and Engineering. || Продажи и разработка друг друга терпеть не могут.": {
+  "scene": "Two office workers from different departments sitting on opposite sides of a long conference table, glaring coldly at each other",
+  "ru": "Продажи и разработка друг друга терпеть не могут."
+ },
+ "english-semantic-v2 || Isn't this the tail wagging the dog? One client dictates our whole roadmap. || Получается, хвост виляет собакой: весь наш план развития диктует один клиент.": {
+  "scene": "A small toy dog puppet with a giant heavy tail wagging, while a stressed man in an office stares at a computer screen",
+  "ru": "Получается, хвост виляет собакой: весь наш план развития диктует один клиент."
+ },
+ "english-semantic-v2 || The whole team's running on fumes by now. || Вся команда уже еле держится на остатках сил.": {
+  "scene": "An exhausted office worker slumped over a desk at night, staring blankly at a glowing laptop screen with empty coffee cups",
+  "ru": "Вся команда уже еле держится на остатках сил."
+ },
+ "english-semantic-v2 || He's been phoning it in ever since the reorg. || После реорганизации он работает спустя рукава.": {
+  "scene": "A bored office worker resting his head on one hand while clicking a computer mouse without looking at the monitor",
+  "ru": "После реорганизации он работает спустя рукава."
+ },
+ "english-semantic-v2 || Let's not boil the ocean on version one. Just ship the basics. || Давайте не будем пытаться объять необъятное в первой версии. Выпустим самое основное.": {
+  "scene": "A man staring at an overwhelming giant whiteboard covered in complex project flowcharts inside a bright modern startup office",
+  "ru": "Давайте не будем пытаться объять необъятное в первой версии. Выпустим самое основное."
+ },
+ "english-semantic-v2 || I'm just spitballing here, but what if we scrapped the pilot? || Я просто размышляю вслух, но что, если нам свернуть пилотный проект?": {
+  "scene": "A man standing at a whiteboard with sticky notes, gesturing thoughtfully while explaining a fresh idea to his colleagues",
+  "ru": "Я просто размышляю вслух, но что, если нам свернуть пилотный проект?"
+ },
+ "english-semantic-v2 || Who volunteered us for weekend work? Nobody ran that past me. || Кто это записал нас на работу в выходные? Со мной это никто не согласовывал.": {
+  "scene": "An annoyed man looking at a printed schedule on a clipboard, shaking his head while sitting at a cluttered desk",
+  "ru": "Кто это записал нас на работу в выходные? Со мной это никто не согласовывал."
+ },
+ "english-semantic-v2 || For my sins, I run the Monday stand-up. || За грехи мои, понедельничную планёрку веду я.": {
+  "scene": "A tired manager standing before a large whiteboard in a meeting room, holding a marker while looking exhausted on Monday morning",
+  "ru": "За грехи мои, понедельничную планёрку веду я."
+ },
+ "english-semantic-v2 || Let's see how the land lies before we book anything. || Давай сначала разведаем обстановку, а потом уже будем что-то бронировать.": {
+  "scene": "A man standing outdoors on a hill, looking intently through binoculars at a distant town and coastline, sunny afternoon",
+  "ru": "Давай сначала разведаем обстановку, а потом уже будем что-то бронировать."
+ },
+ "english-semantic-v2 || I'll pencil you in for Thursday, but don't hold me to it. || Запишу тебя на четверг предварительно, но железно не обещаю.": {
+  "scene": "Close-up of a person writing a name in pencil lightly into a small paper desk calendar on a wooden table",
+  "ru": "Запишу тебя на четверг предварительно, но железно не обещаю."
+ },
+ "english-semantic-v2 || Since we're out anyway, we might as well make a night of it. || Раз уж мы всё равно выбрались, давай оторвёмся и проведём вечер по полной.": {
+  "scene": "A smiling couple walking brightly lit city street at night, holding drinks in plastic cups and laughing together",
+  "ru": "Раз уж мы всё равно выбрались, давай оторвёмся и проведём вечер по полной."
+ },
+ "english-semantic-v2 || I'm not fussed either way, honestly. It's your call. || Мне, честно говоря, без разницы. Решай сам.": {
+  "scene": "A young man shrugging his shoulders casually while looking at his friend across a small cafe table",
+  "ru": "Мне, честно говоря, без разницы. Решай сам."
+ },
+ "english-semantic-v2 || Do me a solid and pick up my dry cleaning, would you? || Выручи, пожалуйста: забери мои вещи из химчистки, ладно?": {
+  "scene": "A man holding a plastic garment bag with clean suits coming out of a dry cleaning storefront, daytime",
+  "ru": "Выручи, пожалуйста: забери мои вещи из химчистки, ладно?"
+ },
+ "english-semantic-v2 || I hate to put you out, but could you give me a lift? || Неловко тебя напрягать, но не подбросишь меня?": {
+  "scene": "A woman standing by an open car door on a suburban street, looking apologetically at her friend in the driver seat",
+  "ru": "Неловко тебя напрягать, но не подбросишь меня?"
+ },
+ "english-semantic-v2 || Oh, of course, I'll just drop everything, shall I? || Ну конечно, сейчас всё брошу, мне же больше заняться нечем.": {
+  "scene": "A woman dropping a stack of laundry onto a living room armchair with an exaggerated sarcastic facial expression",
+  "ru": "Ну конечно, сейчас всё брошу, мне же больше заняться нечем."
+ },
+ "english-semantic-v2 || I wouldn't ask if I weren't in a real bind. || Просьба не от хорошей жизни: у меня реально безвыходная ситуация.": {
+  "scene": "A man holding his head with both hands in a messy office, looking stressed and overwhelmed by bills",
+  "ru": "Просьба не от хорошей жизни: у меня реально безвыходная ситуация."
+ },
+ "english-semantic-v2 || Nobody's asking you to bust a gut, just turn up on time. || Никто не требует надрываться, просто приходи вовремя.": {
+  "scene": "A manager standing in an office, gesturing calmly with relaxed hands while talking to a seated employee",
+  "ru": "Никто не требует надрываться, просто приходи вовремя."
+ },
+ "english-semantic-v2 || Let's be honest, he was about as useful as a chocolate teapot tonight. || Давай начистоту: сегодня от него было пользы, как от шоколадного чайника.": {
+  "scene": "A man sitting slumped on a sofa in a messy kitchen, looking completely useless while holding a broken tool",
+  "ru": "Давай начистоту: сегодня от него было пользы, как от шоколадного чайника."
+ },
+ "english-semantic-v2 || I can't be doing with all that faff first thing in the morning. || Терпеть не могу эту канитель с самого утра.": {
+  "scene": "A man rubbing his temples in frustration while looking at a messy breakfast table filled with multiple unnecessary items, kitchen.",
+  "ru": "Терпеть не могу эту канитель с самого утра."
+ },
+ "english-semantic-v2 || I'm not thrilled about working weekends, but needs must. || Работать по выходным радости мало, но что поделать, надо.": {
+  "scene": "A tired worker unlocking an office door early on a sunny Saturday morning while holding a cup of coffee.",
+  "ru": "Работать по выходным радости мало, но что поделать, надо."
+ },
+ "english-semantic-v2 || He tried to fob me off with some story about a burst pipe. || Он пытался отделаться от меня байкой про лопнувшую трубу.": {
+  "scene": "A skeptical man crossing his arms while listening to an untidy repairman gesturing defensively in a flooded basement.",
+  "ru": "Он пытался отделаться от меня байкой про лопнувшую трубу."
+ },
+ "english-semantic-v2 || I'd have called, only my phone died on me. || Я бы позвонил, да телефон, как назло, сел.": {
+  "scene": "A man staring at a completely dark smartphone screen with a disappointed expression while standing outdoors at dusk.",
+  "ru": "Я бы позвонил, да телефон, как назло, сел."
+ },
+ "english-semantic-v2 || In my defence, nobody told me the plans had changed. || В своё оправдание скажу: мне никто не сообщил, что планы поменялись.": {
+  "scene": "A man holding his hands up apologetically while talking to an angry boss pointing at a clipboard in an office.",
+  "ru": "В своё оправдание скажу: мне никто не сообщил, что планы поменялись."
+ },
+ "english-semantic-v2 || Knowing him, he'll flake on you again at the last minute. || Зная его, он снова кинет тебя в последний момент.": {
+  "scene": "A disappointed woman looking at her empty phone screen while sitting alone at a cafe table waiting for someone.",
+  "ru": "Зная его, он снова кинет тебя в последний момент."
+ },
+ "english-semantic-v2 || I'm forever losing my keys, only to find them in my coat pocket. || Вечно теряю ключи, а потом нахожу их в кармане пальто.": {
+  "scene": "A smiling man pulling his missing metal keys out of his heavy winter coat pocket inside a hallway.",
+  "ru": "Вечно теряю ключи, а потом нахожу их в кармане пальто."
+ },
+ "english-semantic-v2 || I'm trying to wean myself off my phone, but it's slow going. || Пытаюсь отучить себя от телефона, но дело идёт туго.": {
+  "scene": "A man sitting on a living room sofa with a book, purposefully pushing a smartphone far away onto a coffee table.",
+  "ru": "Пытаюсь отучить себя от телефона, но дело идёт туго."
+ },
+ "english-semantic-v2 || I was doing so well, then I fell off the wagon on Friday. || Всё шло так хорошо, а в пятницу случился срыв.": {
+  "scene": "A remorseful man looking down at a large slice of chocolate cake on a plate while sitting at a kitchen table.",
+  "ru": "Всё шло так хорошо, а в пятницу случился срыв."
+ },
+ "english-semantic-v2 || I was up till all hours, doomscrolling like an idiot. || Я до глубокой ночи, как дурак, листал ленту с одними плохими новостями.": {
+  "scene": "A person lying in bed in a dark room illuminated only by the cold blue glow of a smartphone screen.",
+  "ru": "Я до глубокой ночи, как дурак, листал ленту с одними плохими новостями."
+ },
+ "english-semantic-v2 || We're running in hole, forty stands so far, and the displacement looks right. || Идёт спуск, спустили уже сорок свечей, и объём вытеснения соответствует расчётному.": {
+  "scene": "An oil rig driller standing on the drill floor intently watching a tall digital tally counter showing forty stands while drilling mud flows steadily nearby",
+  "ru": "Идёт спуск, спустили уже сорок свечей, и объём вытеснения соответствует расчётному."
+ },
+ "english-semantic-v2 || I hear you on the schedule, but I won't pull faster and risk swabbing the hole. || Насчёт графика я вас понимаю, но поднимать быстрее и рисковать поршневанием скважины я не буду.": {
+  "scene": "A driller in a hard hat holding a radio microphone on an oil rig floor with a worried expression, looking up at the towering derrick",
+  "ru": "Насчёт графика я вас понимаю, но поднимать быстрее и рисковать поршневанием скважины я не буду."
+ },
+ "english-semantic-v2 || We tagged fill thirty feet off bottom, so we'll wash and ream the last stand. || Упёрлись в осыпь за тридцать футов до забоя, так что последнюю свечу пройдём с промывкой и проработкой.": {
+  "scene": "An oilfield worker inspecting a drill pipe segment resting on the rig floor while holding a clipboard and looking toward the rotary table",
+  "ru": "Упёрлись в осыпь за тридцать футов до забоя, так что последнюю свечу пройдём с промывкой и проработкой."
+ },
+ "english-semantic-v2 || Torque's climbing on the same weight on bit. Back off the RPM before we twist off. || Крутящий момент растёт при той же нагрузке на долото. Сбавь обороты, пока не оборвали колонну.": {
+  "scene": "A driller pointing urgently at the control panel gauges showing rising torque on an oil drilling rig floor",
+  "ru": "Крутящий момент растёт при той же нагрузке на долото. Сбавь обороты, пока не оборвали колонну."
+ },
+ "english-semantic-v2 || Sorry, you cut out there. Is the casing shoe at 9,140 feet or 9,410? || Простите, вы пропали. Башмак обсадной колонны на глубине 9 140 футов или 9 410?": {
+  "scene": "A roustabout on an oil rig deck speaking loudly into a handheld two-way radio near stacked heavy casing pipes",
+  "ru": "Простите, вы пропали. Башмак обсадной колонны на глубине 9 140 футов или 9 410?"
+ },
+ "english-semantic-v2 || The motor's only giving half the planned build, so I'll slide more on this stand. || Забойный двигатель даёт только половину планового набора кривизны, так что на этой свече буду больше бурить со слайдированием.": {
+  "scene": "A directional driller monitoring computer screens displaying a wellbore trajectory and downhole motor performance parameters inside a cabin",
+  "ru": "Забойный двигатель даёт только половину планового набора кривизны, так что на этой свече буду больше бурить со слайдированием."
+ },
+ "english-semantic-v2 || Admittedly we're drilling slower than the offset wells, but the dogleg's under three degrees per hundred. || Не спорю, мы бурим медленнее, чем на соседних скважинах, зато интенсивность искривления у нас меньше трёх градусов на сто футов.": {
+  "scene": "A drilling supervisor studying comparative geological charts and well logs on a desk in the site office",
+  "ru": "Не спорю, мы бурим медленнее, чем на соседних скважинах, зато интенсивность искривления у нас меньше трёх градусов на сто футов."
+ },
+ "english-semantic-v2 || Last survey has us ten feet high and left. I'd like another before we start correcting. || По последнему замеру мы на десять футов выше и левее проектной траектории. Хотелось бы сделать ещё один замер, прежде чем начнём корректировать.": {
+  "scene": "An engineer reviewing a 3D wellbore trajectory plot on a rugged laptop computer inside a mobile mud logging unit",
+  "ru": "По последнему замеру мы на десять футов выше и левее проектной траектории. Хотелось бы сделать ещё один замер, прежде чем начнём корректировать."
+ },
+ "english-semantic-v2 || If the shakers stay clean after another bottoms up, I'd be comfortable pulling out of hole. || Если после ещё одной промывки до выхода забойной пачки на виброситах останется чисто, я бы без опасений начал подъём.": {
+  "scene": "A mud logger examining clean drilling fluid pouring over the active vibrating shale shakers on an oil rig",
+  "ru": "Если после ещё одной промывки до выхода забойной пачки на виброситах останется чисто, я бы без опасений начал подъём."
+ },
+ "english-semantic-v2 || Let me rephrase that. What I meant was to ramp the pumps down slowly, not shut them off. || Давайте я перефразирую. Я имел в виду плавно снизить подачу насосов, а не останавливать их.": {
+  "scene": "A drilling foreman gesturing with his hand while explaining pump throttle controls to a roughneck on the rig floor",
+  "ru": "Давайте я перефразирую. Я имел в виду плавно снизить подачу насосов, а не останавливать их."
+ },
+ "english-semantic-v2 || Any overpull coming off bottom? If you see more than 20,000 pounds, backream the stand first. || Есть натяжка при отрыве от забоя? Если сверх веса колонны натяжка больше 20 тысяч фунтов, сначала проработайте свечу при подъёме.": {
+  "scene": "An offshore driller watching a sudden needle spike on the rig floor gauge panel while holding the brake handle during a pipe trip.",
+  "ru": "Есть натяжка при отрыве от забоя? Если сверх веса колонны натяжка больше 20 тысяч фунтов, сначала проработайте свечу при подъёме."
+ },
+ "english-semantic-v2 || The night driller says the hole was dragging, but I don't see that in the DDR. || Ночной бурильщик говорит, что были затяжки, но в суточном рапорте я этого не вижу.": {
+  "scene": "A weary rig supervisor looking at a clipboard with drilling logs while talking to a roughneck in the doghouse.",
+  "ru": "Ночной бурильщик говорит, что были затяжки, но в суточном рапорте я этого не вижу."
+ },
+ "english-semantic-v2 || Standpipe pressure just jumped 300 psi at the same flow rate. We could be packing off. || Давление на стояке только что подскочило на 300 пси при той же подаче. Возможно, затрубное пространство забивается шламом.": {
+  "scene": "A driller staring intently at a digital pressure readout glowing brightly on the rig instrumentation screen inside the control cabin.",
+  "ru": "Давление на стояке только что подскочило на 300 пси при той же подаче. Возможно, затрубное пространство забивается шламом."
+ },
+ "english-semantic-v2 || You're taking over at 8,940 feet, still drilling ahead. Number two pump's been knocking all night. || Вы заступаете на глубине 8 940 футов, бурение продолжается. Второй насос стучит уже всю ночь.": {
+  "scene": "Two drillers shaking hands during a shift handover inside a brightly lit control cabin with glowing rig monitoring monitors.",
+  "ru": "Вы заступаете на глубине 8 940 футов, бурение продолжается. Второй насос стучит уже всю ночь."
+ },
+ "english-semantic-v2 || Bit selection can wait for the morning meeting. Right now I just need depth, mud weight and flow rate. || Выбор долота подождёт до утреннего совещания. Сейчас мне нужны только глубина, плотность раствора и подача насосов.": {
+  "scene": "An engineer pointing at a computer monitor displaying drilling parameters and mud weight data on a desk in the site office.",
+  "ru": "Выбор долота подождёт до утреннего совещания. Сейчас мне нужны только глубина, плотность раствора и подача насосов."
+ },
+ "english-semantic-v2 || Lay down the old BHA, pick up the new motor, and make up a fresh bit. || Выложите старую КНБК на мостки, поднимите новый забойный двигатель и наверните новое долото.": {
+  "scene": "Roughnecks operating a crane to lift heavy drill collars from the catwalk toward the rig floor during a BHA change.",
+  "ru": "Выложите старую КНБК на мостки, поднимите новый забойный двигатель и наверните новое долото."
+ },
+ "english-semantic-v2 || If we'd pulled the bit when ROP dropped, we wouldn't be fishing for a cone now. || Если бы мы подняли долото, когда упала механическая скорость, сейчас не пришлось бы ловить шарошку.": {
+  "scene": "Drillers on the rig floor inspecting a worn drill bit with a missing cone resting on the steel deck.",
+  "ru": "Если бы мы подняли долото, когда упала механическая скорость, сейчас не пришлось бы ловить шарошку."
+ },
+ "english-semantic-v2 || At this rate we'll reach casing point by tomorrow night and start running casing right after. || При таких темпах к завтрашнему вечеру дойдём до глубины спуска колонны и сразу начнём спуск обсадной колонны.": {
+  "scene": "A derrickhand preparing heavy steel casing joints on the pipe rack in preparation for running casing down the wellbore.",
+  "ru": "При таких темпах к завтрашнему вечеру дойдём до глубины спуска колонны и сразу начнём спуск обсадной колонны."
+ },
+ "english-semantic-v2 || I can't commit to a rig-up date until I know when the crane's coming. || Твёрдую дату монтажа назвать не могу, пока не знаю, когда придёт кран.": {
+  "scene": "A site manager talking on a satellite phone near a large crane parked beside unfinished oil rig substructure components.",
+  "ru": "Твёрдую дату монтажа назвать не могу, пока не знаю, когда придёт кран."
+ },
+ "english-semantic-v2 || We're roughly two hours from TD, depending on how the connections go. || До проектной глубины нам осталось примерно два часа, смотря как пойдут наращивания.": {
+  "scene": "A driller monitoring the top drive system as a fresh drill pipe stand is lowered into the wellbore near total depth.",
+  "ru": "До проектной глубины нам осталось примерно два часа, смотря как пойдут наращивания."
+ },
+ "english-semantic-v2 || I'm not comfortable with this. I'm using my stop work authority until we've reviewed the JSA. || Меня это беспокоит. Я использую право остановки работ, пока мы не разберём анализ безопасности работ.": {
+  "scene": "A roughneck worker in safety gear holds up his open palm towards a drilling supervisor, firmly pointing down at a clipboard on a metal console, rig floor.",
+  "ru": "Меня это беспокоит. Я использую право остановки работ, пока мы не разберём анализ безопасности работ."
+ },
+ "english-semantic-v2 || The trip tank shows we're taking less fluid than calculated. Stop tripping and flow check the well. || По доливной ёмкости скважина принимает меньше раствора, чем по расчёту. Остановите СПО и проверьте скважину на перелив.": {
+  "scene": "A mud logger points at a digital screen displaying volume graphs while looking up at a driller sitting at the main rig control console, mud logging cabin.",
+  "ru": "По доливной ёмкости скважина принимает меньше раствора, чем по расчёту. Остановите СПО и проверьте скважину на перелив."
+ },
+ "english-semantic-v2 || We're shut in. Drill pipe pressure's holding at 350 psi, pit gain 12 barrels. || Скважина закрыта. Давление в бурильных трубах держится на отметке 350 пси, прирост объёма в ёмкостях — 12 баррелей.": {
+  "scene": "Close-up of analog pressure gauges on a choke manifold showing steady needle positions, with heavy steel pipes and valves in the background, oil rig location.",
+  "ru": "Скважина закрыта. Давление в бурильных трубах держится на отметке 350 пси, прирост объёма в ёмкостях — 12 баррелей."
+ },
+ "english-semantic-v2 || We'll go with the driller's method. Circulate the influx out first, then pump kill mud. || Работаем по методу бурильщика. Сначала вымываем поступивший флюид, потом закачиваем раствор для глушения.": {
+  "scene": "Two drillers stand in front of a large control panel with flow diagrams, pointing at a monitor tracking fluid circulation through mud pumps, rig control room.",
+  "ru": "Работаем по методу бурильщика. Сначала вымываем поступивший флюид, потом закачиваем раствор для глушения."
+ },
+ "english-semantic-v2 || The pipe rams won't hold pressure. Bleed the pressure off, and we'll check the seals and retest. || Трубные плашки не держат давление. Сбросьте давление, мы проверим уплотнения и повторим опрессовку.": {
+  "scene": "A mechanic uses a torque wrench to tighten bolts on a heavy hydraulic blowout preventer flange, while inspecting rubber seal rings, wellhead area.",
+  "ru": "Трубные плашки не держат давление. Сбросьте давление, мы проверим уплотнения и повторим опрессовку."
+ },
+ "english-semantic-v2 || Keep your hands clear of the pinch point, and nobody stands in the line of fire. || Держите руки подальше от места защемления, и чтобы никто не стоял на линии огня.": {
+  "scene": "A safety supervisor holds out his hand to stop a worker approaching a heavy mechanical moving hoist system, pointing at a yellow hazard stripe on the rig floor.",
+  "ru": "Держите руки подальше от места защемления, и чтобы никто не стоял на линии огня."
+ },
+ "english-semantic-v2 || That hammer on the monkey board wasn't tethered. That's a dropped object waiting to happen. || Молоток на балконе верхового не был закреплён страховочным тросиком. Рано или поздно он упадёт кому-нибудь на голову.": {
+  "scene": "A safety inspector on an elevated derrick platform points upward at a heavy steel hammer resting precariously on a metal railing without a lanyard, oil rig.",
+  "ru": "Молоток на балконе верхового не был закреплён страховочным тросиком. Рано или поздно он упадёт кому-нибудь на голову."
+ },
+ "english-semantic-v2 || I know it's paperwork, but if we bury this near miss, someone will get hurt. || Знаю, это возня с бумагами, но если мы замнём это происшествие без последствий, в следующий раз кто-то пострадает.": {
+  "scene": "An operations manager sits at a metal desk, pointing sternly at an open incident report booklet while talking to an employee in a hard hat, rig site office.",
+  "ru": "Знаю, это возня с бумагами, но если мы замнём это происшествие без последствий, в следующий раз кто-то пострадает."
+ },
+ "english-semantic-v2 || I saw the sling was frayed and went ahead anyway. That's on me, so write it up. || Я видел, что строп обтрепался, и всё равно продолжил работу. Это моя вина, так что составляйте отчёт об инциденте.": {
+  "scene": "A rig worker points at a frayed synthetic lifting sling hanging from a crane hook, looking regretfully at the safety officer standing next to him, oilfield.",
+  "ru": "Я видел, что строп обтрепался, и всё равно продолжил работу. Это моя вина, так что составляйте отчёт об инциденте."
+ },
+ "english-semantic-v2 || My lock and tag stay on that top drive. Nobody restarts it without talking to me first. || Мой замок и бирка остаются на верхнем приводе. Никто не запускает его, не переговорив со мной.": {
+  "scene": "Close-up of a heavy red safety padlock and a warning tag secured firmly on the main electrical switch handle of a large industrial motor, drilling rig.",
+  "ru": "Мой замок и бирка остаются на верхнем приводе. Никто не запускает его, не переговорив со мной."
+ },
+ "english-semantic-v2 || That's the H two S alarm. Breathing apparatus on, check the windsock, then head upwind to muster. || Это сигнал тревоги по сероводороду. Наденьте дыхательные аппараты, посмотрите на ветроуказатель и идите против ветра к пункту сбора.": {
+  "scene": "An offshore oil rig worker in a hard hat putting on an emergency breathing apparatus while checking a red and white windsock fluttering in the wind, platform deck.",
+  "ru": "Это сигнал тревоги по сероводороду. Наденьте дыхательные аппараты, посмотрите на ветроуказатель и идите против ветра к пункту сбора."
+ },
+ "english-semantic-v2 || If we're running SIMOPS, I want one coordinator and a barricaded exclusion zone under the lift. || Если у нас будут идти совмещённые операции, мне нужен один координатор и ограждённая опасная зона под грузом.": {
+  "scene": "An industrial safety coordinator standing beside yellow warning barricades and caution tape surrounding a heavy lifting zone on an active oil drilling site, bright daylight.",
+  "ru": "Если у нас будут идти совмещённые операции, мне нужен один координатор и ограждённая опасная зона под грузом."
+ },
+ "english-semantic-v2 || I know we're behind, but I won't nipple down the BOP until both barriers are tested. || Знаю, что мы отстаём от графика, но демонтировать ПВО я не буду, пока не будут испытаны оба барьера.": {
+  "scene": "An oilfield worker in coveralls inspecting a large blowout preventer stack on a rig floor before any disassembly work begins, heavy machinery in background.",
+  "ru": "Знаю, что мы отстаём от графика, но демонтировать ПВО я не буду, пока не будут испытаны оба барьера."
+ },
+ "english-semantic-v2 || The cost conversation can wait until after the lift. Right now I need everyone's full attention here. || Разговор о затратах подождёт до конца грузоподъёмной операции. Сейчас мне нужно полное внимание каждого.": {
+  "scene": "Close-up of a rig supervisor speaking firmly to focused drilling crew members gathered together in a control room, pointing forward to emphasize instructions.",
+  "ru": "Разговор о затратах подождёт до конца грузоподъёмной операции. Сейчас мне нужно полное внимание каждого."
+ },
+ "english-semantic-v2 || The mud logger says background gas climbed to four hundred units. Are we sure we're still overbalanced? || Оператор ГТИ говорит, что фоновый газ вырос до четырёхсот единиц. Мы уверены, что у нас по-прежнему репрессия на пласт?": {
+  "scene": "An oilfield mud logger pointing at a computer screen displaying high gas readings in a logging cabin, looking concernedly at a drilling supervisor.",
+  "ru": "Оператор ГТИ говорит, что фоновый газ вырос до четырёхсот единиц. Мы уверены, что у нас по-прежнему репрессия на пласт?"
+ },
+ "english-semantic-v2 || It's probably just ballooning, but until we know for sure, we treat it as a kick. || Скорее всего, это просто дыхание скважины, но пока не убедимся, действуем как при проявлении.": {
+  "scene": "A driller standing focused in front of the main drill floor console, carefully monitoring mud return flow meters and pressure gauges during a well operation.",
+  "ru": "Скорее всего, это просто дыхание скважины, но пока не убедимся, действуем как при проявлении."
+ },
+ "english-semantic-v2 || Last night's kick drill was too slow. Four minutes to shut the well in isn't good enough. || Вчерашняя учебная тревога по проявлению прошла слишком медленно. Четыре минуты на закрытие скважины — это никуда не годится.": {
+  "scene": "A drilling crew rushing to their emergency positions on a rig floor during a timed safety drill, watching a digital stopwatch display on the wall.",
+  "ru": "Вчерашняя учебная тревога по проявлению прошла слишком медленно. Четыре минуты на закрытие скважины — это никуда не годится."
+ },
+ "english-semantic-v2 || The permit's signed, but the gas detector keeps going off. I wouldn't say it's safe to proceed. || Наряд-допуск подписан, но газоанализатор всё время срабатывает. Я бы не сказал, что продолжать работы безопасно.": {
+  "scene": "A safety officer looking at a flashing portable gas detector blinking red near a newly opened equipment hatch on an industrial plant floor.",
+  "ru": "Наряд-допуск подписан, но газоанализатор всё время срабатывает. Я бы не сказал, что продолжать работы безопасно."
+ },
+ "english-semantic-v2 || Even if your crew's done this a hundred times, we still hold the pre-job safety meeting. || Даже если ваша бригада делала это сто раз, инструктаж по безопасности перед началом работ мы всё равно проводим.": {
+  "scene": "A site foreman holding a clipboard while talking to an attentive group of workers wearing hard hats and high-visibility vests standing in a circle outdoors.",
+  "ru": "Даже если ваша бригада делала это сто раз, инструктаж по безопасности перед началом работ мы всё равно проводим."
+ },
+ "english-semantic-v2 || Say again, was that 11.6 or 11.9 ppg? I'm not guessing on kill mud weight. || Повторите, это было 11,6 или 11,9 фунта на галлон? Гадать насчёт плотности раствора для глушения я не буду.": {
+  "scene": "An engineer holding a mud weight scale and checking fluid density measurements inside a drilling fluid testing laboratory on an offshore platform.",
+  "ru": "Повторите, это было 11,6 или 11,9 фунта на галлон? Гадать насчёт плотности раствора для глушения я не буду."
+ },
+ "english-semantic-v2 || We sat still for a survey and now the pipe's stuck. My gut says it's differential. || Постояли на замере, и теперь колонна прихвачена. Чутьё подсказывает, что это дифференциальный прихват.": {
+  "scene": "An oil rig driller looking intently at a drilling control panel screen showing stuck pipe parameters, rig floor at night, harsh spotlight illumination.",
+  "ru": "Постояли на замере, и теперь колонна прихвачена. Чутьё подсказывает, что это дифференциальный прихват."
+ },
+ "english-semantic-v2 || I've been working the pipe and jarring for six hours, and it hasn't moved an inch. || Я шесть часов расхаживаю колонну и бью ясом, а она ни на дюйм не сдвинулась.": {
+  "scene": "An exhausted roughneck on a drilling rig floor operating a hydraulic driller console while heavy drilling mud drips from the top drive overhead.",
+  "ru": "Я шесть часов расхаживаю колонну и бью ясом, а она ни на дюйм не сдвинулась."
+ },
+ "english-semantic-v2 || We had to pump out the last three stands because the hole started packing off. || Последние три свечи нам пришлось поднимать с промывкой, потому что ствол начал закупориваться шламом.": {
+  "scene": "Close-up of drilling mud flowing heavily from a steel mud return line onto shale shaker screens, oilfield drilling site, daytime.",
+  "ru": "Последние три свечи нам пришлось поднимать с промывкой, потому что ствол начал закупориваться шламом."
+ },
+ "english-semantic-v2 || We're losing returns at about forty barrels an hour. Let's spot an LCM pill. || Идёт поглощение, около сорока баррелей в час. Давайте поставим кольматационную пачку.": {
+  "scene": "A mud engineer mixing polymer additives into a large metal hopper at an active drilling rig mud mixing plant, bright daylight.",
+  "ru": "Идёт поглощение, около сорока баррелей в час. Давайте поставим кольматационную пачку."
+ },
+ "english-semantic-v2 || Pump pressure's dropping while the strokes creep up. That smells like a washout, or maybe a pump valve. || Давление на насосах падает, а число ходов растёт. Похоже на промыв, а может, на клапан насоса.": {
+  "scene": "A driller staring closely at two fluctuating analog pressure gauges on an instrument panel inside a noisy doghouse cabin.",
+  "ru": "Давление на насосах падает, а число ходов растёт. Похоже на промыв, а может, на клапан насоса."
+ },
+ "english-semantic-v2 || ROP has fallen off a cliff and pump pressure's climbing. I think the bit's balled up. || Механическая скорость рухнула, а давление нагнетания растёт. Думаю, долото засалилось.": {
+  "scene": "A muddy drill bit covered in thick grey clay resting on wooden blocks on the rig floor, bright industrial lighting.",
+  "ru": "Механическая скорость рухнула, а давление нагнетания растёт. Думаю, долото засалилось."
+ },
+ "english-semantic-v2 || Motor stalled again. Pick up, let the pressure drop to off-bottom, then ease the weight back on. || Забойный двигатель снова встал. Приподними инструмент, дай давлению упасть до уровня холостого хода и плавно набирай нагрузку.": {
+  "scene": "A driller's hand gently operating a large steel brake lever on a drawworks console inside an enclosed drilling rig cabin.",
+  "ru": "Забойный двигатель снова встал. Приподними инструмент, дай давлению упасть до уровня холостого хода и плавно набирай нагрузку."
+ },
+ "english-semantic-v2 || Top drive is down again. Mechanic's guess is the lube pump, but he won't commit yet. || Верхний привод снова вышел из строя. Механик грешит на насос смазки, но пока не берётся утверждать.": {
+  "scene": "A mechanic in coveralls inspecting a large electric top drive motor with a flashlight, open access panel, derrick interior.",
+  "ru": "Верхний привод снова вышел из строя. Механик грешит на насос смазки, но пока не берётся утверждать."
+ },
+ "english-semantic-v2 || Take it slow around nine thousand feet. Last trip we saw forty thousand pounds of overpull there. || На глубине около девяти тысяч футов идите помедленнее. В прошлый раз при подъёме там была натяжка сорок тысяч фунтов сверх веса колонны.": {
+  "scene": "A digital depth display screen glowing inside a doghouse showing nine thousand feet, oilfield control room, dim ambient lighting.",
+  "ru": "На глубине около девяти тысяч футов идите помедленнее. В прошлый раз при подъёме там была натяжка сорок тысяч фунтов сверх веса колонны."
+ },
+ "english-semantic-v2 || If the pipe won't come free, we'll find the free point, back off, and go fishing. || Если колонну не удастся освободить, определим точку прихвата, отвернём колонну выше неё и перейдём к ловильным работам.": {
+  "scene": "An oilfield fishing tool specialist examining specialized heavy-duty metal spear tools laid out on wooden racks on the rig yard.",
+  "ru": "Если колонну не удастся освободить, определим точку прихвата, отвернём колонну выше неё и перейдём к ловильным работам."
+ },
+ "english-semantic-v2 || Every extra day of fishing is money down the hole. I'd cut our losses and sidetrack. || Каждый лишний день ловильных работ — деньги, выброшенные в скважину. Я бы сократил потери и зарезал боковой ствол.": {
+  "scene": "An oilfield worker standing inside a drilling rig control room looks thoughtfully at a financial loss report on a computer screen next to a drilling site window.",
+  "ru": "Каждый лишний день ловильных работ — деньги, выброшенные в скважину. Я бы сократил потери и зарезал боковой ствол."
+ },
+ "english-semantic-v2 || We've ruled out the pumps and the surface lines, so it's got to be downhole. || Насосы и наземную обвязку мы исключили, так что причина должна быть в скважине.": {
+  "scene": "A drilling engineer pointing a flashlight down into an open wellhead cellar while inspecting surface equipment on a bustling rig floor at night.",
+  "ru": "Насосы и наземную обвязку мы исключили, так что причина должна быть в скважине."
+ },
+ "english-semantic-v2 || Unless I'm missing something, we're not taking a kick. Pit volume and flow-out are both steady. || Если я ничего не упускаю, проявления у нас нет. Объём в ёмкостях и расход на выходе не меняются.": {
+  "scene": "A mud logger sitting in a logging unit trailer intently staring at computer monitors displaying stable drilling fluid level graphs.",
+  "ru": "Если я ничего не упускаю, проявления у нас нет. Объём в ёмкостях и расход на выходе не меняются."
+ },
+ "english-semantic-v2 || Sorry, that doesn't square with the mud logger's data. What depth are we talking about? || Простите, это не вяжется с данными станции ГТИ. О какой глубине мы говорим?": {
+  "scene": "An oilfield supervisor in a hard hat comparing a printed geological log with data flashing on a computer screen inside a site office.",
+  "ru": "Простите, это не вяжется с данными станции ГТИ. О какой глубине мы говорим?"
+ },
+ "english-semantic-v2 || That's a fair point, but it can wait. Right now everyone needs to focus on freeing the pipe. || Справедливое замечание, но оно подождёт. Сейчас все должны сосредоточиться на освобождении колонны.": {
+  "scene": "A roughneck focused intently on operating heavy drilling console levers to pull stuck drill pipe out of the wellbore on a rig floor.",
+  "ru": "Справедливое замечание, но оно подождёт. Сейчас все должны сосредоточиться на освобождении колонны."
+ },
+ "english-semantic-v2 || Night shift claims the hole was fine, but the DDR shows ten hours of NPT. || Ночная смена утверждает, что со стволом всё было в порядке, но в суточном рапорте записано десять часов непроизводительного времени (НПВ).": {
+  "scene": "A drilling supervisor pointing at a digital daily report tablet screen while discussing operational downtime with a roughneck on the rig floor.",
+  "ru": "Ночная смена утверждает, что со стволом всё было в порядке, но в суточном рапорте записано десять часов непроизводительного времени (НПВ)."
+ },
+ "english-semantic-v2 || I understand the schedule pressure, but I'd want a wiper trip before we drill ahead. || Я понимаю, что график поджимает, но перед тем как бурить дальше, я бы хотел сделать шаблонировочный рейс.": {
+  "scene": "A toolpusher watching drill pipe being pulled steadily upward through the rotary table during a routine wiper trip operation on a rig floor.",
+  "ru": "Я понимаю, что график поджимает, но перед тем как бурить дальше, я бы хотел сделать шаблонировочный рейс."
+ },
+ "english-semantic-v2 || Slowing the pumps is a workaround, not a fix. I never said we'd found the root cause. || Снижение подачи насосов — это временная мера, а не решение проблемы. Я и не говорил, что мы нашли первопричину.": {
+  "scene": "An engineer adjusting mud pump control valves on a large industrial skid while monitoring pressure gauges on a drilling site.",
+  "ru": "Снижение подачи насосов — это временная мера, а не решение проблемы. Я и не говорил, что мы нашли первопричину."
+ },
+ "english-semantic-v2 || Granted, the bit was worn. That alone doesn't explain the torque spikes, though. || Не спорю, долото было изношено. Но одно это не объясняет скачки крутящего момента.": {
+  "scene": "A mechanic inspecting a heavily worn roller cone drill bit on a workbench while checking torque performance charts on a clipboard.",
+  "ru": "Не спорю, долото было изношено. Но одно это не объясняет скачки крутящего момента."
+ },
+ "english-semantic-v2 || If we'd circulated bottoms up before the trip, we probably wouldn't be seeing this much drag. || Если бы перед подъёмом мы промыли скважину до выхода раствора с забоя, затяжек сейчас, скорее всего, было бы меньше.": {
+  "scene": "An oilfield crew monitoring drilling fluid flowing steadily back across shale shakers during a full bottoms-up circulation procedure.",
+  "ru": "Если бы перед подъёмом мы промыли скважину до выхода раствора с забоя, затяжек сейчас, скорее всего, было бы меньше."
+ },
+ "english-semantic-v2 || Looking at days versus depth, we were ahead of plan until we hit that salt. || Если смотреть график глубина — время, мы опережали план, пока не вскрыли соль.": {
+  "scene": "An engineer in a hard hat pointing at a drilling progress chart showing a sudden upward spike on a desk inside an offshore rig office.",
+  "ru": "Если смотреть график глубина — время, мы опережали план, пока не вскрыли соль."
+ },
+ "english-semantic-v2 || Please log what actually happened, not what we planned. The DDR is a contractual record. || Пожалуйста, записывайте то, что произошло на самом деле, а не то, что планировалось. Суточный рапорт — документ, на основании которого идут расчёты.": {
+  "scene": "Close-up of a roughneck's hands holding a heavy clipboard and carefully writing shift notes inside the drill floor cabin.",
+  "ru": "Пожалуйста, записывайте то, что произошло на самом деле, а не то, что планировалось. Суточный рапорт — документ, на основании которого идут расчёты."
+ },
+ "english-semantic-v2 || That's outside the well program, so we'll need a management of change request signed off first. || Это выходит за рамки программы на строительство скважины, так что сначала нужно оформить и согласовать заявку на изменение по процедуре управления изменениями.": {
+  "scene": "A drilling supervisor pointing at a printed document on a cluttered desk while talking to a colleague wearing safety glasses.",
+  "ru": "Это выходит за рамки программы на строительство скважины, так что сначала нужно оформить и согласовать заявку на изменение по процедуре управления изменениями."
+ },
+ "english-semantic-v2 || We're tracking about fifteen percent over AFE, and most of that is standby time. || По затратам мы идём примерно на пятнадцать процентов выше утверждённой сметы, и большая часть перерасхода — это простои.": {
+  "scene": "A rig superintendent looking at a digital tablet showing financial cost charts while standing on the catwalk near the rig floor.",
+  "ru": "По затратам мы идём примерно на пятнадцать процентов выше утверждённой сметы, и большая часть перерасхода — это простои."
+ },
+ "english-semantic-v2 || It's a no-go on drilling out the shoe unless the BOP test passes this time. || Если опрессовка ПВО на этот раз не пройдёт, разбуривать башмак нельзя.": {
+  "scene": "An oilfield worker pointing a warning finger toward a large blowout preventer stack during a rig site safety meeting.",
+  "ru": "Если опрессовка ПВО на этот раз не пройдёт, разбуривать башмак нельзя."
+ },
+ "english-semantic-v2 || Make sure the handover notes mention the drag we saw at 7,400 feet. || Проследите, чтобы в записях при передаче смены были указаны затяжки, которые мы видели на глубине 7400 футов.": {
+  "scene": "Two drillers shaking hands and reviewing a shift handover logbook on a metal desk in the doghouse.",
+  "ru": "Проследите, чтобы в записях при передаче смены были указаны затяжки, которые мы видели на глубине 7400 футов."
+ },
+ "english-semantic-v2 || When you say we've lost returns, do you mean total or partial losses? || Когда вы говорите, что потеряли циркуляцию, это полное или частичное поглощение?": {
+  "scene": "An engineer looking closely at drilling mud flowing into a shale shaker tank on an active drilling rig location.",
+  "ru": "Когда вы говорите, что потеряли циркуляцию, это полное или частичное поглощение?"
+ },
+ "english-semantic-v2 || We should capture lessons learned from the rig move while the details are still fresh. || Нужно зафиксировать извлечённые уроки по итогам перевозки буровой, пока подробности ещё свежи в памяти.": {
+  "scene": "A team of oilfield workers sitting around a table in a site trailer discussing a project review document.",
+  "ru": "Нужно зафиксировать извлечённые уроки по итогам перевозки буровой, пока подробности ещё свежи в памяти."
+ },
+ "english-semantic-v2 || Let's code that as NPT. Calling it a planned trip would flatter the numbers. || Давайте отнесём это к НПВ. Если назвать это плановым СПО, цифры будут выглядеть лучше, чем на самом деле.": {
+  "scene": "A drilling engineer typing downtime codes into a computer keyboard while looking at a rig operations dashboard.",
+  "ru": "Давайте отнесём это к НПВ. Если назвать это плановым СПО, цифры будут выглядеть лучше, чем на самом деле."
+ },
+ "english-semantic-v2 || We're drifting off the agenda. Let's get back to the plan for the next twenty-four hours. || Мы уходим от повестки. Давайте вернёмся к плану на ближайшие сутки.": {
+  "scene": "A project manager tapping a pen on a whiteboard schedule during a morning operations meeting in the site office.",
+  "ru": "Мы уходим от повестки. Давайте вернёмся к плану на ближайшие сутки."
+ },
+ "english-semantic-v2 || With all due respect, we can't approve the sidetrack until we've seen a revised cost estimate. || При всём уважении, мы не можем одобрить зарезку бокового ствола, пока не увидим пересмотренную смету затрат.": {
+  "scene": "An oil company manager sitting across a desk in a site office, shaking his head and pointing firmly at a cost estimate document.",
+  "ru": "При всём уважении, мы не можем одобрить зарезку бокового ствола, пока не увидим пересмотренную смету затрат."
+ },
+ "english-semantic-v2 || The SIMOPS with the workover crew needs to go on the risk register, with mitigations agreed. || Совмещённые операции с бригадой КРС нужно внести в реестр рисков и согласовать меры по их снижению.": {
+  "scene": "Two oilfield supervisors standing on a rig floor, pointing at a clipboard checklist while a workover crew operates machinery in the background.",
+  "ru": "Совмещённые операции с бригадой КРС нужно внести в реестр рисков и согласовать меры по их снижению."
+ },
+ "english-semantic-v2 || Good question. I'd rather take that offline with the cement engineer, if that's okay. || Хороший вопрос. Я бы предпочёл обсудить это отдельно с инженером по цементированию, если вы не против.": {
+  "scene": "An offshore drilling engineer holding up a hand in a friendly gesture during a meeting, gesturing to speak privately after the session.",
+  "ru": "Хороший вопрос. Я бы предпочёл обсудить это отдельно с инженером по цементированию, если вы не против."
+ },
+ "english-semantic-v2 || We're going around in circles on the mud weight. Can we park it and move on? || Мы ходим по кругу с плотностью раствора. Можем отложить этот вопрос и двигаться дальше?": {
+  "scene": "An upset drilling supervisor at a whiteboard full of mud weight calculations, rubbing his temples in frustration while looking at engineers.",
+  "ru": "Мы ходим по кругу с плотностью раствора. Можем отложить этот вопрос и двигаться дальше?"
+ },
+ "english-semantic-v2 || I'm not comfortable committing to Friday while the wellhead is still in customs. || Мне не хотелось бы называть пятницу твёрдым сроком, пока устьевое оборудование ещё на таможне.": {
+  "scene": "A logistics coordinator holding a clipboard in a warehouse yard, gesturing doubtfully toward a large wooden crate marked with customs stamps.",
+  "ru": "Мне не хотелось бы называть пятницу твёрдым сроком, пока устьевое оборудование ещё на таможне."
+ },
+ "english-semantic-v2 || Who owns the action on the pit level sensors? If nobody does, I'll escalate it. || Кто отвечает за пункт по датчикам уровня в ёмкостях циркуляционной системы? Если никто, я подниму вопрос выше.": {
+  "scene": "A rig superintendent pointing firmly at a digital mud monitoring panel on the drill floor while looking directly at a technician.",
+  "ru": "Кто отвечает за пункт по датчикам уровня в ёмкостях циркуляционной системы? Если никто, я подниму вопрос выше."
+ },
+ "english-semantic-v2 || Let me recap: casing tonight, cement at noon tomorrow, and Mike will chase the cementing unit. || Резюмирую: спускаем обсадную колонну сегодня вечером, цементируем завтра в полдень, а Майк поторопит с доставкой цементировочного агрегата.": {
+  "scene": "A drilling supervisor pointing at a typed schedule on a laptop screen while leading a morning briefing with engineers in the rig control room.",
+  "ru": "Резюмирую: спускаем обсадную колонну сегодня вечером, цементируем завтра в полдень, а Майк поторопит с доставкой цементировочного агрегата."
+ },
+ "english-semantic-v2 || I'm afraid the fishing job is taking longer than hoped. We're looking at another two days. || Боюсь, ловильные работы идут дольше, чем мы надеялись. Похоже, потребуется ещё два дня.": {
+  "scene": "A stressed toolpusher standing by the rig floor, staring down into the wellbore while drilling crew members work with heavy overshot fishing tools.",
+  "ru": "Боюсь, ловильные работы идут дольше, чем мы надеялись. Похоже, потребуется ещё два дня."
+ },
+ "english-semantic-v2 || Help me understand why we'd drop the contingency casing string with the pore pressure still uncertain. || Помогите мне понять, зачем нам отказываться от резервной обсадной колонны, пока нет ясности с пластовым давлением.": {
+  "scene": "A senior geologist pointing at a complex formation pressure chart on a desk, questioning a drilling engineer who listens attentively.",
+  "ru": "Помогите мне понять, зачем нам отказываться от резервной обсадной колонны, пока нет ясности с пластовым давлением."
+ },
+ "english-semantic-v2 || My understanding from the call was that the MWD tool wouldn't be here before Tuesday. || Насколько я понял по итогам звонка, телесистема не прибудет на буровую раньше вторника.": {
+  "scene": "A logistics officer pointing at a calendar on a rig office wall while talking on the phone about delayed downhole equipment delivery.",
+  "ru": "Насколько я понял по итогам звонка, телесистема не прибудет на буровую раньше вторника."
+ },
+ "english-semantic-v2 || I'm not being difficult, but this is scope creep and it needs a change order. || Я не придираюсь, но это неконтролируемое расширение объёма работ, и его нужно оформить дополнительным соглашением.": {
+  "scene": "A project manager at a desk pointing at an updated flowchart document with a serious expression, modern office.",
+  "ru": "Я не придираюсь, но это неконтролируемое расширение объёма работ, и его нужно оформить дополнительным соглашением."
+ },
+ "english-semantic-v2 || I hear you, but lead time on that tool is ten days, not three. || Я вас понимаю, но срок поставки этого инструмента — десять дней, а не три.": {
+  "scene": "An engineer pointing at a calendar on a desk while explaining delivery schedules to a coworker, warehouse office.",
+  "ru": "Я вас понимаю, но срок поставки этого инструмента — десять дней, а не три."
+ },
+ "english-semantic-v2 || Can you firm up that quote? I can't put a range in the AFE. || Можете зафиксировать цену в этом коммерческом предложении? Диапазон в смету затрат (AFE) я вписать не могу.": {
+  "scene": "An oilfield procurement specialist pointing at a financial document on a desk, requesting a final fixed price, rig site office.",
+  "ru": "Можете зафиксировать цену в этом коммерческом предложении? Диапазон в смету затрат (AFE) я вписать не могу."
+ },
+ "english-semantic-v2 || The helicopter's grounded by fog, so the crew change slips a day, maybe two. || Из-за тумана вертолёт не вылетает, так что смена вахты сдвигается на день, а может, и на два.": {
+  "scene": "An offshore crew foreman looking out a window at a thick gray fog obscuring a helipad, rig platform.",
+  "ru": "Из-за тумана вертолёт не вылетает, так что смена вахты сдвигается на день, а может, и на два."
+ },
+ "english-semantic-v2 || You've been on weather standby since Tuesday. The standby rate applies, not the full day rate. || Вы со вторника простаиваете в ожидании погоды, так что действует ставка простоя, а не полная суточная ставка.": {
+  "scene": "An offshore worker sitting inside an onshore waiting room looking bored while looking out the window at heavy rain, camp lounge.",
+  "ru": "Вы со вторника простаиваете в ожидании погоды, так что действует ставка простоя, а не полная суточная ставка."
+ },
+ "english-semantic-v2 || We're disputing line four on the invoice. The wireline hours don't match the DDR. || Мы оспариваем четвёртую позицию в счёте. Часы работы каротажной партии не совпадают с суточным рапортом по бурению.": {
+  "scene": "An accountant at a desk comparing a billing invoice paper with a daily drilling report spreadsheet on a laptop, site trailer.",
+  "ru": "Мы оспариваем четвёртую позицию в счёте. Часы работы каротажной партии не совпадают с суточным рапортом по бурению."
+ },
+ "english-semantic-v2 || Whatever was agreed on the rig floor, we'll need it in writing before we proceed. || О чём бы ни договорились на буровой, нам нужно это в письменном виде, прежде чем мы продолжим.": {
+  "scene": "Two oilfield supervisors shaking hands firmly inside a site trailer over a printed contract document, drilling rig.",
+  "ru": "О чём бы ни договорились на буровой, нам нужно это в письменном виде, прежде чем мы продолжим."
+ },
+ "english-semantic-v2 || Where's the third-party inspection certificate for the rental jars? Without it, they're not going in the hole. || Где сертификат сторонней инспекции на арендованные ясы? Без него мы их в скважину не спустим.": {
+  "scene": "An oilfield inspector holding a compliance certificate folder next to heavy metal drilling jars on wooden pallets, pipe yard.",
+  "ru": "Где сертификат сторонней инспекции на арендованные ясы? Без него мы их в скважину не спустим."
+ },
+ "english-semantic-v2 || Pump liners are on the dock, but the boat won't sail until Thursday at the earliest. || Цилиндровые втулки бурового насоса уже на причале, но судно снабжения выйдет не раньше четверга.": {
+  "scene": "Industrial metal pump liners stacked neatly on a concrete dock next to a moored supply vessel, industrial port.",
+  "ru": "Цилиндровые втулки бурового насоса уже на причале, но судно снабжения выйдет не раньше четверга."
+ },
+ "english-semantic-v2 || Call us out by noon and the cement unit will be on location by tomorrow morning. || Вызовите нас до полудня, и цементировочный агрегат будет на скважине к завтрашнему утру.": {
+  "scene": "A drilling supervisor on a mobile phone talking next to a parked heavy cement pumping truck, wellsite.",
+  "ru": "Вызовите нас до полудня, и цементировочный агрегат будет на скважине к завтрашнему утру."
+ },
+ "english-semantic-v2 || We're two weeks on, two weeks off, so the handover notes can't be an afterthought. || Мы работаем две недели через две, так что записи при передаче вахты нельзя оставлять на последний момент.": {
+  "scene": "An exhausted offshore oil rig worker writing detailed shift handover notes in a logbook at a metal desk inside a noisy control room",
+  "ru": "Мы работаем две недели через две, так что записи при передаче вахты нельзя оставлять на последний момент."
+ },
+ "english-semantic-v2 || Before we sign, I want the penalty clause tied to dates we can actually hit. || Прежде чем подписывать, я хочу, чтобы пункт о штрафах был привязан к срокам, которые мы реально можем выдержать.": {
+  "scene": "Two business partners reviewing a heavy contract document on a wooden table, pointing firmly at a specific penalty clause with a pen",
+  "ru": "Прежде чем подписывать, я хочу, чтобы пункт о штрафах был привязан к срокам, которые мы реально можем выдержать."
+ },
+ "english-semantic-v2 || We're not in a position to commit to a two-year term until the partners sign off. || Мы пока не можем взять на себя обязательства на два года: нужно дождаться согласия партнёров.": {
+  "scene": "A project manager shaking his head apologetically during a meeting while explaining long-term commitment limits to clients in a modern office",
+  "ru": "Мы пока не можем взять на себя обязательства на два года: нужно дождаться согласия партнёров."
+ },
+ "english-semantic-v2 || If you terminate early, demobilization costs come out of your pocket, I'm afraid. || Если вы досрочно расторгнете контракт, затраты на демобилизацию, к сожалению, лягут на вас.": {
+  "scene": "An upset drilling contractor pointing at a financial invoice on a desk while discussing expensive early termination fees with a client",
+  "ru": "Если вы досрочно расторгнете контракт, затраты на демобилизацию, к сожалению, лягут на вас."
+ },
+ "english-semantic-v2 || Let's park the question of who pays until we've seen the root cause analysis. || Давайте отложим вопрос о том, кто платит за задержку, пока не ознакомимся с анализом первопричин.": {
+  "scene": "A manager gesturing with an open palm to pause a financial discussion during a tense engineering team meeting around a conference table",
+  "ru": "Давайте отложим вопрос о том, кто платит за задержку, пока не ознакомимся с анализом первопричин."
+ },
+ "english-semantic-v2 || Should the MWD fail within warranty, the trip out of hole is on us. || Если телесистема откажет в гарантийный период, подъём из скважины будет за наш счёт.": {
+  "scene": "An engineer inspecting a failed downhole MWD tool on a workbench in a dusty rig warehouse with drilling equipment in the background",
+  "ru": "Если телесистема откажет в гарантийный период, подъём из скважины будет за наш счёт."
+ },
+ "english-semantic-v2 || Rental should start when the tools arrive on location, not when they leave your yard. || Отсчёт аренды должен начинаться с момента прибытия инструмента на скважину, а не с момента выезда с вашей базы.": {
+  "scene": "A heavy transport truck delivering oilfield rental tools directly to a drilling rig site under a bright sunny sky",
+  "ru": "Отсчёт аренды должен начинаться с момента прибытия инструмента на скважину, а не с момента выезда с вашей базы."
+ },
+ "english-semantic-v2 || Your bid came in ten percent over the lowest, so you'll need to sharpen your pencil. || Ваше предложение оказалось на десять процентов дороже самого низкого, так что придётся пересчитать и снизить цену.": {
+  "scene": "A procurement manager intensely recalculating numbers on a cost estimate spreadsheet on a laptop while holding a pencil in his hand",
+  "ru": "Ваше предложение оказалось на десять процентов дороже самого низкого, так что придётся пересчитать и снизить цену."
+ },
+ "english-semantic-v2 || If we'd mobilized the fishing tools on Monday, we'd have avoided a day of NPT. || Если бы мы ещё в понедельник организовали доставку ловильного инструмента на скважину, то избежали бы суток непроизводительного времени (НПВ).": {
+  "scene": "A frustrated driller looking at a rig downtime monitor screen inside a drilling cabin after a costly equipment delay",
+  "ru": "Если бы мы ещё в понедельник организовали доставку ловильного инструмента на скважину, то избежали бы суток непроизводительного времени (НПВ)."
+ },
+ "english-semantic-v2 || So you're telling me freight isn't included? That's not what your sales rep said. || То есть вы хотите сказать, что доставка не включена в цену? Ваш менеджер по продажам говорил нам другое.": {
+  "scene": "A shocked client confronting a supplier representative over unexpected freight charges while holding a commercial quote document in an office",
+  "ru": "То есть вы хотите сказать, что доставка не включена в цену? Ваш менеджер по продажам говорил нам другое."
+ },
+ "english-semantic-v2 || Copy that, we're pulling out of hole to the shoe, then we'll do a flow check. || Принял. Поднимаем до башмака, потом проверим скважину на перелив.": {
+  "scene": "An offshore driller in a yellow hard hat and coveralls speaks calmly into a headset microphone inside a brightly lit rig control cabin.",
+  "ru": "Принял. Поднимаем до башмака, потом проверим скважину на перелив."
+ },
+ "english-semantic-v2 || Bear with me, I'm still getting used to your accent. Could you repeat the depths a bit slower? || Потерпите немного, я ещё привыкаю к вашему акценту. Повторите, пожалуйста, глубины помедленнее.": {
+  "scene": "An oilfield supervisor in a safety vest smilingly holds up a hand in a gesture of patience while listening to a colleague inside a noisy doghouse.",
+  "ru": "Потерпите немного, я ещё привыкаю к вашему акценту. Повторите, пожалуйста, глубины помедленнее."
+ },
+ "english-semantic-v2 || Let me read that back. Nine and five-eighths casing, shoe at nine thousand five hundred feet MD. || Повторяю для проверки. Обсадная колонна девять и пять восьмых дюйма, башмак на глубине девять тысяч пятьсот футов по стволу.": {
+  "scene": "An engineer sitting at a metal desk covered in drilling logs points a pen at a specification sheet inside a site office.",
+  "ru": "Повторяю для проверки. Обсадная колонна девять и пять восьмых дюйма, башмак на глубине девять тысяч пятьсот футов по стволу."
+ },
+ "english-semantic-v2 || Sorry, I misspoke. The mud weight is fourteen point two ppg, not fourteen point five. || Извините, оговорился. Плотность раствора четырнадцать и две десятых фунта на галлон, а не четырнадцать и пять.": {
+  "scene": "A mud logger holding a clipboard taps his forehead with a pen while standing near testing equipment in a mud laboratory trailer.",
+  "ru": "Извините, оговорился. Плотность раствора четырнадцать и две десятых фунта на галлон, а не четырнадцать и пять."
+ },
+ "english-semantic-v2 || Ballpark, we're four days from TD, give or take half a day. || Навскидку, до проектной глубины нам четверо суток, плюс-минус полсуток.": {
+  "scene": "A drilling foreman outdoors near a rig floor gestures with four fingers held up while discussing a timeline with a toolpusher.",
+  "ru": "Навскидку, до проектной глубины нам четверо суток, плюс-минус полсуток."
+ },
+ "english-semantic-v2 || Stand by, driller. Don't start tripping until I give you the go-ahead. || Бурильщик, ждите. СПО не начинайте, пока я не дам добро.": {
+  "scene": "A company man holds his hand up flat in a stop gesture toward a driller standing by the main rig console on the drill floor.",
+  "ru": "Бурильщик, ждите. СПО не начинайте, пока я не дам добро."
+ },
+ "english-semantic-v2 || Say again, is the test pressure five thousand psi or fifteen thousand? Digit by digit, please. || Повторите: давление опрессовки пять тысяч пси или пятнадцать тысяч? Назовите цифры по одной, пожалуйста.": {
+  "scene": "A roughneck cupping his ear with one hand listens intently to a portable two-way radio near a loud mud pump unit.",
+  "ru": "Повторите: давление опрессовки пять тысяч пси или пятнадцать тысяч? Назовите цифры по одной, пожалуйста."
+ },
+ "english-semantic-v2 || Standpipe pressure's gone from twenty-eight hundred to thirty-two hundred psi in the last hour. || Давление на стояке за последний час выросло с двух тысяч восьмисот до трёх тысяч двухсот пси.": {
+  "scene": "A technician wearing safety glasses points at an analog pressure gauge with a glowing red needle mounted on a rig standpipe manifold.",
+  "ru": "Давление на стояке за последний час выросло с двух тысяч восьмисот до трёх тысяч двухсот пси."
+ },
+ "english-semantic-v2 || First, pick up and space out, then stop the pumps. Once that's done, shut in the well. || Сначала приподнимите колонну и расположите замок над ротором, затем остановите насосы. После этого закройте скважину.": {
+  "scene": "A driller's hands firmly grip the polished brake handle and control levers at the main drawworks console on a bustling rig floor.",
+  "ru": "Сначала приподнимите колонну и расположите замок над ротором, затем остановите насосы. После этого закройте скважину."
+ },
+ "english-semantic-v2 || So what you're saying is we wait on cement for twelve hours, then nipple up? || Правильно ли я понимаю: двенадцать часов ждём затвердевания цемента (ОЗЦ), а потом монтируем ПВО?": {
+  "scene": "A drilling engineer pointing a finger toward a large blowout preventer stack assembled on wooden blocks outdoors.",
+  "ru": "Правильно ли я понимаю: двенадцать часов ждём затвердевания цемента (ОЗЦ), а потом монтируем ПВО?"
+ },
+ "english-semantic-v2 || Is that measured depth or true vertical? Hydrostatic pressure depends on TVD, so it matters. || Это глубина по стволу или по вертикали? Гидростатическое давление считается по вертикали, так что разница существенна.": {
+  "scene": "An oilfield engineer standing inside a driller cabin points at two different digital depth graphs displayed on a large computer monitor, drilling rig floor visible outside.",
+  "ru": "Это глубина по стволу или по вертикали? Гидростатическое давление считается по вертикали, так что разница существенна."
+ },
+ "english-semantic-v2 || Quick handover. Twelve and a quarter inch hole is done, casing's next, one permit's still open. || Коротко по сдаче смены. Секция под двенадцать с четвертью дюйма пробурена, следом спуск обсадной колонны, один наряд-допуск ещё не закрыт.": {
+  "scene": "Two drillers in bright orange coveralls and hard hats talking during a shift change inside a modern rig control room, clipboard in hand.",
+  "ru": "Коротко по сдаче смены. Секция под двенадцать с четвертью дюйма пробурена, следом спуск обсадной колонны, один наряд-допуск ещё не закрыт."
+ },
+ "english-semantic-v2 || Think of mud weight as a balance. Too light, the well flows. Too heavy, we lose returns. || Представьте плотность раствора как баланс. Слишком низкая — скважина проявляет, слишком высокая — раствор уходит в пласт.": {
+  "scene": "A mud logger holding a small digital scale and a mud sample cup near shale shakers on an active drilling rig, bright daylight.",
+  "ru": "Представьте плотность раствора как баланс. Слишком низкая — скважина проявляет, слишком высокая — раствор уходит в пласт."
+ },
+ "english-semantic-v2 || Losses are in the region of thirty barrels an hour, but the pit level sensor's unreliable. || Поглощение порядка тридцати баррелей в час, но датчик уровня в ёмкостях ненадёжен.": {
+  "scene": "A roustabout pointing at a digital mud pit level monitor showing rising numbers on the control panel of a mud pump house.",
+  "ru": "Поглощение порядка тридцати баррелей в час, но датчик уровня в ёмкостях ненадёжен."
+ },
+ "english-semantic-v2 || Let's make sure we're on the same page. We circulate bottoms up, then pull out. || Давайте убедимся, что понимаем всё одинаково. Промываем до выхода забойной пачки, потом поднимаем.": {
+  "scene": "Two roughnecks nodding in agreement while looking at a drilling progress chart on a metal table inside the rig office.",
+  "ru": "Давайте убедимся, что понимаем всё одинаково. Промываем до выхода забойной пачки, потом поднимаем."
+ },
+ "english-semantic-v2 || There's a misunderstanding. I only said the jars are on location, not that they've been inspected. || Тут недопонимание. Я сказал только, что ясы уже на буровой, а не то, что они прошли инспекцию.": {
+  "scene": "A toolpusher pointing his finger at a newly delivered drilling jar sitting on wooden skids on the pipe yard, talking to a contractor.",
+  "ru": "Тут недопонимание. Я сказал только, что ясы уже на буровой, а не то, что они прошли инспекцию."
+ },
+ "english-semantic-v2 || You're breaking up on my end. I'll hang up and call you back on the rig's satellite phone. || У меня вас плохо слышно, связь рвётся. Положу трубку и перезвоню вам по спутниковому телефону буровой.": {
+  "scene": "A driller on a windy rig floor frowning while holding a portable two-way radio close to his ear, trying to catch a signal.",
+  "ru": "У меня вас плохо слышно, связь рвётся. Положу трубку и перезвоню вам по спутниковому телефону буровой."
+ },
+ "english-semantic-v2 || A rough number's fine on the call, but the AFE needs a firm figure by Friday. || На созвоне можно назвать приблизительную цифру, но для сметы затрат (AFE) к пятнице нужна окончательная.": {
+  "scene": "An engineer sitting at a desk with a laptop and a budget spreadsheet open, looking at a calendar marked with Friday.",
+  "ru": "На созвоне можно назвать приблизительную цифру, но для сметы затрат (AFE) к пятнице нужна окончательная."
+ },
+ "english-semantic-v2 || I'd rather not guess at the casing setting depth. Let me confirm and get back to you. || Лучше не буду гадать насчёт глубины спуска обсадной колонны. Сейчас уточню и вернусь к вам.": {
+  "scene": "A senior geologist shaking his head slightly while reviewing a wellbore diagram on a computer screen inside the logging unit.",
+  "ru": "Лучше не буду гадать насчёт глубины спуска обсадной колонны. Сейчас уточню и вернусь к вам."
+ },
+ "english-semantic-v2 || Before you pressure up, make sure the valves are lined up, then radio me. || Прежде чем поднимать давление, убедитесь, что задвижки установлены в нужное положение, и сообщите мне по рации.": {
+  "scene": "A roughneck standing next to a high-pressure manifold, adjusting a heavy steel valve wheel with both hands before speaking into a radio.",
+  "ru": "Прежде чем поднимать давление, убедитесь, что задвижки установлены в нужное положение, и сообщите мне по рации."
+ },
+ "english-semantic-v2 || Logs show roughly forty feet of net pay, but the core results are less encouraging. || По каротажу около сорока футов эффективной нефтенасыщенной толщины, но результаты по керну не так обнадёживают.": {
+  "scene": "An engineer in a control room examining a well log chart next to a piece of dark drill core on a metal desk, office.",
+  "ru": "По каротажу около сорока футов эффективной нефтенасыщенной толщины, но результаты по керну не так обнадёживают."
+ },
+ "english-semantic-v2 || Don't let the porosity fool you. Permeability's what decides whether it'll flow without stimulation. || Не обольщайся пористостью. Даст ли пласт приток без интенсификации, решает проницаемость.": {
+  "scene": "A geologist holding a magnifying glass over a porous rock sample in a brightly lit testing laboratory, industrial facility.",
+  "ru": "Не обольщайся пористостью. Даст ли пласт приток без интенсификации, решает проницаемость."
+ },
+ "english-semantic-v2 || We're making 1,800 barrels a day on a thirty-two sixty-fourths choke at 900 psi wellhead pressure. || Добываем 1 800 баррелей в сутки на штуцере диаметром 12,7 миллиметра при устьевом давлении 900 пси.": {
+  "scene": "A pumper adjusting a metal choke valve on a Christmas tree manifold while looking at a pressure gauge, oilfield.",
+  "ru": "Добываем 1 800 баррелей в сутки на штуцере диаметром 12,7 миллиметра при устьевом давлении 900 пси."
+ },
+ "english-semantic-v2 || Underperforming against what, though? The type curve or the offset wells? || Недобирает — по сравнению с чем, собственно? С типовой кривой или с соседними скважинами?": {
+  "scene": "Two petroleum engineers pointing at a production decline graph on a computer monitor, conference room.",
+  "ru": "Недобирает — по сравнению с чем, собственно? С типовой кривой или с соседними скважинами?"
+ },
+ "english-semantic-v2 || Water cut's crept up to thirty-five percent since March, and it's only going one way. || С марта обводнённость понемногу поднялась до тридцати пяти процентов, и тренд только один — вверх.": {
+  "scene": "A technician holding a glass sample bottle filled with a mixture of crude oil and produced water in a testing shed, rig site.",
+  "ru": "С марта обводнённость понемногу поднялась до тридцати пяти процентов, и тренд только один — вверх."
+ },
+ "english-semantic-v2 || Can you choke it back a bit? The gas-oil ratio's been climbing all week. || Можешь немного прикрыть штуцер? Газовый фактор растёт уже всю неделю.": {
+  "scene": "An operator turning a large adjustable choke handle on a high-pressure wellhead manifold, outdoor oil pad.",
+  "ru": "Можешь немного прикрыть штуцер? Газовый фактор растёт уже всю неделю."
+ },
+ "english-semantic-v2 || Going by the decline curve, I'd expect to lose a third of this rate by December. || Судя по кривой падения добычи, я бы ожидал, что к декабрю мы потеряем треть нынешнего дебита.": {
+  "scene": "A reservoir engineer studying a downward sloping production trend graph on a laptop screen, site office.",
+  "ru": "Судя по кривой падения добычи, я бы ожидал, что к декабрю мы потеряем треть нынешнего дебита."
+ },
+ "english-semantic-v2 || The ESP tripped on underload again. I'd rather schedule a workover than keep restarting it and hoping. || УЭЦН снова отключилась по недогрузу. Лучше уж запланировать ремонт скважины, чем без конца перезапускать её и надеяться.": {
+  "scene": "An electrician looking at a tripped electrical panel for downhole pump controls in a metal control enclosure, oilfield.",
+  "ru": "УЭЦН снова отключилась по недогрузу. Лучше уж запланировать ремонт скважины, чем без конца перезапускать её и надеяться."
+ },
+ "english-semantic-v2 || Do we have enough spare compressor capacity to convert that well to gas lift? || У нас хватит свободных компрессорных мощностей, чтобы перевести эту скважину на газлифт?": {
+  "scene": "A plant operator inspecting large industrial gas compressors and piping manifolds inside a compressor station, oilfield.",
+  "ru": "У нас хватит свободных компрессорных мощностей, чтобы перевести эту скважину на газлифт?"
+ },
+ "english-semantic-v2 || The frac went according to plan, but we won't know what it's worth until flowback ends. || ГРП прошёл по плану, но чего он стоит, поймём только после окончания отработки скважины.": {
+  "scene": "A heavy fracturing pump truck connected to high-pressure treating iron lines on a well pad during a stimulation job, oilfield.",
+  "ru": "ГРП прошёл по плану, но чего он стоит, поймём только после окончания отработки скважины."
+ },
+ "english-semantic-v2 || Facility uptime was only ninety-two percent last month, and half the shortfall was separator trips. || Объект в прошлом месяце отработал лишь девяносто два процента времени, и половина недобора пришлась на остановки сепаратора.": {
+  "scene": "An industrial control room showing a digital percentage screen displaying ninety-two percent alongside a flashing red warning light on an oil processing console",
+  "ru": "Объект в прошлом месяце отработал лишь девяносто два процента времени, и половина недобора пришлась на остановки сепаратора."
+ },
+ "english-semantic-v2 || If the tie-in slips past June, we'll be flaring gas. The regulator won't like that. || Если врезка затянется дальше июня, нам придётся сжигать газ на факеле. Надзорным органам это не понравится.": {
+  "scene": "An industrial flare stack burning a bright yellow flame against a dusky evening sky above a newly constructed pipeline manifold at a processing plant",
+  "ru": "Если врезка затянется дальше июня, нам придётся сжигать газ на факеле. Надзорным органам это не понравится."
+ },
+ "english-semantic-v2 || With respect, one short build-up isn't enough to justify booking those reserves. || При всём уважении, одной короткой кривой восстановления давления (КВД) недостаточно, чтобы учитывать эти запасы в отчётности.": {
+  "scene": "A reservoir engineer in a site office studying a complex pressure buildup curve graph printed on a large sheet of paper spread across a wooden desk",
+  "ru": "При всём уважении, одной короткой кривой восстановления давления (КВД) недостаточно, чтобы учитывать эти запасы в отчётности."
+ },
+ "english-semantic-v2 || Rig count's down six months running, which tells you where operators think prices are heading. || Количество работающих буровых падает уже шестой месяц подряд, а это показывает, куда, по мнению операторов, пойдут цены.": {
+  "scene": "A wide shot of a tall oil drilling rig standing idle against a grey overcast sky at a remote industrial field location during daytime",
+  "ru": "Количество работающих буровых падает уже шестой месяц подряд, а это показывает, куда, по мнению операторов, пойдут цены."
+ },
+ "english-semantic-v2 || The geologist says the sand pinches out to the east, so I wouldn't count on it. || Геолог говорит, что песчаный пласт к востоку выклинивается, так что я бы на него не рассчитывал.": {
+  "scene": "Close-up of a geologist pointing a geological hammer at a thin wedge-shaped sandstone layer exposed on a rocky cliff face outdoors",
+  "ru": "Геолог говорит, что песчаный пласт к востоку выклинивается, так что я бы на него не рассчитывал."
+ },
+ "english-semantic-v2 || If that's a sealing fault, the well's draining a smaller compartment than the model assumes. || Если это экранирующий разлом, то скважина дренирует меньший блок пласта, чем предполагает модель.": {
+  "scene": "A petroleum engineer examining a geological cross-section map on a desk, highlighting a vertical fault line separating two underground rock layers",
+  "ru": "Если это экранирующий разлом, то скважина дренирует меньший блок пласта, чем предполагает модель."
+ },
+ "english-semantic-v2 || We can live with the capex, but at these prices the opex pushes us below break-even. || С капитальными затратами ещё можно смириться, но при таких ценах из-за эксплуатационных расходов мы уходим ниже точки безубыточности.": {
+  "scene": "An accountant at a desk looking worried while analyzing a financial spreadsheet comparing high operational expenses against falling petroleum prices",
+  "ru": "С капитальными затратами ещё можно смириться, но при таких ценах из-за эксплуатационных расходов мы уходим ниже точки безубыточности."
+ },
+ "english-semantic-v2 || The partners haven't approved the AFE yet, so we can't lock in the rig. || Партнёры ещё не утвердили смету затрат (AFE), поэтому законтрактовать буровую мы пока не можем.": {
+  "scene": "An operations manager signing an official authorization for expenditure document on a wooden clipboard inside a busy site trailer office",
+  "ru": "Партнёры ещё не утвердили смету затрат (AFE), поэтому законтрактовать буровую мы пока не можем."
+ },
+ "english-semantic-v2 || Still on twenty-eight and twenty-eight, or did they change your rotation again? || Ты всё ещё на вахте двадцать восемь через двадцать восемь или тебе опять поменяли график?": {
+  "scene": "A tired oilfield worker sitting on a suitcase inside a airport terminal waiting area holding a heavy duffel bag near his boots",
+  "ru": "Ты всё ещё на вахте двадцать восемь через двадцать восемь или тебе опять поменяли график?"
+ },
+ "english-semantic-v2 || I'd argue infill drilling makes more sense than sinking money into a whole new pad. || Я бы сказал, что уплотняющее бурение разумнее, чем вбухивать деньги в целый новый куст.": {
+  "scene": "A drilling supervisor pointing at a digital field map on a computer screen showing several new well locations closely spaced between existing wells",
+  "ru": "Я бы сказал, что уплотняющее бурение разумнее, чем вбухивать деньги в целый новый куст."
+ }
+}

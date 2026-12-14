@@ -1,0 +1,1541 @@
+{
+  "english_ielts": [
+    {
+      "language": "English",
+      "question_ru": "Заброшенный, опустевший (например, о здании)",
+      "options": [
+        "abandoned",
+        "derelict"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Derelict чаще используется именно по отношению к зданиям и территории, которые находятся в заброшенном и разрушенном состоянии из-за отсутствия ухода.",
+      "example_foreign": "The old factory has remained derelict for decades.",
+      "example_ru": "Старый завод оставался заброшенным на протяжении десятилетий."
+    },
+    {
+      "language": "English",
+      "question_ru": "Примерно, приблизительно (для указания неточного числа)",
+      "options": [
+        "about",
+        "approximately"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Approximately — более формальный синоним слова about, идеально подходящий для академического письма IELTS.",
+      "example_foreign": "The project will take approximately three months to complete.",
+      "example_ru": "Завершение проекта займет примерно три месяца."
+    },
+    {
+      "language": "English",
+      "question_ru": "За рубежом, за границей (наречие)",
+      "options": [
+        "abroad",
+        "overseas"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Overseas часто используется как прилагательное или наречие, когда речь идет о поездках или торговле через море/океан.",
+      "example_foreign": "Many students choose to study overseas.",
+      "example_ru": "Многие студенты выбирают учебу за рубежом."
+    },
+    {
+      "language": "English",
+      "question_ru": "Достижимые, выполнимые цели",
+      "options": [
+        "achievable aims",
+        "manageable goals"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Manageable goals подчеркивает, что цели не только достижимы, но и ими легко управлять, разбивая на этапы.",
+      "example_foreign": "It is important to set manageable goals when learning a new language.",
+      "example_ru": "Важно ставить выполнимые цели при изучении нового языка."
+    },
+    {
+      "language": "English",
+      "question_ru": "Экономичный, доступный по цене",
+      "options": [
+        "affordable",
+        "economical"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Economical означает «экономный, выгодный в использовании» (не тратящий много ресурсов), в то время как affordable — «доступный по стоимости для покупки».",
+      "example_foreign": "Public transport is a more economical option than driving.",
+      "example_ru": "Общественный транспорт — более экономичный вариант, чем поездки на машине."
+    },
+    {
+      "language": "English",
+      "question_ru": "Прогнозировать, предвидеть (событие в будущем)",
+      "options": [
+        "anticipate",
+        "predict"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Predict — это чисто логическое или научное предсказание, а anticipate часто включает в себя подготовку к тому, что должно произойти.",
+      "example_foreign": "We need to predict future trends in the housing market.",
+      "example_ru": "Нам нужно спрогнозировать будущие тенденции на рынке жилья."
+    },
+    {
+      "language": "English",
+      "question_ru": "Привлекательный, манящий (о предложении или идее)",
+      "options": [
+        "appealing",
+        "attractive"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Attractive часто относится к внешности или визуальной красоте, тогда как appealing точнее описывает концепции, идеи или предложения, которые кажутся заманчивыми.",
+      "example_foreign": "A four-day work week sounds increasingly appealing to employees.",
+      "example_ru": "Четырехдневная рабочая неделя кажется все более привлекательной для сотрудников."
+    },
+    {
+      "language": "English",
+      "question_ru": "Сельское хозяйство, агрокультура",
+      "options": [
+        "agriculture",
+        "farming"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Agriculture — это широкая научная и экономическая отрасль, а farming — это практическая деятельность по ведению сельского хозяйства.",
+      "example_foreign": "Modern farming relies heavily on advanced technology.",
+      "example_ru": "Современное сельское хозяйство сильно зависит от передовых технологий."
+    },
+    {
+      "language": "English",
+      "question_ru": "Оценивать, производить оценку (стоимости или параметров)",
+      "options": [
+        "assess",
+        "calculate"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Calculate означает точное математическое вычисление, в то время как assess — это комплексная экспертная оценка ситуации или качества.",
+      "example_foreign": "Experts need time to assess the full extent of the damage.",
+      "example_ru": "Экспертам требуется время, чтобы оценить весь масштаб ущерба."
+    },
+    {
+      "language": "English",
+      "question_ru": "Помощь, поддержка (существительное)",
+      "options": [
+        "aid",
+        "support"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Aid чаще используется в контексте гуманитарной, финансовой или медицинской помощи (например, foreign aid), тогда как support — более широкое слово для любой поддержки.",
+      "example_foreign": "The government provides financial support for small businesses.",
+      "example_ru": "Правительство предоставляет финансовую поддержку малого бизнеса."
+    },
+    {
+      "language": "English",
+      "question_ru": "Оказать финансовую или физическую помощь",
+      "options": [
+        "assistance",
+        "support"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Support — более широкое слово, которое часто используется как глагол и существительное для описания любой поддержки (моральной, финансовой). Assistance — это формальная помощь или содействие.",
+      "example_foreign": "The project received financial support from the government.",
+      "example_ru": "Проект получил финансовую поддержку от правительства."
+    },
+    {
+      "language": "English",
+      "question_ru": "Предотвратить нежелательное событие",
+      "options": [
+        "avert",
+        "avoid"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Avert означает предотвратить катастрофу или кризис (часто с бедствием). Avoid — это более общее слово 'избегать' (например, избегать пробок или людей).",
+      "example_foreign": "Quick action helped to avert a major crisis.",
+      "example_ru": "Быстрые действия помогли предотвратить серьезный кризис."
+    },
+    {
+      "language": "English",
+      "question_ru": "Забронировать столик или билет",
+      "options": [
+        "book",
+        "reserve"
+      ],
+      "correct_index": 1,
+      "difference_ru": "В контексте IELTS оба слова отличные синонимы для перефразирования, но 'reserve' чаще используется в официальной речи для бронирования мест, столиков или оборудования.",
+      "example_foreign": "I would like to reserve a table for two at 8 PM.",
+      "example_ru": "Я бы хотел забронировать столик на двоих на 8 вечера."
+    },
+    {
+      "language": "English",
+      "question_ru": "Оценить стоимость или рассчитать данные",
+      "options": [
+        "calculate",
+        "estimate"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Calculate подразумевает точный математический расчет. Estimate — это приблизительная оценка, расчет на основе имеющихся данных (очень частый синоним в IELTS Writing/Listening).",
+      "example_foreign": "It is difficult to estimate the cost of the project in advance.",
+      "example_ru": "Сложно заранее оценить стоимость проекта."
+    },
+    {
+      "language": "English",
+      "question_ru": "Требовать что-либо (официально или настоятельно)",
+      "options": [
+        "call for",
+        "demand"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Call for означает призывать к чему-то или требовать (в виде необходимости), часто используется в заголовках и эссе (например, call for action). Demand — более резкое, ультимативное требование.",
+      "example_foreign": "Environmental issues call for immediate global action.",
+      "example_ru": "Экологические проблемы требуют немедленных глобальных действий."
+    },
+    {
+      "language": "English",
+      "question_ru": "Перевозить грузы или пассажиров",
+      "options": [
+        "carry",
+        "transport"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Carry — это просто носить или везти что-то в руках/на себе. Transport — специальный термин для перемещения людей или товаров на транспорте из одного места в другое.",
+      "example_foreign": "Large trucks are used to transport goods across the country.",
+      "example_ru": "Большие грузовики используются для перевозки товаров по стране."
+    },
+    {
+      "language": "English",
+      "question_ru": "Вероятность какого-либо события",
+      "options": [
+        "chances",
+        "probability"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Probability — более формальный научный термин для обозначения вероятности. Chances чаще используется в разговорной речи или менее академических текстах.",
+      "example_foreign": "There is a high probability of rain tomorrow afternoon.",
+      "example_ru": "Существует высокая вероятность дождя завтра во второй половине дня."
+    },
+    {
+      "language": "English",
+      "question_ru": "Заранее, заблаговременно",
+      "options": [
+        "before(hand)",
+        "prior (to)"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Prior to — это более формальный академический предлог (синоним before), который идеально подходит для использования в письменной части IELTS.",
+      "example_foreign": "Candidates must submit their applications prior to the deadline.",
+      "example_ru": "Кандидаты должны подать заявки до истечения срока."
+    },
+    {
+      "language": "English",
+      "question_ru": "Смелые, отважные действия",
+      "options": [
+        "bold",
+        "brave"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Brave означает храбрый в ситуациях опасности. Bold чаще описывает смелые решения, идеи или поведение, не боящееся рисковать или нарушать стандарты (отлично для эссе).",
+      "example_foreign": "The government took a bold step to ban single-use plastics.",
+      "example_ru": "Правительство сделало смелый шаг, запретив одноразовый пластик."
+    },
+    {
+      "language": "English",
+      "question_ru": "Финансовые ресурсы организации",
+      "options": [
+        "budget",
+        "funds"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Budget — это план доходов и расходов. Funds — это сами денежные средства, финансовые ресурсы, которые выделяются на что-либо.",
+      "example_foreign": "The charity is trying to raise funds for homeless people.",
+      "example_ru": "Благотворительная организация пытается собрать средства для бездомных людей."
+    },
+    {
+      "language": "English",
+      "question_ru": "Изменить или модифицировать план",
+      "options": [
+        "alter",
+        "developments"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Alter — это глагол (изменять), точно заменяющий 'change', в то время как 'developments' — это существительное (события, разработки).",
+      "example_foreign": "We had to alter our travel plans due to bad weather.",
+      "example_ru": "Нам пришлось изменить планы поездки из-за плохой погоды."
+    },
+    {
+      "language": "English",
+      "question_ru": "Личная черта характера",
+      "options": [
+        "trait",
+        "characteristic"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Оба слова могут быть синонимами, но 'trait' — отличный академический парафраз для существительного 'characteristic'.",
+      "example_foreign": "A sense of humor is a desirable personality trait.",
+      "example_ru": "Чувство юмора — желательное черта характера."
+    },
+    {
+      "language": "English",
+      "question_ru": "Химические вещества и соединения",
+      "options": [
+        "substances",
+        "compounds"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Substances — универсальный парафраз для 'chemicals' в научном контексте IELTS.",
+      "example_foreign": "The factory releases harmful substances into the atmosphere.",
+      "example_ru": "Завод выбрасывает вредные вещества в атмосферу."
+    },
+    {
+      "language": "English",
+      "question_ru": "Городские районы и инфраструктура",
+      "options": [
+        "urban areas",
+        "city"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Urban areas — стандартный академический парафраз для слова city/cities в заданиях Writing и Reading.",
+      "example_foreign": "Traffic congestion is a major problem in modern urban areas.",
+      "example_ru": "Пробки на дорогах — главная проблема в современных городах."
+    },
+    {
+      "language": "English",
+      "question_ru": "Начать официальное мероприятие",
+      "options": [
+        "commence",
+        "start"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Commence — более формальный синоним слова start, идеально подходит для академического стиля IELTS.",
+      "example_foreign": "The conference will commence with a keynote speech.",
+      "example_ru": "Конференция начнется с основного доклада."
+    },
+    {
+      "language": "English",
+      "question_ru": "Сложность научной задачи",
+      "options": [
+        "intricacy",
+        "complexity"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Intricacy и complexity — отличные синонимы для описания запутанности и многоуровневости объектов или проблем.",
+      "example_foreign": "The intricacy of the human brain continues to amaze scientists.",
+      "example_ru": "Сложность человеческого мозга продолжает поражать ученых."
+    },
+    {
+      "language": "English",
+      "question_ru": "Собрать данные или образцы",
+      "options": [
+        "gather",
+        "pick up"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Gather означает собирать (информацию, данные, урожай), что ближе к академическому 'collect', чем разговорное 'pick up'.",
+      "example_foreign": "Researchers spent months trying to gather enough data.",
+      "example_ru": "Исследователи потратили месяцы на сбор достаточного количества данных."
+    },
+    {
+      "language": "English",
+      "question_ru": "Традиционные методы исследования",
+      "options": [
+        "conventional",
+        "usual"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Conventional — продвинутый синоним слов traditional/usual для описания принятых в обществе подходов.",
+      "example_foreign": "The treatment is much more effective than conventional medicine.",
+      "example_ru": "Это лечение намного эффективнее традиционной медицины."
+    },
+    {
+      "language": "English",
+      "question_ru": "Строительство новых зданий",
+      "options": [
+        "building",
+        "erect"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Building — точное существительное-парафраз для construction, в отличие от глагола erect.",
+      "example_foreign": "The building of the new bridge will take two years.",
+      "example_ru": "Строительство нового моста займет два года."
+    },
+    {
+      "language": "English",
+      "question_ru": "копировать поведение, подражать кому-либо",
+      "options": [
+        "copy",
+        "imitate"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Imitate точнее подходит для академического описания поведения или действий животных/людей, в то время как copy чаще используется в значении буквального дублирования.",
+      "example_foreign": "Young chimpanzees learn social skills by watching and trying to imitate older members of the group.",
+      "example_ru": "Молодые шимпанзе учатся социальным навыкам, наблюдая и пытаясь подражать старшим членам группы."
+    },
+    {
+      "language": "English",
+      "question_ru": "жизненно важный, имеющий критическое значение фактор",
+      "options": [
+        "important",
+        "crucial"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Crucial выражает более высокую степень важности (крайне важный, решающий), чем общее слово important.",
+      "example_foreign": "Funding is crucial for the successful completion of this research project.",
+      "example_ru": "Финансирование имеет решающее значение для успешного завершения этого исследовательского проекта."
+    },
+    {
+      "language": "English",
+      "question_ru": "находящийся под угрозой исчезновения вид",
+      "options": [
+        "in danger",
+        "at risk"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Выражение at risk звучит более естественно и академично для IELTS в контексте экологии и уязвимости видов или систем.",
+      "example_foreign": "Several native plant species are currently at risk due to climate change.",
+      "example_ru": "Несколько местных видов растений в настоящее время находятся под угрозой из-за изменения климата."
+    },
+    {
+      "language": "English",
+      "question_ru": "расшифровать или понять сложную проблему",
+      "options": [
+        "decipher",
+        "work out"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Decipher означает именно расшифровку кодов, текстов или сложных данных, тогда как work out — более разговорный фразовый глагол.",
+      "example_foreign": "It took archaeologists years to decipher the ancient script.",
+      "example_ru": "Археологам потребовались годы, чтобы расшифровать древнюю письменность."
+    },
+    {
+      "language": "English",
+      "question_ru": "вычитать определенную сумму денег",
+      "options": [
+        "deduct",
+        "take off"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Deduct — это официальный академический и финансовый термин, а take off — разговорный аналог.",
+      "example_foreign": "The company will deduct tax directly from your monthly salary.",
+      "example_ru": "Компания будет вычитать налог непосредственно из вашей ежемесячной зарплаты."
+    },
+    {
+      "language": "English",
+      "question_ru": "высокий уровень или степень чего-либо",
+      "options": [
+        "degree of",
+        "level of"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Level of чаще сочетается с показателями и концентрацией в IELTS (level of pollution, level of education), тогда как degree of — с масштабом или интенсивностью качества.",
+      "example_foreign": "A high level of stress can negatively impact employee productivity.",
+      "example_ru": "Высокий уровень стресса может негативно повлиять на производительность труда сотрудников."
+    },
+    {
+      "language": "English",
+      "question_ru": "сложная, требующая больших усилий задача",
+      "options": [
+        "demanding",
+        "challenging"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Challenging — идеальный синоним для IELTS, подчеркивающий трудность, которая стимулирует развитие, в отличие от простого demanding.",
+      "example_foreign": "Balancing full-time work and academic studies can be extremely challenging.",
+      "example_ru": "Совмещение работы на полный день и учебы может быть чрезвычайно сложной задачей."
+    },
+    {
+      "language": "English",
+      "question_ru": "уменьшаться, снижаться со временем",
+      "options": [
+        "diminish",
+        "decrease"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Diminish подчеркивает постепенное истощение или уменьшение ценности/значимости чего-либо, в то время как decrease — это нейтральное изменение величины.",
+      "example_foreign": "Natural resources will inevitably diminish if consumption is not regulated.",
+      "example_ru": "Природные ресурсы неизбежно уменьшатся, если не регулировать потребление."
+    },
+    {
+      "language": "English",
+      "question_ru": "основной недостаток или минус проблемы",
+      "options": [
+        "disadvantage",
+        "drawback"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Drawback — это изысканный академический синоним слова disadvantage, отлично подходящий для эссе Task 2.",
+      "example_foreign": "The primary drawback of this technological innovation is its high cost.",
+      "example_ru": "Главным недостатком этой технологической инновации является ее высокая стоимость."
+    },
+    {
+      "language": "English",
+      "question_ru": "утилизировать отходы, избавляться от мусора",
+      "options": [
+        "dispose",
+        "discard"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Discard означает выбросить что-то ненужное, в то время как dispose (обычно с предлогом of) относится к правильной утилизации отходов.",
+      "example_foreign": "Citizens must learn how to properly discard single-use plastics.",
+      "example_ru": "Граждане должны научиться правильно утилизировать одноразовый пластик."
+    },
+    {
+      "language": "English",
+      "question_ru": "Замена для слова 'domestic' в значении «местный, отечественный»",
+      "options": [
+        "home",
+        "local"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Хотя 'home' связано с домом, для обозначения внутреннего рынка или отечественного производства в контексте IELTS лучше подходит 'local' или 'native'.",
+      "example_foreign": "Local industries often struggle to compete with multinational corporations.",
+      "example_ru": "Местной промышленности часто сложно конкурировать с транснациональными корпорациями."
+    },
+    {
+      "language": "English",
+      "question_ru": "Перефразирование слова 'durable' (прочный, долговечный)",
+      "options": [
+        "strong",
+        "heavy"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Durable' означает способность долго служить без износа, что близко по смыслу к 'strong' (прочный), а не просто к тяжелому весу.",
+      "example_foreign": "Materials used in construction must be durable enough to withstand extreme weather.",
+      "example_ru": "Материалы, используемые в строительстве, должны быть достаточно прочными, чтобы выдерживать экстремальную погоду."
+    },
+    {
+      "language": "English",
+      "question_ru": "Синоним для 'emerge' (появляться, возникать)",
+      "options": [
+        "arise",
+        "fade"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Emerge' и 'arise' часто взаимозаменимы в контексте появления новых проблем или тенденций, в то время как 'fade' означает исчезновение.",
+      "example_foreign": "New evidence has emerged that changes the direction of the investigation.",
+      "example_ru": "Появились новые доказательства, которые меняют направление расследования."
+    },
+    {
+      "language": "English",
+      "question_ru": "Академический синоним для 'enough' (достаточно)",
+      "options": [
+        "sufficient",
+        "abundant"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Sufficient' — точный синоним 'enough' для письменной речи IELTS. 'Abundant' означает избыток, изобилие.",
+      "example_foreign": "There is not sufficient evidence to support this hypothesis.",
+      "example_ru": "Недостаточно доказательств для подтверждения этой гипотезы."
+    },
+    {
+      "language": "English",
+      "question_ru": "Полный синоним для наречия 'entirely' (полностью)",
+      "options": [
+        "totally",
+        "slightly"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Entirely' и 'totally' обозначают стопроцентную полноту действия или признака.",
+      "example_foreign": "The project failed for reasons that were entirely preventable.",
+      "example_ru": "Проект провалился по причинам, которых можно было полностью избежать."
+    },
+    {
+      "language": "English",
+      "question_ru": "Перефраз для 'erratically' (непредсказуемо, хаотично)",
+      "options": [
+        "unpredictably",
+        "consistently"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Erratically' описывает поведение или показатели, которые постоянно меняются без системы, что соответствует 'unpredictably'.",
+      "example_foreign": "The stock market has been behaving unpredictably over the last few months.",
+      "example_ru": "В последние несколько месяцев фондовый рынок ведет себя непредсказуемо."
+    },
+    {
+      "language": "English",
+      "question_ru": "Академическая замена для слова 'exaggerate' (преувеличивать)",
+      "options": [
+        "overstate",
+        "minimize"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Overstate' — идеальный академический синоним для 'exaggerate'. 'Minimize', наоборот, означает преуменьшение.",
+      "example_foreign": "It is important not to overstate the benefits of this treatment.",
+      "example_ru": "Важно не преувеличивать пользу этого лечения."
+    },
+    {
+      "language": "English",
+      "question_ru": "Синоним для 'existing' в значении «текущий, существующий в данный момент»",
+      "options": [
+        "current",
+        "former"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Existing' относится к настоящему времени (синоним 'current'), в то время как 'former' указывает на прошлое.",
+      "example_foreign": "We need to update the current infrastructure to meet modern demands.",
+      "example_ru": "Нам нужно обновить существующую инфраструктуру, чтобы удовлетворить современные требования."
+    },
+    {
+      "language": "English",
+      "question_ru": "Парафразирование для 'expensive' (дорогой)",
+      "options": [
+        "costly",
+        "valuable"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Costly' означает высокую денежную стоимость (синоним 'expensive'). 'Valuable' говорит о ценности, полезности или важности предмета.",
+      "example_foreign": "Implementing such measures would be extremely costly for small businesses.",
+      "example_ru": "Внедрение таких мер обойдется очень дорого для малого бизнеса."
+    },
+    {
+      "language": "English",
+      "question_ru": "Академический синоним для 'explore' (исследовать, изучать)",
+      "options": [
+        "investigate",
+        "ignore"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Для IELTS Reading и Writing глагол 'explore' лучше всего перефразировать как 'investigate', 'examine' или 'research'.",
+      "example_foreign": "Scientists continue to investigate the long-term effects of climate change.",
+      "example_ru": "Ученые продолжают исследовать долгосрочные последствия изменения климата."
+    },
+    {
+      "language": "English",
+      "question_ru": "Сельское хозяйство как отрасль экономики (парафраз для IELTS)",
+      "options": [
+        "farming",
+        "food production"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Термин 'food production' часто используется в текстах IELTS Reading как точный академический синоним слова 'farming' или 'agriculture'.",
+      "example_foreign": "Technological advancements have significantly increased global food production.",
+      "example_ru": "Технологический прогресс значительно увеличил мировое производство продуктов питания."
+    },
+    {
+      "language": "English",
+      "question_ru": "Сфера деятельности или область знаний",
+      "options": [
+        "field",
+        "domain"
+      ],
+      "correct_index": 1,
+      "difference_ru": "В академическом контексте IELTS слово 'domain' звучит более формально и продвинуто по сравнению с многозначным 'field'.",
+      "example_foreign": "Artificial intelligence is a rapidly evolving domain of computer science.",
+      "example_ru": "Искусственный интеллект — это быстро развивающаяся область компьютерных наук."
+    },
+    {
+      "language": "English",
+      "question_ru": "Финансовые средства или бюджет (синоним для IELTS Listening/Reading)",
+      "options": [
+        "finance",
+        "funds"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Funds' обозначает конкретные доступные денежные ресурсы или бюджет, выделенный на что-либо.",
+      "example_foreign": "The project was cancelled because the research team lacked sufficient funds.",
+      "example_ru": "Проект был отменен, потому что исследовательской команде не хватило средств."
+    },
+    {
+      "language": "English",
+      "question_ru": "Прогнозировать будущие события",
+      "options": [
+        "forecast",
+        "predict"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Forecast' чаще используется для официальных прогнозов (погода, экономика, тренды), в то время как 'predict' имеет более общий характер.",
+      "example_foreign": "Economists forecast a steady growth in renewable energy sectors.",
+      "example_ru": "Экономисты прогнозируют устойчивый рост в секторе возобновляемых источников энергии."
+    },
+    {
+      "language": "English",
+      "question_ru": "Местные поверья и традиции",
+      "options": [
+        "folklore",
+        "local belief"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Folklore' — это устоявшийся академический термин для обозначения народного творчества, легенд и верований.",
+      "example_foreign": "Many ancient creatures feature prominently in Celtic folklore.",
+      "example_ru": "Многие древние существа занимают видное место в кельтском фольклоре."
+    },
+    {
+      "language": "English",
+      "question_ru": "Убежище, крепость или укрепленное сооружение",
+      "options": [
+        "fort",
+        "fortification"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Fortification' — это более широкий и академический термин для любых оборонительных сооружений, включая форты.",
+      "example_foreign": "Archaeologists uncovered the remains of a Roman fortification near the river.",
+      "example_ru": "Археологи обнаружили остатки римского укрепления возле реки."
+    },
+    {
+      "language": "English",
+      "question_ru": "Отказываться от чего-либо (например, от привычки или плана)",
+      "options": [
+        "give up",
+        "abandon"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Abandon' — это продвинутый глагол уровня IELTS, заменяющий разговорный фразовый глагол 'give up'.",
+      "example_foreign": "Due to poor weather conditions, the climbers had to abandon their attempt.",
+      "example_ru": "Из-за плохих погодных условий альпинистам пришлось отказаться от своей попытки."
+    },
+    {
+      "language": "English",
+      "question_ru": "Цель или задача (в академическом эссе)",
+      "options": [
+        "goal",
+        "objective"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Objective' звучит более формально и часто используется в контексте стратегий, исследований и бизнес-планов.",
+      "example_foreign": "The primary objective of this study is to analyze consumer behavior.",
+      "example_ru": "Главная цель этого исследования — проанализировать поведение потребителей."
+    },
+    {
+      "language": "English",
+      "question_ru": "Власти или правительственные структуры",
+      "options": [
+        "government",
+        "authorities"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Authorities' часто используется в IELTS для обозначения официальных инстанций и представителей власти.",
+      "example_foreign": "Local authorities have introduced new recycling regulations.",
+      "example_ru": "Местные власти ввели новые правила утилизации отходов."
+    },
+    {
+      "language": "English",
+      "question_ru": "Тепло встретить или одобрительно отозваться о чем-то",
+      "options": [
+        "hail",
+        "welcome"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Глагол 'hail' часто встречается в газетных заголовках и статьях IELTS для описания восторженного одобрения или приветствия какого-то события.",
+      "example_foreign": "Scientists hailed the new vaccine as a major breakthrough.",
+      "example_ru": "Ученые приветствовали новую вакцину как крупный прорыв."
+    },
+    {
+      "language": "English",
+      "question_ru": "Остановить процесс или движение",
+      "options": [
+        "halt",
+        "quit"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Halt означает прекратить движение или развитие (часто официально или внезапно), тогда как quit обычно используется в значении бросить работу, привычку или занятие.",
+      "example_foreign": "The factory had to halt production due to a severe power failure.",
+      "example_ru": "Заводу пришлось остановить производство из-за серьезного сбоя в электросети."
+    },
+    {
+      "language": "English",
+      "question_ru": "Нанести ущерб или ухудшить состояние",
+      "options": [
+        "harm",
+        "impair"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Harm — это общее слово для причинения вреда, в то время как impair точнее означает ухудшение функции, качества или способности чего-либо (например, зрения или памяти).",
+      "example_foreign": "Excessive screen time can seriously impair your vision.",
+      "example_ru": "Чрезмерное время у экрана может серьезно ухудшить ваше зрение."
+    },
+    {
+      "language": "English",
+      "question_ru": "Идеальный, безупречный",
+      "options": [
+        "ideal",
+        "perfect"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Ideal означает наилучший из возможных вариантов, отвечающий всем требованиям, тогда как perfect означает абсолютно безупречный, без единого изъяна.",
+      "example_foreign": "This quiet location is ideal for studying.",
+      "example_ru": "Это тихое место идеально подходит для учебы."
+    },
+    {
+      "language": "English",
+      "question_ru": "Определить или классифицировать",
+      "options": [
+        "identify",
+        "determine"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Identify означает распознать и назвать кого-то или что-то, установить личность или категорию, в то время как determine — установить факт или принять решение после анализа.",
+      "example_foreign": "Scientists were able to identify the source of the contamination.",
+      "example_ru": "Ученые смогли определить источник загрязнения."
+    },
+    {
+      "language": "English",
+      "question_ru": "Осуществить или претворить в жизнь",
+      "options": [
+        "implement",
+        "set"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Implement — это формальный академический глагол (IELTS) для внедрения планов или стратегий, а set имеет множество других значений (устанавливать, ставить) и звучит менее официально в этом контексте.",
+      "example_foreign": "The government plans to implement new measures to reduce traffic congestion.",
+      "example_ru": "Правительство планирует внедрить новые меры для уменьшения заторов на дорогах."
+    },
+    {
+      "language": "English",
+      "question_ru": "Инцидент, происшествие",
+      "options": [
+        "incident",
+        "event"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Incident обычно описывает отдельное, часто неожиданное или неприятное событие/происшествие, тогда как event — это любое запланированное или значимое событие, мероприятие.",
+      "example_foreign": "Police are investigating a security incident at the airport.",
+      "example_ru": "Полиция расследует инцидент с безопасностью в аэропорту."
+    },
+    {
+      "language": "English",
+      "question_ru": "Независимость, самостоятельность",
+      "options": [
+        "independence",
+        "self-reliance"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Independence — это политическая или общая свобода от контроля, а self-reliance подчёркивает способность полагаться исключительно на собственные силы и ресурсы.",
+      "example_foreign": "University education fosters critical thinking and personal self-reliance.",
+      "example_ru": "Университетское образование воспитывает критическое мышление и личную самостоятельность."
+    },
+    {
+      "language": "English",
+      "question_ru": "Изначально, сперва",
+      "options": [
+        "initially",
+        "originally"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Initially указывает на то, как что-то развивалось на первом этапе (с последующим изменением), тогда как originally чаще подчеркивает первоначальное происхождение или создание чего-либо.",
+      "example_foreign": "The project seemed difficult initially, but it got easier over time.",
+      "example_ru": "Проект казался сложным поначалу, но со временем стал проще."
+    },
+    {
+      "language": "English",
+      "question_ru": "Мгновенный, немедленный",
+      "options": [
+        "instant",
+        "immediate"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Instant означает происходящее за доли секунды (мгновенно), в то время как immediate означает происходящее без промедления, сразу же в текущий момент.",
+      "example_foreign": "The new policy had an immediate impact on sales.",
+      "example_ru": "Новая политика оказала немедленное влияние на продажи."
+    },
+    {
+      "language": "English",
+      "question_ru": "Обучать, давать инструкции",
+      "options": [
+        "instruct",
+        "train"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Instruct означает давать конкретные указания или учить теории/навыкам в академическом контексте, тогда как train — это более практическая тренировка, подготовка или обучение ремеслу/спорту.",
+      "example_foreign": "New employees are instructed on safety protocols during their first week.",
+      "example_ru": "Новых сотрудников обучают протоколам безопасности в течение их первой недели."
+    },
+    {
+      "language": "English",
+      "question_ru": "Интернет / Онлайн",
+      "options": [
+        "online",
+        "intranet"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Слово 'online' — это прямой синоним-парафраз для 'internet' в контексте использования сети. 'Intranet' — это внутренняя закрытая сеть организации.",
+      "example_foreign": "Most of our records are now available online.",
+      "example_ru": "Большинство наших записей теперь доступны онлайн."
+    },
+    {
+      "language": "English",
+      "question_ru": "Нерелевантный / Не имеющий отношения",
+      "options": [
+        "unrelated",
+        "isolated"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Unrelated' означает 'не имеющий отношения' (точный синоним 'irrelevant'). 'Isolated' означает 'изолированный, удаленный', что имеет другую смысловую нагрузку.",
+      "example_foreign": "The details you provided are completely unrelated to the topic.",
+      "example_ru": "Предоставленные вами детали совершенно не относятся к теме."
+    },
+    {
+      "language": "English",
+      "question_ru": "Драгоценности / Драгоценные камни",
+      "options": [
+        "precious stones",
+        "glass beads"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Precious stones' (драгоценные камни) — точный академический парафраз для 'jewels'.",
+      "example_foreign": "The museum has a stunning collection of ancient jewels and precious stones.",
+      "example_ru": "В музее представлена потрясающая коллекция старинных драгоценностей и драгоценных камней."
+    },
+    {
+      "language": "English",
+      "question_ru": "Стабильность работы / Гарантия занятости",
+      "options": [
+        "job stability",
+        "job interview"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Job stability' — идеальный синоним для 'job security'. 'Job interview' — это собеседование при приеме на работу, что означает совершенно другое.",
+      "example_foreign": "High job security is one of the main reasons people choose public sector employment.",
+      "example_ru": "Высокая гарантия занятости — одна из главных причин, почему люди выбирают работу в госсекторе."
+    },
+    {
+      "language": "English",
+      "question_ru": "Ландшафт / Местность",
+      "options": [
+        "terrain",
+        "desert"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Terrain' означает рельеф местности или ландшафт (синоним для 'landscape'). 'Desert' — это частный случай ландшафта (пустыня), а не его общий синоним.",
+      "example_foreign": "The rugged terrain of the Scottish Highlands attracts many hikers.",
+      "example_ru": "Суровый ландшафт Шотландского нагорья привлекает множество туристов."
+    },
+    {
+      "language": "English",
+      "question_ru": "Крупный / Большой",
+      "options": [
+        "big",
+        "tiny"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Big' — стандартный синоним для 'large'. 'Tiny' — это антоним (крошечный).",
+      "example_foreign": "A large number of students attended the lecture.",
+      "example_ru": "Большое количество студентов посетили лекцию."
+    },
+    {
+      "language": "English",
+      "question_ru": "Последний / Новейший",
+      "options": [
+        "newest",
+        "oldest"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Newest' означает самый новый (синоним 'latest'). 'Oldest' — это антоним (самый старый).",
+      "example_foreign": "Have you seen the latest version of this software?",
+      "example_ru": "Вы видели последнюю версию этого программного обеспечения?"
+    },
+    {
+      "language": "English",
+      "question_ru": "Запустить / Начать",
+      "options": [
+        "start",
+        "finish"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Start' — прямой синоним для 'launch' в значении запуска проекта или кампании. 'Finish' — противоположное действие.",
+      "example_foreign": "The company plans to launch a new marketing campaign next month.",
+      "example_ru": "Компания планирует запустить новую маркетинговую кампанию в следующем месяце."
+    },
+    {
+      "language": "English",
+      "question_ru": "Оторваться от земли / Взлететь",
+      "options": [
+        "take off",
+        "land"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Take off' означает оторваться от земли (взлететь). 'Land' — это приземлиться.",
+      "example_foreign": "The plane had to delay its departure until the weather cleared, but eventually, it managed to take off.",
+      "example_ru": "Самолету пришлось отложить вылет, пока погода не улучшилась, но в итоге он смог взлететь."
+    },
+    {
+      "language": "English",
+      "question_ru": "Уроки / Занятия",
+      "options": [
+        "classes",
+        "holidays"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Classes' — точный синоним-парафраз для 'lessons'. 'Holidays' — это каникулы.",
+      "example_foreign": "Attendance at all morning lessons is compulsory.",
+      "example_ru": "Посещение всех утренних занятий является обязательным."
+    },
+    {
+      "language": "English",
+      "question_ru": "Защитные меры (действия) правительства",
+      "options": [
+        "steps",
+        "sizes"
+      ],
+      "correct_index": 0,
+      "difference_ru": "В контексте IELTS 'measures' часто перефразируется как 'steps' (шаги, меры), а не как физические размеры ('sizes').",
+      "example_foreign": "The government must take urgent steps to reduce pollution.",
+      "example_ru": "Правительство должно предпринять срочные меры по снижению загрязнения."
+    },
+    {
+      "language": "English",
+      "question_ru": "Метеорологические условия",
+      "options": [
+        "weather",
+        "climate"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Meteorological' относится к текущим погодным условиям ('weather'), в то время как 'climate' описывает долгосрочные паттерны.",
+      "example_foreign": "The flight was delayed due to poor weather conditions.",
+      "example_ru": "Рейс задержали из-за плохих погодных условий."
+    },
+    {
+      "language": "English",
+      "question_ru": "Методы исследования",
+      "options": [
+        "techniques",
+        "technologies"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Methods' в академическом контексте отлично заменяется на 'techniques' (методики), а не на 'technologies' (технологии).",
+      "example_foreign": "New research techniques have revolutionized data collection.",
+      "example_ru": "Новые методы исследования произвели революцию в сборе данных."
+    },
+    {
+      "language": "English",
+      "question_ru": "Свести к минимуму расходы",
+      "options": [
+        "limit",
+        "expand"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Minimize' означает сокращение, поэтому синонимом является 'limit' (ограничивать), а не 'expand' (расширять).",
+      "example_foreign": "Companies try to limit their operational costs.",
+      "example_ru": "Компании стараются ограничить свои операционные расходы."
+    },
+    {
+      "language": "English",
+      "question_ru": "Минутная (крошечная) деталь",
+      "options": [
+        "tiny",
+        "slow"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Прилагательное 'minute' [maɪˈnjuːt] означает микроскопический, крошечный ('tiny'), а не медленный.",
+      "example_foreign": "There is a tiny difference between the two samples.",
+      "example_ru": "Между двумя образцами есть крошечная разница."
+    },
+    {
+      "language": "English",
+      "question_ru": "Возврат денег покупателю",
+      "options": [
+        "refund",
+        "deposit"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Money back' — это полный возврат средств ('refund'), тогда как 'deposit' — это залог или предоплата.",
+      "example_foreign": "Customers are entitled to a full refund if the product is faulty.",
+      "example_ru": "Клиенты имеют право на полный возврат денег, если товар бракованный."
+    },
+    {
+      "language": "English",
+      "question_ru": "Горные регионы",
+      "options": [
+        "highlands",
+        "lowlands"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Mountains' в перефразе часто заменяется на 'highlands' (возвышенности, горные районы), а не на низины.",
+      "example_foreign": "Rare species of plants grow in the Scottish highlands.",
+      "example_ru": "Редкие виды растений растут в шотландских нагорьях."
+    },
+    {
+      "language": "English",
+      "question_ru": "Соседние здания",
+      "options": [
+        "neighbouring",
+        "distant"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Nearby' означает находящийся поблизости, поэтому синоним — 'neighbouring' (соседний), а не 'distant' (далекий).",
+      "example_foreign": "They live in a neighbouring town.",
+      "example_ru": "Они живут в соседнем городе."
+    },
+    {
+      "language": "English",
+      "question_ru": "Уважать закон (подчиняться)",
+      "options": [
+        "comply",
+        "complete"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Obey' означает подчиняться правилам, что близко к 'comply' (соблюдать, выполнять), а не к 'complete' (завершать).",
+      "example_foreign": "All drivers must comply with traffic regulations.",
+      "example_ru": "Все водители должны соблюдать правила дорожного движения."
+    },
+    {
+      "language": "English",
+      "question_ru": "Устаревшие технологии",
+      "options": [
+        "outdated",
+        "advanced"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Old fashioned' заменяется на академическое 'outdated' (устаревший), а не на 'advanced' (продвинутый).",
+      "example_foreign": "The factory was closed because its equipment was outdated.",
+      "example_ru": "Завод закрыли, потому что его оборудование устарело."
+    },
+    {
+      "language": "English",
+      "question_ru": "Относительно недорогой",
+      "options": [
+        "relatively",
+        "comparatively"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Слова являются полными синонимами для IELTS paraphrase, но 'relatively' чаще используется перед прилагательными и наречиями для смягчения утверждения.",
+      "example_foreign": "This option is relatively inexpensive for students.",
+      "example_ru": "Этот вариант относительно недорог для студентов."
+    },
+    {
+      "language": "English",
+      "question_ru": "Переехать в другой город",
+      "options": [
+        "relocate",
+        "move"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Relocate' — более формальный термин, часто используемый для переезда бизнеса или смены места жительства из-за работы, в то время как 'move' — универсальное разговорное слово.",
+      "example_foreign": "The company decided to relocate its headquarters to London.",
+      "example_ru": "Компания решила перенести свою штаб-квартиру в Лондон."
+    },
+    {
+      "language": "English",
+      "question_ru": "Зависеть от технологий",
+      "options": [
+        "rely on",
+        "depend on"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Фразы практически взаимозаменяемы, но 'rely on' часто подчеркивает доверие или опору на кого-то/что-то в плане надежности.",
+      "example_foreign": "Modern agriculture has to rely on advanced technology.",
+      "example_ru": "Современное сельское хозяйство должно полагаться на передовые технологии."
+    },
+    {
+      "language": "English",
+      "question_ru": "Восстановить историческое здание",
+      "options": [
+        "restore",
+        "repair"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Restore' означает возвращение объекта в его первоначальное (историческое) состояние, а 'repair' — просто починку поломки.",
+      "example_foreign": "Experts plan to restore the ancient castle.",
+      "example_ru": "Эксперты планируют восстановить старинный замок."
+    },
+    {
+      "language": "English",
+      "question_ru": "Ограничить потребление сахара",
+      "options": [
+        "restrict",
+        "limit"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Restrict' обычно имеет более официальный или строгий оттенок (правила, законы), тогда как 'limit' чаще используется для количественных пределов.",
+      "example_foreign": "The government aims to restrict the sale of junk food.",
+      "example_ru": "Правительство стремится ограничить продажу вредной еды."
+    },
+    {
+      "language": "English",
+      "question_ru": "Приносить удовлетворение (о работе)",
+      "options": [
+        "rewarding",
+        "satisfying"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Rewarding' чаще применяется к деятельности, которая приносит глубокое моральное удовлетворение или пользу, в то время как 'satisfying' просто означает удовлетворение каких-то ожиданий.",
+      "example_foreign": "Teaching can be a highly rewarding career.",
+      "example_ru": "Преподавание может быть очень благодарной карьерой."
+    },
+    {
+      "language": "English",
+      "question_ru": "Богатый минералами",
+      "options": [
+        "rich in",
+        "high concentration"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Rich in' — это естественная фраза-парафраз для описания высокого содержания какого-то вещества в продукте или среде.",
+      "example_foreign": "Volcanic soil is rich in essential nutrients.",
+      "example_ru": "Вулканическая почва богата необходимыми питательными веществами."
+    },
+    {
+      "language": "English",
+      "question_ru": "Морское дно",
+      "options": [
+        "seabed",
+        "ocean floor"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Seabed' — стандартный научный термин для поверхности моря или океана, идеальный для академического модуля IELTS.",
+      "example_foreign": "Mining the seabed can cause serious environmental damage.",
+      "example_ru": "Добыча полезных ископаемых на морском дне может нанести серьезный ущерб окружающей среде."
+    },
+    {
+      "language": "English",
+      "question_ru": "Разделять на категории",
+      "options": [
+        "separate",
+        "divide"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Separate' означает отделение элементов друг от друга, а 'divide' чаще означает разделение целого на части.",
+      "example_foreign": "It is important to separate plastic waste from paper.",
+      "example_ru": "Важно отделять пластиковые отходы от бумаги."
+    },
+    {
+      "language": "English",
+      "question_ru": "Изменить или сдвинуть фокус (парафраз для change)",
+      "options": [
+        "shift",
+        "stable"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Shift означает сдвиг или изменение, в то время как stable описывает стабильное, неизменное состояние.",
+      "example_foreign": "There has been a significant shift in public attitudes towards recycling.",
+      "example_ru": "Произошел значительный сдвиг в отношении общественности к переработке отходов."
+    },
+    {
+      "language": "English",
+      "question_ru": "Нехватка или дефицит чего-либо",
+      "options": [
+        "short supply",
+        "software"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Short supply означает дефицит, нехватку товаров, а software — это компьютерное программное обеспечение.",
+      "example_foreign": "Fresh water is in short supply in arid regions.",
+      "example_ru": "В засушливых регионах наблюдается дефицит пресной воды."
+    },
+    {
+      "language": "English",
+      "question_ru": "Избегать кого-либо или чего-либо",
+      "options": [
+        "shun",
+        "show"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Shun означает избегать, сторониться кого-то, тогда как show — это демонстрировать или показывать.",
+      "example_foreign": "He chose to shun the spotlight after his retirement.",
+      "example_ru": "Он решил избегать внимания общественности после выхода на пенсию."
+    },
+    {
+      "language": "English",
+      "question_ru": "Резко взмывать вверх, стремительно расти (о ценах или показателях)",
+      "options": [
+        "soar",
+        "slow"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Soar означает резкий рост (взлететь вверх), в то время как slow описывает замедление или медленный темп.",
+      "example_foreign": "Property prices in the city continue to soar.",
+      "example_ru": "Цены на недвижимость в городе продолжают стремительно расти."
+    },
+    {
+      "language": "English",
+      "question_ru": "Исключительно, только",
+      "options": [
+        "solely",
+        "source"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Solely означает исключительно или только, а source — это источник чего-либо.",
+      "example_foreign": "The success of the project relied solely on teamwork.",
+      "example_ru": "Успех проекта зависел исключительно командной работы."
+    },
+    {
+      "language": "English",
+      "question_ru": "Стандарты, регламенты или критерии оценки",
+      "options": [
+        "standards",
+        "sketch"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Standards обозначает стандарты и критерии, а sketch — это набросок или эскиз рисунка.",
+      "example_foreign": "The company maintains high environmental standards.",
+      "example_ru": "Компания поддерживает высокие экологические стандарты."
+    },
+    {
+      "language": "English",
+      "question_ru": "Запустить проект, сдвинуть дело с мертвой точки",
+      "options": [
+        "get off the ground",
+        "stay"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Идиома 'get off the ground' означает успешный старт проекта, а stay — оставаться на месте.",
+      "example_foreign": "It took months of planning to get the new business off the ground.",
+      "example_ru": "Потребовались месяцы планирования, чтобы запустить новый бизнес."
+    },
+    {
+      "language": "English",
+      "question_ru": "Предотвратить, устранить или остановить проблему",
+      "options": [
+        "stop",
+        "stretch"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Stop означает прекратить или остановить, в то время как stretch — это растягивать или испытывать на прочность.",
+      "example_foreign": "Governments must take action to stop the spread of misinformation.",
+      "example_ru": "Правительства должны принять меры, чтобы остановить распространение дезинформации."
+    },
+    {
+      "language": "English",
+      "question_ru": "Каркас, структура или строительная основа",
+      "options": [
+        "framework",
+        "strain"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Framework (structure) — это каркас или структура, а strain означает напряжение или физическую нагрузку/боль.",
+      "example_foreign": "The theoretical framework of the thesis is robust.",
+      "example_ru": "Теоретическая база диссертации является надежной."
+    },
+    {
+      "language": "English",
+      "question_ru": "Химические вещества или соединения",
+      "options": [
+        "substances",
+        "substitutes"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Substances — это вещества, а substitutes — это заменители или альтернативы.",
+      "example_foreign": "Some cleaning products contain hazardous substances.",
+      "example_ru": "Некоторые чистящие средства содержат опасные вещества."
+    },
+    {
+      "language": "English",
+      "question_ru": "Достаточный объем ресурсов",
+      "options": [
+        "sufficient",
+        "enough"
+      ],
+      "correct_index": 0,
+      "difference_ru": "Оба слова означают «достаточно», но 'sufficient' является более формальным и чаще используется в академическом контексте IELTS, тогда как 'enough' носит более разговорный характер.",
+      "example_foreign": "The company failed to provide sufficient evidence to support its claims.",
+      "example_ru": "Компания не предоставила достаточных доказательств в поддержку своих утверждений."
+    },
+    {
+      "language": "English",
+      "question_ru": "Вершина горы",
+      "options": [
+        "summit",
+        "top"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Summit' строго обозначает самую высокую точку горы или официальную встречу на высшем уровне, в то время как 'top' — универсальное разговорное слово для любой верхней части чего-либо.",
+      "example_foreign": "Climbers finally reached the summit after hours of exhausting trek.",
+      "example_ru": "Альпинисты наконец достигли вершины после нескольких часов изнурительного перехода."
+    },
+    {
+      "language": "English",
+      "question_ru": "Неожиданный поворот событий",
+      "options": [
+        "surprising",
+        "unexpected"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Unexpected' подчеркивает полную внезапность события, к которой никто не готовился. 'Surprising' просто описывает то, что вызывает удивление.",
+      "example_foreign": "The research yielded completely unexpected results.",
+      "example_ru": "Исследование принесло совершенно неожиданные результаты."
+    },
+    {
+      "language": "English",
+      "question_ru": "Методы исследования",
+      "options": [
+        "techniques",
+        "methods"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Techniques' относится к конкретным практическим навыкам и приемам выполнения работы, тогда как 'methods' — это более широкий системный подход к решению задачи.",
+      "example_foreign": "Modern laboratory techniques allow scientists to analyze DNA faster.",
+      "example_ru": "Современные лабораторные методы позволяют ученым быстрее анализировать ДНК."
+    },
+    {
+      "language": "English",
+      "question_ru": "Традиционные методы",
+      "options": [
+        "traditional",
+        "conventional"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Conventional' означает принятый в обществе стандарт или обычай, в то время как 'traditional' передает связь с передающимися из поколения в поколение культурными особенностями.",
+      "example_foreign": "The factory replaced conventional energy sources with solar power.",
+      "example_ru": "Завод заменил традиционные источники энергии на солнечную."
+    },
+    {
+      "language": "English",
+      "question_ru": "Угрожать экосистеме",
+      "options": [
+        "threaten",
+        "endanger"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Endanger' узко специализировано на постановке под угрозу исчезновения или причинении вреда живым видам и среде, тогда как 'threaten' — более общее слово для создания любой опасности.",
+      "example_foreign": "Pollution continues to endanger numerous marine species.",
+      "example_ru": "Загрязнение продолжает подвергать опасности многочисленные морские виды."
+    },
+    {
+      "language": "English",
+      "question_ru": "Литературный мусор / отходы",
+      "options": [
+        "trash",
+        "garbage"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Trash' чаще используется в американском английском для сухого бытового мусора (бумага, пластик), а 'garbage' — преимущественно для пищевых отходов.",
+      "example_foreign": "Citizens are encouraged to recycle household trash.",
+      "example_ru": "Гражданам рекомендуется перерабатывать бытовой мусор."
+    },
+    {
+      "language": "English",
+      "question_ru": "Дикие нетронутые места",
+      "options": [
+        "unspoilt",
+        "pristine"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Pristine' в академическом английском описывает идеальное, первозданное и абсолютно нетронутое цивилизацией состояние природы.",
+      "example_foreign": "The island remains a pristine wilderness with diverse flora and fauna.",
+      "example_ru": "Остров остается первозданной дикой природой с разнообразной флорой и фауной."
+    },
+    {
+      "language": "English",
+      "question_ru": "Строгий дедлайн",
+      "options": [
+        "time limit",
+        "deadline"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Deadline' — это конкретная фиксированная дата или время завершения задачи, в то время как 'time limit' — это общая продолжительность отведенного на что-то времени.",
+      "example_foreign": "Students must submit their essays before the strict deadline.",
+      "example_ru": "Студенты должны сдать свои эссе до строгого дедлайна."
+    },
+    {
+      "language": "English",
+      "question_ru": "Сложная задача",
+      "options": [
+        "tough",
+        "difficult"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Tough' часто используется для описания ситуаций или задач, требующих моральной стойкости и выносливости, в то время как 'difficult' описывает то, что просто интеллектуально или технически трудно сделать.",
+      "example_foreign": "Making budget cuts was a tough decision for the management.",
+      "example_ru": "Сокращение бюджета было тяжелым решением для руководства."
+    },
+    {
+      "language": "English",
+      "question_ru": "Срочный вопрос, требующий немедленного внимания",
+      "options": [
+        "urgent",
+        "pressing"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Оба слова значат «срочный», но 'pressing' часто используется именно для проблем или вопросов, требующих скорого решения (pressing issue).",
+      "example_foreign": "Climate change is one of the most pressing issues of our time.",
+      "example_ru": "Изменение климата — одна из самых актуальных проблем нашего времени."
+    },
+    {
+      "language": "English",
+      "question_ru": "Как правило, обычно (в большинстве случаев)",
+      "options": [
+        "usually",
+        "generally"
+      ],
+      "correct_index": 1,
+      "difference_ru": "Для IELTS парафраз 'generally' отлично заменяет 'usually' при описании общих тенденций (Generally speaking...).",
+      "example_foreign": "Generally, people prefer to work closer to home.",
+      "example_ru": "Как правило, люди предпочитают работать ближе к дому."
+    },
+    {
+      "language": "English",
+      "question_ru": "Ценный артефакт или ресурс (высокая материальная или полезная ценность)",
+      "options": [
+        "valuable",
+        "precious"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Valuable' означает имеющий большую ценность или пользу (включая данные, время, советы), в то время как 'precious' чаще применяется к физическим сокровищам или эмоциям.",
+      "example_foreign": "These old documents provide valuable information about the town's history.",
+      "example_ru": "Эти старые документы предоставляют ценную информацию об истории города."
+    },
+    {
+      "language": "English",
+      "question_ru": "Использовать средство передвижения или способ связи (через, посредством)",
+      "options": [
+        "via",
+        "by means of"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Via' обычно указывает на путь или маршрут (или через кого-то), а 'by means of' — более академичный парафраз для «с помощью чего-либо».",
+      "example_foreign": "Energy is saved by means of advanced insulation technologies.",
+      "example_ru": "Энергия сберегается с помощью передовых изоляционных технологий."
+    },
+    {
+      "language": "English",
+      "question_ru": "Жизненно важный, критически необходимый для успеха",
+      "options": [
+        "vital",
+        "important"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Vital' сильнее, чем просто 'important' — оно означает, что без этого элемента система или процесс потерпят крах.",
+      "example_foreign": "Water is vital for the survival of all living organisms.",
+      "example_ru": "Вода жизненно важна для выживания всех живых организмов."
+    },
+    {
+      "language": "English",
+      "question_ru": "Объем или количество потребляемых ресурсов",
+      "options": [
+        "volume",
+        "amount"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Volume' часто используется в академическом контексте для обозначения массы, трехмерного объема или крупных объемов данных/трафика.",
+      "example_foreign": "The sheer volume of traffic in the city center is alarming.",
+      "example_ru": "Огромный объем трафика в центре города вызывает тревогу."
+    },
+    {
+      "language": "English",
+      "question_ru": "Образ жизни современного человека",
+      "options": [
+        "way of life",
+        "lifestyle"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Lifestyle' — это отличное компактное слово для замены фразы 'way of life' в эссе IELTS.",
+      "example_foreign": "A sedentary lifestyle can lead to various health problems.",
+      "example_ru": "Сидячий образ жизни может привести к различным проблемам со здоровьем."
+    },
+    {
+      "language": "English",
+      "question_ru": "Общий уровень здоровья и благополучия",
+      "options": [
+        "well-being",
+        "health"
+      ],
+      "correct_index": 0,
+      "difference_ru": "'Well-being' шире, чем просто медицинское 'health', оно включает психологический комфорт, социальное благополучие и качество жизни.",
+      "example_foreign": "Employers should care about the mental well-being of their staff.",
+      "example_ru": "Работодатели должны заботиться о психическом благополучии своих сотрудников."
+    },
+    {
+      "language": "English",
+      "question_ru": "Полностью уничтожить или искоренить вид или проблему",
+      "options": [
+        "wipe out",
+        "eradicate"
+      ],
+      "correct_index": 1,
+      "difference_ru": "'Eradicate' — более формальный академический глагол (идеален для Task 2), тогда как 'wipe out' — разговорный фразовый глагол.",
+      "example_foreign": "Efforts are being made to eradicate poverty in developing nations.",
+      "example_ru": "Принимаются усилия по искоренению бедности в развивающихся странах."
+    },
+    {
+      "language": "English",
+      "question_ru": "Испытывать беспокойство или тревогу по поводу ситуации",
+      "options": [
+        "worry",
+        "concern"
+      ],
+      "correct_index": 1,
+      "difference_ru": "В эссе IELTS лучше использовать существительное или глагол 'concern', так как 'worry' звучит более повседневно.",
+      "example_foreign": "Environmental degradation is a growing concern for society.",
+      "example_ru": "Ухудшение состояния окружающей среды вызывает все большую озабоченность у общества."
+    }
+  ],
+  "chinese_near_words": []
+}
