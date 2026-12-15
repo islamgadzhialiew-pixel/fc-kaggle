@@ -4158,5 +4158,30 @@
     "term": "再见",
     "meaning_ru": "пока",
     "pinyin": "zài jiàn"
+  },
+  "Bring it closer || Поднеси это ближе": {
+    "term": "bring closer",
+    "meaning_ru": "приблизить",
+    "pinyin": ""
+  },
+  "Move it out of the way || Убери это с дороги": {
+    "term": "move out of the way",
+    "meaning_ru": "убрать с дороги",
+    "pinyin": ""
+  },
+  "أَيٌّ مِنْهُمَا لَكَ؟ || Который из них твой?": {
+    "term": "أَيّ",
+    "meaning_ru": "который",
+    "pinyin": ""
+  },
+  "是什么风把你吹到这儿来的？ || Что привело тебя сюда?": {
+    "term": "什么风",
+    "meaning_ru": "какой ветер",
+    "pinyin": "shénme fēng"
+  },
+  "你呢？你觉得呢？ || А ты? Что думаешь?": {
+    "term": "觉得",
+    "meaning_ru": "считать, полагать",
+    "pinyin": "juéde"
   }
 }
