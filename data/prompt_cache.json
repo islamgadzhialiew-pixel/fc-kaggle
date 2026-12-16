@@ -1118,5 +1118,129 @@
  "english-semantic-v2 || I'd argue infill drilling makes more sense than sinking money into a whole new pad. || Я бы сказал, что уплотняющее бурение разумнее, чем вбухивать деньги в целый новый куст.": {
   "scene": "A drilling supervisor pointing at a digital field map on a computer screen showing several new well locations closely spaced between existing wells",
   "ru": "Я бы сказал, что уплотняющее бурение разумнее, чем вбухивать деньги в целый новый куст."
+ },
+ "خُذِ الهَاتِفَ || Возьми телефон": {
+  "scene": "Close-up of hands picking up a modern smartphone from a sleek wooden desk, brightly lit office",
+  "ru": "Возьми телефон"
+ },
+ "ضَعِ الطَّبَقَ بِلُطْفٍ || Аккуратно поставь тарелку": {
+  "scene": "Close-up of hands gently placing a ceramic dinner plate down onto a clean white tablecloth",
+  "ru": "Аккуратно поставь тарелку"
+ },
+ "ضَعِ الزُّجَاجَةَ عَلَى الطَّاوِلَةِ || Поставь бутылку на стол": {
+  "scene": "Close-up of hands setting a glass bottle down onto a rustic wooden kitchen table surface",
+  "ru": "Поставь бутылку на стол"
+ },
+ "أَعْطِنِي الزُّجَاجَةَ || Дай мне бутылку": {
+  "scene": "Close-up of hands passing a glass bottle across a clean kitchen counter to another person",
+  "ru": "Дай мне бутылку"
+ },
+ "اِرْفَعِ الهَاتِفَ || Подними телефон": {
+  "scene": "Close-up of hands lifting a smartphone high above a dark office desk, with empty space underneath",
+  "ru": "Подними телефон"
+ },
+ "أَرِنِي الصُّورَةَ عَلَى الهَاتِفِ || Покажи мне фото на телефоне": {
+  "scene": "Close-up of a person holding a smartphone and pointing a finger at the bright photo displayed on the screen",
+  "ru": "Покажи мне фото на телефоне"
+ },
+ "ضَعِ التُّفَّاحَ فِي الكِيسِ || Положи яблоки в пакет": {
+  "scene": "Close-up of hands putting fresh red apples into an open fabric shopping bag on a kitchen counter",
+  "ru": "Положи яблоки в пакет"
+ },
+ "اِدْفَعْ بِالبِطَاقَةِ || Заплати картой": {
+  "scene": "Close-up of a hand tapping a plastic bank card onto a modern electronic payment terminal in a shop",
+  "ru": "Заплати картой"
+ },
+ "خُذِ الكِيسَ || Возьми пакет": {
+  "scene": "Close-up of hands picking up a reusable canvas shopping bag from a clean kitchen table",
+  "ru": "Возьми пакет"
+ },
+ "اِجْلِسْ هُنَا || Садись сюда": {
+  "scene": "A friendly person pointing a hand toward an empty wooden chair at a cozy café table, inviting someone to sit",
+  "ru": "Садись сюда"
+ },
+ "拿起手机 || Возьми телефон": {
+  "scene": "close-up of hands lifting a modern smartphone off a wooden table, bright living room",
+  "ru": "Возьми телефон"
+ },
+ "把钥匙放进口袋里 || Положи ключ в карман": {
+  "scene": "close-up of hands sliding a metal key into a fabric jacket pocket, hallway",
+  "ru": "Положи ключ в карман"
+ },
+ "轻轻地把盘子放下 || Аккуратно поставь тарелку": {
+  "scene": "close-up of hands gently placing a ceramic white plate onto a clean dining table",
+  "ru": "Аккуратно поставь тарелку"
+ },
+ "把东西拿出来 || Достань всё из коробки": {
+  "scene": "close-up of hands pulling small objects out from inside an open cardboard box, desk",
+  "ru": "Достань всё из коробки"
+ },
+ "把东西放回去 || Положи всё обратно": {
+  "scene": "close-up of hands placing items back inside an open drawer, office desk",
+  "ru": "Положи всё обратно"
+ },
+ "盖上箱子 || Закрой коробку": {
+  "scene": "close-up of hands closing the lid tightly over a large cardboard storage box, bedroom",
+  "ru": "Закрой коробку"
+ },
+ "放下笔 || Положи ручку": {
+  "scene": "close-up of hands placing a black ballpoint pen down on a notebook, wooden desk",
+  "ru": "Положи ручку"
+ },
+ "把纸往左推一点 || Подвинь бумагу чуть левее": {
+  "scene": "close-up of hands gently pushing a sheet of white paper to the left, office desk",
+  "ru": "Подвинь бумагу чуть левее"
+ },
+ "把书放进包里 || Положи книгу в сумку": {
+  "scene": "close-up of hands sliding a thick hardcover book into an open canvas backpack, hallway",
+  "ru": "Положи книгу в сумку"
+ },
+ "把书从包里拿出来 || Достань книгу из сумки": {
+  "scene": "close-up of hands pulling a thick hardcover book out of an open canvas backpack, floor",
+  "ru": "Достань книгу из сумки"
+ },
+ "请给我一个袋子 || Дайте мне, пожалуйста, пакет.": {
+  "scene": "close-up of hands of a customer politely gesturing for a plastic shopping bag across a convenience store checkout counter",
+  "ru": "Дайте мне, пожалуйста, пакет."
+ },
+ "把面包放进袋子里 || Положи хлеб в пакет.": {
+  "scene": "close-up of hands placing a fresh loaf of sliced bread into an open paper grocery bag on a kitchen table",
+  "ru": "Положи хлеб в пакет."
+ },
+ "戴上帽子 || Надень шапку": {
+  "scene": "close-up of hands pulling a warm knitted winter beanie down onto a person's head outdoors in snow",
+  "ru": "Надень шапку"
+ },
+ "摘下帽子 || Сними шапку": {
+  "scene": "close-up of hands lifting a woolen winter hat off a person's head inside a cozy warm living room",
+  "ru": "Сними шапку"
+ },
+ "把手机放进包里 || Положи телефон в сумку": {
+  "scene": "close-up of hands slipping a smartphone into the open main pocket of a leather handbag on a desk",
+  "ru": "Положи телефон в сумку"
+ },
+ "拿起包 || Возьми сумку": {
+  "scene": "close-up of hands gripping the sturdy top handles of a canvas tote bag to lift it off the floor",
+  "ru": "Возьми сумку"
+ },
+ "背上包 || Закинь сумку на плечо": {
+  "scene": "close-up of a person putting the strap of a shoulder bag over their shoulder while standing in a hallway",
+  "ru": "Закинь сумку на плечо"
+ },
+ "打开伞 || Открой зонт": {
+  "scene": "close-up of hands pushing the metal runner upward to fully open a black umbrella in the rain",
+  "ru": "Открой зонт"
+ },
+ "把椅子搬到窗户旁边 || Перенеси стул к окну": {
+  "scene": "close-up of hands sliding a wooden dining chair across a hardwood floor toward a bright sunlit window",
+  "ru": "Перенеси стул к окну"
+ },
+ "往前走 || Иди вперёд": {
+  "scene": "a person walking steadily forward along a clear paved park pathway surrounded by green grass and trees",
+  "ru": "Иди вперёд"
+ },
+ "过马路 || Перейди дорогу": {
+  "scene": "A person walking across a zebra crossing on a busy city street, with cars stopped at a distance.",
+  "ru": "Перейди дорогу"
  }
 }

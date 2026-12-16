@@ -486,7 +486,9 @@
         .auto-controls { display:flex; gap:8px; align-items:center; justify-content:center; padding:8px 0; flex-shrink:0; }
         .auto-controls button { border:1px solid rgba(255,255,255,.14); background:#272b38; color:#fff; border-radius:12px; padding:9px 12px; }
         .auto-stage { color:#aeb5c7; text-align:center; font-size:12px; margin:4px 0 8px; }
-        .deck-mode-overlay { position:fixed; inset:0; z-index:1000; background:rgba(0,0,0,.68); display:flex; align-items:flex-end; justify-content:center; padding:14px; }
+        .deck-mode-overlay { position:fixed; inset:0; z-index:1000; background:rgba(0,0,0,.68); display:flex; align-items:flex-end; justify-content:center; padding:14px; overflow-y:auto; overscroll-behavior:contain; }
+        /* На невысоких экранах список режимов не должен обрезаться сверху. */
+        .deck-mode-sheet { max-height:calc(100dvh - 28px); overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch; }
         .deck-mode-sheet { width:min(560px,100%); background:#202129; color:#f4f4f7; border:1px solid rgba(255,255,255,.1); border-radius:24px;
             padding:20px; box-shadow:0 20px 70px rgba(0,0,0,.45); }
         .deck-mode-sheet h2 { margin:0 0 6px; font-size:21px; }
@@ -552,10 +554,7 @@
     </style>
 </head>
 <body>
-    <script src="data/Английский.js"></script>
-        <script src="data/Арабский.js"></script>
-        <script src="data/Китайский.js"></script>
-        <script src="data/contrast_sets.js"></script>
+    <script src="data/decks.js?v=20261216052543"></script>
     <script src="data/img_block.js"></script>
     <script src="data/img_block_auto.js"></script>
 
@@ -596,8 +595,8 @@
 
         <div class="home" id="home"></div>
         <div class="card" id="flashcard" hidden></div>
-        <div class="rate-row" id="rateRow" hidden></div>
         <div class="nav-row" id="navRow" hidden></div>
+        <div class="rate-row" id="rateRow" hidden></div>
         <div class="progress-bar" id="progressBar" hidden><div class="progress-fill" id="progress"></div></div>
         <div class="keyboard-hint" id="hint" hidden>⌨️ Нажатие — открыть этап · ↑/↓ — оценка памяти в режиме повторения · S — озвучить · Z — отменить</div>
     </div>
@@ -672,7 +671,7 @@
         // ── Картинки, которые не показываем: список из data/img_block.js (проверено заранее)
         //    и те, что Ислам сам пометил кнопкой 🚩 (хранится в прогрессе и синхронизируется)
         //    IMAGE_BLOCKLIST_AUTO пишет сам ноутбук: картинки, которые проверка не пропустила.
-        //    У английского картинок нет совсем. ──
+        //    ──
         const STATIC_BLOCK = new Set();
         (function () {
             [window.IMAGE_BLOCKLIST || {}, window.IMAGE_BLOCKLIST_AUTO || {}].forEach(bl => {
@@ -681,7 +680,7 @@
                     (bl[g][d] || []).forEach(i => { if (cards[i - 1]) STATIC_BLOCK.add(cards[i - 1].id); });
                 }));
             });
-            ALL_CARDS.forEach(c => { c._img = nfc(c.group) === 'Английский' ? '' : (c.image || ''); });
+            ALL_CARDS.forEach(c => { c._img = c.image || ''; });   // у английских карточек картинки тоже есть
         })();
         function applyImageFlags() {
             const user = (P && P.noimg) || {};
@@ -742,6 +741,43 @@
             return { v: 1, cards: {}, days: {}, hidden: {}, noimg: {} };
         }
         P = loadProgress();
+
+        // Однократный перенос первых 100 карточек каждого языка в очередь повторения.
+        // Не создаём фиктивных успешных ответов: FSRS остаётся с reps=0 и ждёт первой реальной оценки.
+        function applyFoundationSkip100() {
+            const markerKey = '__foundation_first_100_v1__';
+            P.deckMeta = P.deckMeta || {};
+            if (P.deckMeta[markerKey] && P.deckMeta[markerKey].v === 1) return false;
+            const now = nowMs(), td = today(), report = {};
+            langList().forEach(group => {
+                const ordered = allDecks(group).flatMap(deck => DECK_CARDS[deckKey(group, deck)] || []);
+                const first100 = ordered.slice(0, 100);
+                let moved = 0, alreadyInProgress = 0;
+                first100.forEach(card => {
+                    const existing = stateOf(card);
+                    if (cardIsLearned(card)) { alreadyInProgress++; return; }
+                    P.cards[card.id] = {
+                        learnedAt: now,
+                        dueAt: now,
+                        d: td,
+                        fsrs: { s: 0.4, d: 5, reps: 0, lapses: 0, lastReview: now, version: '4.5' },
+                        reviewCount: 0,
+                        misses: 0,
+                        t: now,
+                        i: '',
+                        skippedIntoReview: true,
+                        s: 0, l: 0, r: 0
+                    };
+                    moved++;
+                });
+                report[group] = { total: first100.length, moved, alreadyInProgress };
+            });
+            P.deckMeta[markerKey] = { v: 1, report, t: now };
+            persistLocal();
+            console.info('Первые 100 карточек каждого языка перенесены в повторение:', report);
+            return true;
+        }
+        applyFoundationSkip100();
         applyImageFlags();
 
         function persistLocal() { lsSet(PROGRESS_KEY, JSON.stringify(P)); }
@@ -923,6 +959,17 @@
                 const pick = (sunday || td < COURSE_START) ? { chosen: [], next: lastPointer(td) } : pickNewDecks(NEW_DECKS_PER_DAY, lastPointer(td));
                 P.days[td] = { new: pick.chosen, next: pick.next, n: 0, ms: 0, reps: {}, t: nowMs() };
                 saveProgress();
+            } else {
+                // Убираем из сегодняшнего списка уже завершённые колоды и заполняем освободившиеся места следующими.
+                const day = P.days[td];
+                const before = (day.new || []).length;
+                day.new = (day.new || []).filter(x => DECK_CARDS[deckKey(x.g, x.d)] && newCardsOf(x.g, x.d).length > 0 && !isHidden(x.g, x.d));
+                let changed = day.new.length !== before;
+                if (weekdayOf(td) !== 0 && td >= COURSE_START && day.new.length < NEW_DECKS_PER_DAY) {
+                    const pick = pickNewDecks(NEW_DECKS_PER_DAY - day.new.length, Number.isFinite(day.next) ? day.next : lastPointer(td), day.new);
+                    if (pick.chosen.length) { day.new = day.new.concat(pick.chosen); day.next = pick.next; changed = true; }
+                }
+                if (changed) { day.t = nowMs(); saveProgress(); }
             }
             return P.days[td];
         }
@@ -1022,8 +1069,11 @@
                 <button class="deck-mode-option" ${complete ? 'disabled' : ''} onclick="document.getElementById('deckModeOverlay').remove(); startNewDeck('${esc(group)}','${esc(deck)}')">
                     <span class="mode-emoji">📖</span><span><strong>Изучить</strong><small>${remaining ? `Новые карточки: ${remaining}` : 'Все карточки уже изучены'}</small></span>
                 </button>
+                <button class="deck-mode-option" ${complete ? '' : 'disabled'} onclick="document.getElementById('deckModeOverlay').remove(); startDeckPracticeNow('${esc(group)}','${esc(deck)}')">
+                    <span class="mode-emoji">🔁</span><span><strong>Закрепить сейчас</strong><small>${complete ? 'Вся колода · картинка → пауза 3 сек. → аудио → текст → перевод · без изменения FSRS' : 'Откроется после полного изучения колоды'}</small></span>
+                </button>
                 <button class="deck-mode-option" ${complete && due ? '' : 'disabled'} onclick="document.getElementById('deckModeOverlay').remove(); startDeckRepeat('${esc(group)}','${esc(deck)}')">
-                    <span class="mode-emoji">🧠</span><span><strong>Повторить</strong><small>${complete ? (due ? `${due} карточек уже пора повторить` : 'Пока нет карточек по расписанию') : 'Откроется после полного изучения колоды'}</small></span>
+                    <span class="mode-emoji">🧠</span><span><strong>Повторить по расписанию</strong><small>${complete ? (due ? `${due} карточек уже пора повторить` : 'Следующее повторение ещё не наступило') : 'Откроется после полного изучения колоды'}</small></span>
                 </button>
                 <button class="deck-mode-option" ${complete ? '' : 'disabled'} onclick="document.getElementById('deckModeOverlay').remove(); startDeckAuto('${esc(group)}','${esc(deck)}')">
                     <span class="mode-emoji">▶️</span><span><strong>Автоматический просмотр</strong><small>${complete ? 'Вся колода: картинка → текст и звук → перевод' : 'Откроется после полного изучения колоды'}</small></span>
@@ -1040,6 +1090,14 @@
             if (!cards.length) { showToast('Все карточки этой колоды уже изучены'); openDeckModes(group, deck); return; }
             startSession('new', getDisplayName(deckKey(group, deck)), shuffleArr(cards));
             if (session) session.deckRef = { g: group, d: deck };
+        }
+        // Немедленное закрепление всей завершённой колоды. Картинка показывается первой; FSRS не меняется.
+        function startDeckPracticeNow(group, deck) {
+            const cards = (DECK_CARDS[deckKey(group, deck)] || []).slice();
+            if (!deckIsComplete(group, deck)) { showToast('Сначала полностью изучи колоду'); return; }
+            if (!cards.length) { showToast('В этой колоде пока нет карточек'); return; }
+            startSession('practice', getDisplayName(deckKey(group, deck)) + ' · закрепление сейчас', cards);
+            if (session) session.deckRef = { g: group, d: deck, immediatePractice: true };
         }
         function startDeckRepeat(group, deck) {
             const cards = dueCards(group, deck);
@@ -1234,6 +1292,9 @@
             } else if (kind === 'repeat') {
                 headline = 'Повторение завершено 🧠';
                 detail = `Вспомнил: ${good}. Не вспомнил: ${missed}. Интервалы рассчитываются FSRS-4.5 с целевым удержанием 90%.`;
+            } else if (kind === 'practice') {
+                headline = 'Закрепление завершено 🔁';
+                detail = 'Это был тренировочный проход всей колоды. Интервалы и дата следующего повторения FSRS не изменены.';
             } else if (kind === 'auto') {
                 headline = 'Автопросмотр завершён ✨';
                 detail = 'Просмотр не меняет интервалы повторения и не засчитывает карточки как выученные.';
@@ -1295,19 +1356,54 @@
             if (open) setSpeechRate(speechRate);
         }
         function speakText(text) {
-            if (!('speechSynthesis' in window)) { alert('Озвучка не поддерживается в этом браузере'); return; }
-            window.speechSynthesis.cancel();
-            const u = new SpeechSynthesisUtterance(text);
-            u.lang = detectSpeechLang(text);
+            const synth = window.speechSynthesis;
+            if (!synth || typeof SpeechSynthesisUtterance === 'undefined') {
+                showToast('Браузер не поддерживает озвучивание. Открой программу в Safari.');
+                return;
+            }
+            const phrase = String(text || '').trim();
+            if (!phrase) { showToast('В этой карточке нет текста для озвучивания.'); return; }
+
+            // На iPhone перед новым запуском очищаем очередь и явно возобновляем синтез речи.
+            synth.cancel();
+            try { synth.resume(); } catch (e) {}
+
+            const u = new SpeechSynthesisUtterance(phrase);
+            const lang = detectSpeechLang(phrase);
+            u.lang = lang;
             u.rate = speechRate;
+            u.pitch = 1;
+            const voices = synth.getVoices ? synth.getVoices() : [];
+            const prefix = lang.toLowerCase().split('-')[0];
+            const voice = voices.find(v => (v.lang || '').toLowerCase() === lang.toLowerCase())
+                || voices.find(v => (v.lang || '').toLowerCase().startsWith(prefix));
+            if (voice) u.voice = voice;
+
             const btn = document.getElementById('speakBtn');
-            if (btn) { u.onstart = () => btn.classList.add('speaking'); u.onend = u.onerror = () => btn.classList.remove('speaking'); }
-            window.speechSynthesis.speak(u);
+            if (btn) btn.classList.remove('speaking');
+            u.onstart = () => {
+                const activeBtn = document.getElementById('speakBtn');
+                if (activeBtn) activeBtn.classList.add('speaking');
+            };
+            u.onend = () => {
+                const activeBtn = document.getElementById('speakBtn');
+                if (activeBtn) activeBtn.classList.remove('speaking');
+            };
+            u.onerror = (event) => {
+                const activeBtn = document.getElementById('speakBtn');
+                if (activeBtn) activeBtn.classList.remove('speaking');
+                if (event && event.error && event.error !== 'canceled' && event.error !== 'interrupted') {
+                    showToast('Не удалось запустить озвучку. Проверь беззвучный режим и голоса iPhone.');
+                }
+            };
+            // Вызов остаётся непосредственно в обработчике нажатия — это важно для iOS Safari.
+            synth.speak(u);
+            try { synth.resume(); } catch (e) {}
         }
         function speakCurrentCard() {
             if (!session || mode !== 'card') return;
-            if (session.kind === 'repeat' && !recallAudioReady) { showToast('Сначала попробуй вспомнить слово самостоятельно — подожди 3 секунды.'); return; }
-            if (session.kind === 'repeat' && session.recallAttempt) session.recallAttempt.audioUsed = true;
+            if (isRecallMode(curCard()) && !recallAudioReady) { showToast('Сначала попробуй вспомнить по картинке — подожди 3 секунды.'); return; }
+            if (isRecallMode(curCard()) && session.recallAttempt) session.recallAttempt.audioUsed = true;
             speakText(curCard().question);
         }
         function toggleChunks() { if (!session || mode !== 'card') return; session.showChunks = !session.showChunks; renderCard(false); }
@@ -1481,7 +1577,7 @@
             if (sunday) parts.push(`<div class="home-banner">Воскресенье: новых колод нет, только повторение. Утром час и вечером час.</div>`);
 
             // новые колоды
-            const newDecks = day.new.filter(x => DECK_CARDS[deckKey(x.g, x.d)] && !isHidden(x.g, x.d));
+            const newDecks = day.new.filter(x => DECK_CARDS[deckKey(x.g, x.d)] && newCardsOf(x.g, x.d).length > 0 && !isHidden(x.g, x.d));
             let newHtml = '';
             if (newDecks.length === 0) {
                 newHtml = `<div class="row-sub">${td < COURSE_START ? 'Новые колоды начнутся в первый день курса.' : sunday ? 'Сегодня без новых колод.' : 'Новых колод больше нет. Пора готовить следующий набор.'}</div>`;
@@ -1554,7 +1650,7 @@
         // ══════════════ Карточка ══════════════
         // Режим «вспомни по картинке»: любой показ, кроме первого прогона новой колоды.
         // Порядок: картинка (+озвучка) → текст на языке → перевод. Без картинки — старый порядок.
-        function isRecallMode(card) { return !!session && session.kind === 'repeat'; }
+        function isRecallMode(card) { return !!session && (session.kind === 'repeat' || session.kind === 'practice'); }
 
         function showCard() {
             clearAutoTimer();
@@ -1570,10 +1666,10 @@
             }
             setScreen('card');
             renderCard(true);
-            if (session && session.kind === 'repeat') {
-                const reviewSession = session, reviewCardId = curCard().id;
+            if (session && isRecallMode(curCard())) {
+                const reviewSession = session, reviewKind = session.kind, reviewCardId = curCard().id;
                 recallAudioTimer = setTimeout(() => {
-                    if (session !== reviewSession || !session || session.kind !== 'repeat' || mode !== 'card' || !curCard() || curCard().id !== reviewCardId) return;
+                    if (session !== reviewSession || !session || session.kind !== reviewKind || !isRecallMode(curCard()) || mode !== 'card' || !curCard() || curCard().id !== reviewCardId) return;
                     recallAudioReady = true; renderNavRow();
                     const hint = document.querySelector('.reels-hint');
                     if (hint) hint.textContent = 'Аудио доступно. Можешь прослушать его сейчас или после открытия текста и перевода.';
@@ -1585,6 +1681,7 @@
         function rateRowHtml() {
             const card = curCard(), st = P.cards[card.id] || null, td = today();
             const lab = (r) => {
+                if (session.kind === 'practice') return 'тренировка';
                 const sess1 = session.deckRef && session.deckRef.pass === 1;
                 if (r === 'again' && sess1) return 'сразу ещё раз';
                 const out = computeOutcome(st, r, false, td);
@@ -1675,7 +1772,7 @@
                 </div>
                 <div class="zone-divider"></div>
                 <div class="zone zone-bottom" id="zoneBottom">${bottomContent}</div>
-                ${session.kind === 'repeat' ? `<div class="reels-hint">${answerShown ? 'Оцени ответ: снова · трудно · хорошо · легко' : 'Сначала вспомни слово самостоятельно. Через 3 секунды аудио будет доступно до конца карточки.'}</div>` : ''}`;
+                ${recall ? `<div class="reels-hint">${answerShown ? 'Оцени ответ: снова · трудно · хорошо · легко' : 'Сначала вспомни по картинке. Через 3 секунды аудио будет доступно до конца карточки.'}</div>` : ''}`;
             if (animate) { cardEl.classList.remove('enter'); void cardEl.offsetWidth; cardEl.classList.add('enter'); }
 
             document.getElementById('progress').style.width = ((session.pos / session.queue.length) * 100) + '%';
@@ -1716,17 +1813,17 @@
         function renderNavRow() {
             if (!session || session.kind === 'auto') { document.getElementById('navRow').innerHTML = ''; return; }
             if (session.kind === 'new') {
-                document.getElementById('navRow').innerHTML = `<div class="speak-wrap"><button class="act act-speak" onclick="speakCurrentCard()">🔊</button><button class="rate-chip" onclick="toggleSpeedPanel()" title="Скорость диктора">${speechRate.toFixed(1)}×</button></div>`;
+                document.getElementById('navRow').innerHTML = `<div class="speak-wrap"><button id="speakBtn" class="act act-speak" onclick="speakCurrentCard()" aria-label="Прослушать иностранную фразу">🔊</button><button class="rate-chip" onclick="toggleSpeedPanel()" title="Скорость диктора">${speechRate.toFixed(1)}×</button></div>`;
                 return;
             }
-            if (session.kind === 'repeat') {
-                document.getElementById('navRow').innerHTML = `<div class="speak-wrap"><button class="act act-speak" ${recallAudioReady ? '' : 'disabled'} onclick="speakCurrentCard()" title="${recallAudioReady ? 'Прослушать произношение' : 'Озвучка откроется через 3 секунды'}">🔊</button><button class="rate-chip" onclick="toggleSpeedPanel()" title="Скорость диктора">${speechRate.toFixed(1)}×</button></div>`;
+            if (session.kind === 'repeat' || session.kind === 'practice') {
+                document.getElementById('navRow').innerHTML = `<div class="speak-wrap"><button id="speakBtn" class="act act-speak" ${recallAudioReady ? '' : 'disabled'} onclick="speakCurrentCard()" title="${recallAudioReady ? 'Прослушать произношение' : 'Озвучка откроется через 3 секунды'}" aria-label="Прослушать иностранную фразу">🔊</button><button class="rate-chip" onclick="toggleSpeedPanel()" title="Скорость диктора">${speechRate.toFixed(1)}×</button></div>`;
                 return;
             }
             const c = session.counts;
             document.getElementById('navRow').innerHTML = `
                 <button class="act act-wrong" onclick="rate('hard')">✕ <small>${c.again + c.hard}</small></button>
-                <div class="speak-wrap"><button class="act act-speak" onclick="speakCurrentCard()">🔊</button><button class="rate-chip" onclick="toggleSpeedPanel()">${speechRate.toFixed(1)}×</button></div>
+                <div class="speak-wrap"><button id="speakBtn" class="act act-speak" onclick="speakCurrentCard()" aria-label="Прослушать иностранную фразу">🔊</button><button class="rate-chip" onclick="toggleSpeedPanel()">${speechRate.toFixed(1)}×</button></div>
                 <button class="act act-right" onclick="rate('good')">✓ <small>${c.good + c.easy}</small></button>`;
         }
 
@@ -1979,9 +2076,14 @@
                 for (let attempt = 0; attempt < 4 && !pushed; attempt++) {
                     const remote = await pullRemote(cfg);
                     const merged = remote.data ? mergeProgress(P, remote.data) : P;
-                    if (canon(merged) !== canon(P)) { P = merged; persistLocal(); applyImageFlags(); if (mode === 'home') renderHome(); }
-                    if (remote.data && canon(merged) === canon(remote.data)) { pushed = true; break; }
-                    pushed = await pushRemote(cfg, merged, remote.sha);
+                    const mergeChanged = canon(merged) !== canon(P);
+                    P = merged;
+                    const migrated = applyFoundationSkip100();
+                    if (migrated) ensureDay();
+                    if (mergeChanged || migrated) { persistLocal(); applyImageFlags(); if (mode === 'home') renderHome(); }
+                    const payload = P;
+                    if (remote.data && canon(payload) === canon(remote.data)) { pushed = true; break; }
+                    pushed = await pushRemote(cfg, payload, remote.sha);
                 }
                 if (!pushed) throw new Error('не удалось записать после нескольких попыток');
                 SYNC.last = nowMs(); setSync('ok');
@@ -2056,6 +2158,9 @@
         window.addEventListener('error', (ev) => { if (!document.getElementById('home').innerHTML) showFatal(ev.error || ev.message); });
         if (groupNames.length > 0) {
             try {
+                // Если облачной синхронизации нет, применяем перенос к локальному прогрессу.
+                // При наличии GitHub сначала объединяем локальную и облачную историю, затем мигрируем.
+                if (!syncConfigured()) applyFoundationSkip100();
                 ensureDay();
                 setScreen('home');
                 renderHome();
